@@ -1,3 +1,9 @@
+---
+image: sims/pwm/pwm.png
+social:
+  cards: false
+---
+
 # Pulse-Width Modulation
 
 ![PWM](./pwm.png)

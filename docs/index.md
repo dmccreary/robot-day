@@ -1,3 +1,9 @@
+---
+image: img/cover.png
+social:
+  cards: false
+---
+
 # Welcome to Robot Day!
 
 ![](./img/robot-day-banner-v2.png)
