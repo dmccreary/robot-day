@@ -2,7 +2,7 @@
 # Have four switches to simulate current
 # Use 28 NeoPixels to "draw" the current flow
 # switch status with debounce logic
-from machine import Pin
+from machine import Pin, PWM
 from utime import sleep, ticks_ms
 from neopixel import NeoPixel
 
@@ -115,6 +115,33 @@ def clear():
         strip[i] = off
     strip.write()
 
+# The real DC motor, on the Cytron Maker Pi RP2040 MOTOR 2 port
+# M2A = GP10 (forward), M2B = GP11 (reverse)
+MOTOR_FORWARD_PIN = 10
+MOTOR_REVERSE_PIN = 11
+POWER_LEVEL = 30000  # 0 to 65535
+motor_forward = PWM(Pin(MOTOR_FORWARD_PIN))
+motor_reverse = PWM(Pin(MOTOR_REVERSE_PIN))
+motor_forward.freq(50)
+motor_reverse.freq(50)
+
+# direction: 1 = forward, -1 = reverse, 0 = stop
+motor_direction = None
+def set_motor(direction):
+    global motor_direction
+    if direction == motor_direction:
+        return
+    # always turn both sides off first so they are never on together
+    motor_forward.duty_u16(0)
+    motor_reverse.duty_u16(0)
+    if direction == 1:
+        motor_forward.duty_u16(POWER_LEVEL)
+    elif direction == -1:
+        motor_reverse.duty_u16(POWER_LEVEL)
+    motor_direction = direction
+
+set_motor(0)
+
 # GPIO Pin assignements for the four switches
 # Upper left, lower left, upper right, lower right
 UL_PIN = 2
@@ -180,80 +207,97 @@ delay = .2
 old_switch_counter = 0
 counter = 0
 print('Startup: ul=', ul, ' ll=', ll, ' ur=', ur, ' lr=', lr)
-while True:
+try:
+    while True:
     
-    # get current values from the four switches
-    ul = ul_switch.value()
-    ll = ll_switch.value()
-    ur = ur_switch.value()
-    lr = lr_switch.value()
+        # get current values from the four switches
+        ul = ul_switch.value()
+        ll = ll_switch.value()
+        ur = ur_switch.value()
+        lr = lr_switch.value()
     
-    if (not(ul) and not(lr) and not(ll) and not(ur) ):
-        for i in range(0, 20):
-            strip[i] = red
-        strip.write()
-        print('Double Short Circuit')
+        if (not(ul) and not(lr) and not(ll) and not(ur) ):
+            for i in range(0, 20):
+                strip[i] = red
+            strip.write()
+            set_motor(0)
+            print('Double Short Circuit')
 
-    elif (not(ul) and not(lr) and ll and ur ):
-        # print('State: ul=', ul, ' ll=', ll, ' ur=', ur, ' lr=', lr)
-        print('motor forward')
-        draw_forward(delay)  
+        elif (not(ul) and not(lr) and ll and ur ):
+            # print('State: ul=', ul, ' ll=', ll, ' ur=', ur, ' lr=', lr)
+            print('motor forward')
+            set_motor(1)
+            draw_forward(delay)
 
-    elif (not(ll) and not(ur) and ul and lr):
-        print('motor reverse')
-        draw_reverse(delay)
+        elif (not(ll) and not(ur) and ul and lr):
+            print('motor reverse')
+            set_motor(-1)
+            draw_reverse(delay)
 
-    # short circuit left
-    elif not(ul) and not(ll):
-        print('short circuit left')
-        # print('Startup:', ul, ll, ur, lr)
-        for i in range(10, 20):
-            strip[i] = red
-        strip.write()
+        # short circuit left
+        elif not(ul) and not(ll):
+            print('short circuit left')
+            # print('Startup:', ul, ll, ur, lr)
+            for i in range(10, 20):
+                strip[i] = red
+            strip.write()
+            set_motor(0)
 
-    # short circuit right
-    elif not(ur)and not(lr):
-        print('short circuit right')
-        for i in range(0, 10):
-            strip[i] = red
-        strip.write()
+        # short circuit right
+        elif not(ur)and not(lr):
+            print('short circuit right')
+            for i in range(0, 10):
+                strip[i] = red
+            strip.write()
+            set_motor(0)
+
+        # any other switch combination has no complete path through the motor
+        else:
+            set_motor(0)
+
+        # only print on change in the button_presses value
+        if old_switch_counter != switch_counter:
+            # print('Switch counter: ', switch_counter)
+            old_switch_counter = switch_counter
+    
+        if ul != ul_old:
+            if ul == 0:
+                print("Upper Left = On")
+            else:
+                print("Upper Left = Off")
+                clear()
+            ul_old = ul
+            counter += 1
+    
+        if ll != ll_old:
+            if ll == 0:
+                print("Lower Left = On")
+            else:
+                print("Lower Left = Off")
+                clear()
+            ll_old = ll
+            counter += 1
+    
+        if ur != ur_old:
+            if ur == 0:
+                print("Upper Right = On")
+            else:
+                print("Upper Right = Off")
+                clear()
+            ur_old = ur
+            counter += 1
         
-    # only print on change in the button_presses value
-    if old_switch_counter != switch_counter:
-        # print('Switch counter: ', switch_counter)
-        old_switch_counter = switch_counter
-    
-    if ul != ul_old:
-        if ul == 0:
-            print("Upper Left = On")
-        else:
-            print("Upper Left = Off")
-            clear()
-        ul_old = ul
-        counter += 1
-    
-    if ll != ll_old:
-        if ll == 0:
-            print("Lower Left = On")
-        else:
-            print("Lower Left = Off")
-            clear()
-        ll_old = ll
-        counter += 1
-    
-    if ur != ur_old:
-        if ur == 0:
-            print("Upper Right = On")
-        else:
-            print("Upper Right = Off")
-            clear()
-        ur_old = ur
-        counter += 1
-        
-    if lr != lr_old:
-        if lr == 0:
-            print("Lower Right = On")
-        else:
-            print("Lower Right = Off")
-            clear()
-        lr_old = lr
+        if lr != lr_old:
+            if lr == 0:
+                print("Lower Right = On")
+            else:
+                print("Lower Right = Off")
+                clear()
+            lr_old = lr
+except KeyboardInterrupt:
+    print('Got ctrl-c')
+finally:
+    # never leave the motor running when the program ends
+    set_motor(0)
+    clear()
+    print('Motor stopped')
