@@ -19,7 +19,7 @@ RIGHT_REVERSE_PIN = 9
 forward = PWM(Pin(RIGHT_FORWARD_PIN))
 reverse = PWM(Pin(RIGHT_REVERSE_PIN))
 
-# set the frequencey to be 50 Khz PWM
+# set the PWM frequency to 50 Hz
 forward.freq(50)
 reverse.freq(50)
 
@@ -35,14 +35,16 @@ def main():
         sleep(2)
 
         print('stop')
+        stop()
         sleep(1)
-        
+
         print('reverse')
         reverse.duty_u16(MAX_POWER_LEVEL)
         forward.duty_u16(0)
         sleep(2)
 
         print('stop')
+        stop()
         sleep(3)
         
 try:
