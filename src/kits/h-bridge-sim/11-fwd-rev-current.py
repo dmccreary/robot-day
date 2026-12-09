@@ -1,84 +1,38 @@
+# Lesson 11: Show the current flowing
+#
+# Real current is not one dot - it is a steady stream.
+# Here we light every third pixel along the path and shift the
+# pattern one step at a time, so a stream of dots seems to flow.
+#
+# The trick is the % sign (remainder). (i - step) % 3 is 0 for
+# every third pixel. Each time step goes up by one, the lit pixels
+# move one place further along the path.
+
 from machine import Pin
-from utime import sleep
 from neopixel import NeoPixel
+from time import sleep
 import config
 
-NUMBER_PIXELS = config.NUMBER_PIXELS
-LED_PIN = config.NEOPIXEL_PIN
+strip = NeoPixel(Pin(config.NEOPIXEL_PIN), config.NUMBER_PIXELS)
 
-strip = NeoPixel(Pin(LED_PIN), NUMBER_PIXELS)
-
-# one segment for the 6 parts of the H brige
-segments = config.SEGMENTS
-num_segments = len(segments)
-foward_segments = [2,4,5,0]
-forward_directions = [1,1,1,-1]
-reverse_segments = [1,5,4,3]
-reverse_directions = [-1,-1,-1,1]
-
-color_names = ["red", "orange", "yellow", "green", "indigo", "violet"]
-red = (255, 0, 0)
-lightred = (25, 0, 0)
-off = (0,0,0)
-orange = (120, 40, 0) # Gamma corrected from G=128 to be less like yellow
-yellow = (255, 150, 0)
-green = (0, 255, 0)
-lightgreen = (0, 25, 0)
 blue = (0, 0, 255)
-lightblue = (0, 0, 25)
-cyan = (255, 0, 255)
-indigo = (75, 0, 130) # purple?
-violet = (138, 43, 226) # mostly pink
-colors = (red, orange, yellow, green, blue, indigo, violet)
+green = (0, 255, 0)
+off = (0, 0, 0)
 
-delay = 0.1
+def draw_current(path, color, step):
+    # Light every third pixel of the path, shifted by step
+    strip.fill(off)
+    for i in range(len(path)):
+        if (i - step) % 3 == 0:
+            strip[path[i]] = color
+    strip.write()
+
 while True:
-    seg_counter = 0
-    for i in foward_segments:
-        seg_length = segments[i][1] - segments[i][0] + 1
-        print("fwd seg:", i,
-              " len:", seg_length,
-              " start:", segments[i][0],
-              " end:", segments[i][1],
-              " dir:", forward_directions[seg_counter])
-        if forward_directions[seg_counter] > 0:
-            for j in range(segments[i][0], segments[i][1]+1):
-                strip[j] = lightblue
-                strip.write()
-                sleep(delay)
-                strip[j] = off
-        else:
-            # print("range:", segments[i][1], "to:", segments[i][0])
-            for j in range(segments[i][1], segments[i][0]-1, -1):
-                # print(j)
-                strip[j] = lightblue
-                strip.write()
-                sleep(delay)
-                strip[j] = off
-        seg_counter += 1
-    
-    # reverse animation
-    seg_counter = 0
-    for i in reverse_segments:
-        seg_length = segments[i][1] - segments[i][0] + 1
-        print("rev seg:", i,
-              " len:", seg_length,
-              " start:", segments[i][0],
-              " end:", segments[i][1],
-              " dir:", reverse_directions[seg_counter])
-        if reverse_directions[seg_counter] > 0:
-            for j in range(segments[i][0], segments[i][1]+1):
-                strip[j] = lightgreen
-                strip.write()
-                sleep(delay)
-                strip[j] = off
-        else:
-            # print("range:", segments[i][1], "to:", segments[i][0])
-            for j in range(segments[i][1], segments[i][0]-1, -1):
-                # print(j)
-                strip[j] = lightgreen
-                strip.write()
-                sleep(delay)
-                strip[j] = off
-        seg_counter += 1
-
+    print("forward")
+    for step in range(30):
+        draw_current(config.FORWARD_PATH, blue, step)
+        sleep(0.15)
+    print("reverse")
+    for step in range(30):
+        draw_current(config.REVERSE_PATH, green, step)
+        sleep(0.15)

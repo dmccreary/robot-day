@@ -1,16 +1,25 @@
+# Lesson 3: Move one red pixel along the LED strip
+#
+# A NeoPixel strip is a row of tiny color lights.
+# Each light has a number, starting at 0.
+# This program turns on one light at a time so a red dot
+# runs from the first pixel to the last one, over and over.
+
 from machine import Pin
-from time import sleep
 from neopixel import NeoPixel
+from time import sleep
 import config
 
-NUMBER_PIXELS = config.NUMBER_PIXELS
-LED_PIN = config.NEOPIXEL_PIN
+# Tell the board which pin the strip is on and how many pixels it has
+strip = NeoPixel(Pin(config.NEOPIXEL_PIN), config.NUMBER_PIXELS)
 
-strip = NeoPixel(Pin(LED_PIN), NUMBER_PIXELS)
+# A color is three numbers: (red, green, blue), each from 0 to 255
+red = (255, 0, 0)
+off = (0, 0, 0)
 
 while True:
-    for i in range(0, NUMBER_PIXELS):
-        strip[i] = (255,0,0) # red=255, green and blue are 0
-        strip.write() # send the data from RAM down the wire
-        sleep(.1) # keep on 1/10 of a second
-        strip[i] = (0,0,0) # change the RAM back but don't resend the data
+    for i in range(config.NUMBER_PIXELS):
+        strip[i] = red    # turn pixel number i red
+        strip.write()     # send the colors to the strip
+        sleep(0.1)        # wait 1/10 of a second
+        strip[i] = off    # turn it back off before moving on

@@ -1,81 +1,33 @@
+# Lesson 10: Forward, then reverse - using a function
+#
+# REVERSE current flows down the upper right side, through the
+# motor from right to left, and down the lower left side.
+#
+# Moving a dot along a path is the same job for both directions,
+# so we write it once as a FUNCTION and use it twice.
+
 from machine import Pin
-from utime import sleep
 from neopixel import NeoPixel
+from time import sleep
 import config
 
-NUMBER_PIXELS = config.NUMBER_PIXELS
-LED_PIN = config.NEOPIXEL_PIN
+strip = NeoPixel(Pin(config.NEOPIXEL_PIN), config.NUMBER_PIXELS)
 
-strip = NeoPixel(Pin(LED_PIN), NUMBER_PIXELS)
-
-# one segment for the 6 parts of the H brige
-segments = config.SEGMENTS
-num_segments = len(segments)
-foward_segments = [2,4,5,0]
-forward_directions = [1,1,1,-1]
-reverse_segments = [1,5,4,3]
-reverse_directions = [-1,-1,-1,1]
-
-color_names = ["red", "orange", "yellow", "green", "indigo", "violet"]
-red = (255, 0, 0)
-off = (0,0,0)
-orange = (120, 40, 0) # Gamma corrected from G=128 to be less like yellow
-yellow = (255, 150, 0)
-green = (0, 255, 0)
 blue = (0, 0, 255)
-cyan = (255, 0, 255)
-indigo = (75, 0, 130) # purple?
-violet = (138, 43, 226) # mostly pink
-colors = (red, orange, yellow, green, blue, indigo, violet)
+green = (0, 255, 0)
+off = (0, 0, 0)
 
-delay = 0.1
+def move_dot(path, color):
+    # Move one dot of this color along every pixel in the path
+    for p in path:
+        strip[p] = color
+        strip.write()
+        sleep(0.1)
+        strip[p] = off
+    strip.write()
+
 while True:
-    seg_counter = 0
-    for i in foward_segments:
-        seg_length = segments[i][1] - segments[i][0] + 1
-        print("fwd seg:", i,
-              " len:", seg_length,
-              " start:", segments[i][0],
-              " end:", segments[i][1],
-              " dir:", forward_directions[seg_counter])
-        if forward_directions[seg_counter] > 0:
-            for j in range(segments[i][0], segments[i][1]+1):
-                strip[j] = colors[i]
-                strip.write()
-                sleep(delay)
-                strip[j] = off
-        else:
-            # print("range:", segments[i][1], "to:", segments[i][0])
-            for j in range(segments[i][1], segments[i][0]-1, -1):
-                # print(j)
-                strip[j] = colors[i]
-                strip.write()
-                sleep(delay)
-                strip[j] = off
-        seg_counter += 1
-    
-    # reverse animation
-    seg_counter = 0
-    for i in reverse_segments:
-        seg_length = segments[i][1] - segments[i][0] + 1
-        print("rev seg:", i,
-              " len:", seg_length,
-              " start:", segments[i][0],
-              " end:", segments[i][1],
-              " dir:", reverse_directions[seg_counter])
-        if reverse_directions[seg_counter] > 0:
-            for j in range(segments[i][0], segments[i][1]+1):
-                strip[j] = colors[i]
-                strip.write()
-                sleep(delay)
-                strip[j] = off
-        else:
-            # print("range:", segments[i][1], "to:", segments[i][0])
-            for j in range(segments[i][1], segments[i][0]-1, -1):
-                # print(j)
-                strip[j] = colors[i]
-                strip.write()
-                sleep(delay)
-                strip[j] = off
-        seg_counter += 1
-
+    print("forward")
+    move_dot(config.FORWARD_PATH, blue)
+    print("reverse")
+    move_dot(config.REVERSE_PATH, green)

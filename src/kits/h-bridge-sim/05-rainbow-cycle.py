@@ -1,38 +1,35 @@
+# Lesson 5: Rainbow
+#
+# Fill the whole strip with a rainbow and make it slowly spin.
+# The colors go red -> green -> blue -> back to red.
+
 from machine import Pin
 from neopixel import NeoPixel
-from utime import sleep
+from time import sleep
 import config
 
-NEOPIXEL_PIN = config.NEOPIXEL_PIN
-NUMBER_PIXELS = config.NUMBER_PIXELS
-strip = NeoPixel(Pin(NEOPIXEL_PIN), NUMBER_PIXELS)
+strip = NeoPixel(Pin(config.NEOPIXEL_PIN), config.NUMBER_PIXELS)
 
-def wheel(pos):
-    # Input a value 0 to 255 to get a color value.
-    # The colors are a transition r - g - b - back to r.
-    if pos < 0 or pos > 255:
-        return (0, 0, 0)
-    if pos < 85:
-        return (255 - pos * 3, pos * 3, 0)
-    if pos < 170:
-        pos -= 85
-        return (0, 255 - pos * 3, pos * 3)
-    pos -= 170
-    return (pos * 3, 0, 255 - pos * 3)
+def wheel(position):
+    # Turn a number from 0 to 255 into a color of the rainbow
+    if position < 85:
+        # red fades out while green fades in
+        return (255 - position * 3, position * 3, 0)
+    elif position < 170:
+        # green fades out while blue fades in
+        position = position - 85
+        return (0, 255 - position * 3, position * 3)
+    else:
+        # blue fades out while red fades in
+        position = position - 170
+        return (position * 3, 0, 255 - position * 3)
 
-def rainbow_cycle(wait):
-    global NUMBER_PIXELS, strip
-    for j in range(255):
-        for i in range(NUMBER_PIXELS):
-            rc_index = (i * 256 // NUMBER_PIXELS) + j
-            # print(rc_index)
-            strip[i] = wheel(rc_index & 255)
-        strip.write()
-    sleep(wait)
-
-counter = 0
-offset = 0
+shift = 0
 while True:
-    print('Running cycle', counter)
-    rainbow_cycle(.05)
-    counter += 1
+    for i in range(config.NUMBER_PIXELS):
+        # spread the rainbow evenly along the strip, then shift it
+        position = (i * 256 // config.NUMBER_PIXELS + shift) % 256
+        strip[i] = wheel(position)
+    strip.write()
+    shift = (shift + 1) % 256   # move the rainbow one step
+    sleep(0.02)

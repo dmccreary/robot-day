@@ -1,62 +1,35 @@
-# swith status with no debounce logic
+# Lesson 23: Read the four switches
+#
+# Each switch connects its pin to ground when it is closed.
+# We turn on the pin's PULL_UP resistor, so the pin reads:
+#   1 when the switch is open
+#   0 when the switch is closed
+#
+# This program prints a message every time a switch changes.
+# Watch closely: sometimes one flip prints more than one message!
+# That is called "switch bounce" - see lesson 24.
+
 from machine import Pin
 import config
 
-builtin_led = Pin(config.BUILTIN_LED_PIN)
-# Upper left swith
-UL_PIN = config.UL_SWITCH_PIN
-LL_PIN = config.LL_SWITCH_PIN
-UR_PIN = config.UR_SWITCH_PIN
-LR_PIN = config.LR_SWITCH_PIN
+names = ["upper left", "lower left", "upper right", "lower right"]
+switches = [
+    Pin(config.UPPER_LEFT_SWITCH_PIN, Pin.IN, Pin.PULL_UP),
+    Pin(config.LOWER_LEFT_SWITCH_PIN, Pin.IN, Pin.PULL_UP),
+    Pin(config.UPPER_RIGHT_SWITCH_PIN, Pin.IN, Pin.PULL_UP),
+    Pin(config.LOWER_RIGHT_SWITCH_PIN, Pin.IN, Pin.PULL_UP),
+]
 
-ul_switch = Pin(UL_PIN, Pin.IN, Pin.PULL_UP)
-ll_switch = Pin(LL_PIN, Pin.IN, Pin.PULL_UP)
-ur_switch = Pin(UR_PIN, Pin.IN, Pin.PULL_UP)
-lr_switch = Pin(LR_PIN, Pin.IN, Pin.PULL_UP)
+# Remember the last value of each switch so we can spot changes
+old_values = [1, 1, 1, 1]
+print("Flip the switches...")
 
-# old values
-ul_val = 0
-ll_val = 0
-ur_val = 0
-lr_val = 0
-
-counter = 0
 while True:
-    # only print on change in the button_presses value
-    
-    new_ul_switch = ul_switch.value()
-    if ul_val != new_ul_switch:
-        if new_ul_switch == 0:
-            print("Upper Right = On")
-        else: print("Upper Right = Off")
-        builtin_led.toggle()
-        ul_val = new_ul_switch
-        counter += 1
-    
-    new_ll_switch = ll_switch.value()
-    if ll_val != new_ll_switch:
-        if new_ll_switch == 0:
-            print("Lower Left = On")
-        else: print("Lower Left = Off")
-        builtin_led.toggle()
-        ll_val = new_ll_switch
-        counter += 1
-    
- 
-    new_ur_switch = ur_switch.value()
-    if ur_val != new_ur_switch:
-        if new_ur_switch == 0:
-            print("Upper Right = On")
-        else: print("Upper Right = Off")
-        builtin_led.toggle()
-        ur_val = new_ur_switch
-        counter += 1
-        
-    new_lr_switch = lr_switch.value()
-    if lr_val != new_lr_switch:
-        if new_lr_switch == 0:
-            print("Lower Right = On")
-        else: print("Lower Right = Off")
-        builtin_led.toggle()
-        lr_val = new_lr_switch
-        counter += 1
+    for i in range(4):
+        value = switches[i].value()
+        if value != old_values[i]:
+            if value == 0:
+                print(names[i], "closed")
+            else:
+                print(names[i], "open")
+            old_values[i] = value

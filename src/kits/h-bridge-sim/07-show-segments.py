@@ -1,40 +1,36 @@
+# Lesson 7: Show the six parts of the H
+#
+# The LED strip is bent into the shape of the letter H.
+# This program colors each part of the H a different color
+# so you can see which pixels belong to which part.
+# It runs once and then stops.
+
 from machine import Pin
-from utime import sleep
 from neopixel import NeoPixel
 import config
 
-NUMBER_PIXELS = config.NUMBER_PIXELS
-LED_PIN = config.NEOPIXEL_PIN
+strip = NeoPixel(Pin(config.NEOPIXEL_PIN), config.NUMBER_PIXELS)
 
-strip = NeoPixel(Pin(LED_PIN), NUMBER_PIXELS)
-
-# one segment for the 6 parts of the H brige
-segments = config.SEGMENTS
-num_segments = len(segments)
-
-color_names = ["red", "orange", "yellow", "green", "indigo", "violet"]
 red = (255, 0, 0)
-off = (0,0,0)
-orange = (255, 60, 0) # Gamma corrected from G=128 to be less like yellow
+orange = (255, 60, 0)
 yellow = (255, 150, 0)
 green = (0, 255, 0)
 blue = (0, 0, 255)
-cyan = (255, 0, 255)
-indigo = (75, 0, 130) # purple?
-violet = (138, 43, 226) # mostly pink
-colors = (red, orange, yellow, green, blue, indigo, violet)
-color_names = ('red', 'orange', 'yellow', 'green', 'blue', 'indigo', 'violet')
+purple = (130, 0, 200)
 
-# erase
-for i in range(0, NUMBER_PIXELS):
-    strip[i] = off
+# Each part: its name, its pixels, and the color to paint it
+parts = [
+    ("lower right",  config.LOWER_RIGHT_PIXELS,  red,    "red"),
+    ("upper right",  config.UPPER_RIGHT_PIXELS,  orange, "orange"),
+    ("upper left",   config.UPPER_LEFT_PIXELS,   yellow, "yellow"),
+    ("lower left",   config.LOWER_LEFT_PIXELS,   green,  "green"),
+    ("middle left",  config.MIDDLE_LEFT_PIXELS,  blue,   "blue"),
+    ("middle right", config.MIDDLE_RIGHT_PIXELS, purple, "purple"),
+]
+
+for name, pixels, color, color_name in parts:
+    print(name, "is", color_name, "- pixels", pixels)
+    for p in pixels:
+        strip[p] = color
+
 strip.write()
-
-print('i num start end color')
-for i in range(0, num_segments):
-    seg_length = segments[i][1] - segments[i][0] + 1
-    print(i, seg_length, segments[i][0], segments[i][1], color_names[i])
-    for j in range(segments[i][0], segments[i][1]+1):
-        strip[j] = colors[i]
-strip.write()
-

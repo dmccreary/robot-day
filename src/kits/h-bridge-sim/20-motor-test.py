@@ -1,58 +1,54 @@
-# This MicroPython program turns the DC motor:
-# 1. forward for 2 seconds
-# 2. stop for 1 second
-# 3. reverse for 2 seconds
-# 4. stop for 3 seconds
-# and repeats
+# Lesson 20: Test the motor
+#
+# The motor driver has two inputs. Power on the FORWARD input
+# spins the motor one way. Power on the REVERSE input spins it
+# the other way. Power on neither stops it.
+#
+# We use PWM ("pulse width modulation") to control how much power
+# the motor gets: the pin is switched on and off very quickly, and
+# the duty number (0 to 65535) says how much of the time it is on.
+#
+# This program repeats: forward 2 seconds, stop 1 second,
+# reverse 2 seconds, stop 3 seconds.
+# Press Stop (or Ctrl-C) to end it - the motor always stops.
 
 from machine import Pin, PWM
-from utime import sleep
+from time import sleep
 import config
 
-# all pins and power levels come from config.py
-POWER_LEVEL = config.POWER_LEVEL
-
-MOTOR_FORWARD_PIN = config.MOTOR_FORWARD_PIN
-MOTOR_REVERSE_PIN = config.MOTOR_REVERSE_PIN
-
-# setup the pins
-forward = PWM(Pin(MOTOR_FORWARD_PIN))
-reverse = PWM(Pin(MOTOR_REVERSE_PIN))
-
-# set the PWM frequency
-forward.freq(config.MOTOR_PWM_FREQUENCY)
-reverse.freq(config.MOTOR_PWM_FREQUENCY)
+motor_forward = PWM(Pin(config.MOTOR_FORWARD_PIN), freq=config.MOTOR_PWM_FREQUENCY, duty_u16=0)
+motor_reverse = PWM(Pin(config.MOTOR_REVERSE_PIN), freq=config.MOTOR_PWM_FREQUENCY, duty_u16=0)
 
 def stop():
-    reverse.duty_u16(0)
-    forward.duty_u16(0)
+    motor_forward.duty_u16(0)
+    motor_reverse.duty_u16(0)
 
-def main():
+def forward():
+    stop()   # always turn the other side off first
+    motor_forward.duty_u16(config.POWER_LEVEL)
+
+def reverse():
+    stop()
+    motor_reverse.duty_u16(config.POWER_LEVEL)
+
+try:
     while True:
-        print('forward')
-        forward.duty_u16(POWER_LEVEL)
-        reverse.duty_u16(0)
+        print("forward")
+        forward()
         sleep(2)
 
-        print('stop')
+        print("stop")
         stop()
         sleep(1)
 
-        print('reverse')
-        reverse.duty_u16(POWER_LEVEL)
-        forward.duty_u16(0)
+        print("reverse")
+        reverse()
         sleep(2)
 
-        print('stop')
+        print("stop")
         stop()
         sleep(3)
-        
-try:
-    main()
-except KeyboardInterrupt:
-    print('Got ctrl-c')
 finally:
-    # Optional cleanup code
-    print('Cleaning up')
-    print('Powering down all motors now.')
+    # This runs when the program ends for any reason
     stop()
+    print("Motor stopped")

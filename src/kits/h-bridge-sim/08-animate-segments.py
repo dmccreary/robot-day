@@ -1,37 +1,32 @@
+# Lesson 8: Walk through each part of the H
+#
+# A dot walks through the pixels of one part of the H,
+# then the next part, and so on, using a different color
+# for each part.
+
 from machine import Pin
-from utime import sleep
 from neopixel import NeoPixel
+from time import sleep
 import config
 
-NUMBER_PIXELS = config.NUMBER_PIXELS
-LED_PIN = config.NEOPIXEL_PIN
+strip = NeoPixel(Pin(config.NEOPIXEL_PIN), config.NUMBER_PIXELS)
 
-strip = NeoPixel(Pin(LED_PIN), NUMBER_PIXELS)
+off = (0, 0, 0)
 
-# one segment for the 6 parts of the H brige
-segments = config.SEGMENTS
-num_segments = len(segments)
+parts = [
+    ("lower right",  config.LOWER_RIGHT_PIXELS,  (255, 0, 0)),
+    ("upper right",  config.UPPER_RIGHT_PIXELS,  (255, 60, 0)),
+    ("upper left",   config.UPPER_LEFT_PIXELS,   (255, 150, 0)),
+    ("lower left",   config.LOWER_LEFT_PIXELS,   (0, 255, 0)),
+    ("middle left",  config.MIDDLE_LEFT_PIXELS,  (0, 0, 255)),
+    ("middle right", config.MIDDLE_RIGHT_PIXELS, (130, 0, 200)),
+]
 
-color_names = ["red", "orange", "yellow", "green", "indigo", "violet"]
-red = (255, 0, 0)
-off = (0,0,0)
-orange = (120, 40, 0) # Gamma corrected from G=128 to be less like yellow
-yellow = (255, 150, 0)
-green = (0, 255, 0)
-blue = (0, 0, 255)
-cyan = (255, 0, 255)
-indigo = (75, 0, 130) # purple?
-violet = (138, 43, 226) # mostly pink
-colors = (red, orange, yellow, green, blue, indigo, violet)
-
-delay = 0.5
 while True:
-    for i in range(0, num_segments):
-        seg_length = segments[i][1] - segments[i][0] + 1
-        print(i, seg_length)
-        for j in range(segments[i][0], segments[i][1]+1):
-            strip[j] = colors[i]
+    for name, pixels, color in parts:
+        print(name)
+        for p in pixels:
+            strip[p] = color
             strip.write()
-            sleep(delay)
-            strip[j] = off
-
+            sleep(0.2)
+            strip[p] = off
