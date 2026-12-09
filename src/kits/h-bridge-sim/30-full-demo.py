@@ -163,14 +163,15 @@ ll_switch.irq(trigger=(Pin.IRQ_FALLING | Pin.IRQ_RISING), handler = switch_chang
 ur_switch.irq(trigger=(Pin.IRQ_FALLING | Pin.IRQ_RISING), handler = switch_changed_handler)
 lr_switch.irq(trigger=(Pin.IRQ_FALLING | Pin.IRQ_RISING), handler = switch_changed_handler)
 
-RIGHT_FORWARD_PIN = 8
-RIGHT_REVERSE_PIN = 9
-LEFT_FORWARD_PIN = 11
-LEFT_REVERSE_PIN = 10
+# Cytron Maker Pi RP2040 MOTOR 2 port: M2A = GP10, M2B = GP11
+# (MOTOR 1 on GP8/GP9 is not used: its GP8 forward signal does not
+# reach the motor driver on this board.)
+MOTOR_FORWARD_PIN = 10
+MOTOR_REVERSE_PIN = 11
 MAX_POWER_LEVEL = 65025
 POWER_LEVEL = 30000
-forward = PWM(Pin(RIGHT_FORWARD_PIN))
-reverse = PWM(Pin(RIGHT_REVERSE_PIN))
+forward = PWM(Pin(MOTOR_FORWARD_PIN))
+reverse = PWM(Pin(MOTOR_REVERSE_PIN))
 # set the frequencey to be 50 Khz
 forward.freq(50)
 reverse.freq(50)
