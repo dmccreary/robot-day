@@ -1,13 +1,14 @@
 # swith status with no debounce logic
 from machine import Pin
 from utime import sleep, ticks_ms
+import config
 
-builtin_led = Pin(25)
+builtin_led = Pin(config.BUILTIN_LED_PIN)
 # Upper left swith
-UL_PIN = 2
-LL_PIN = 3
-UR_PIN = 14
-LR_PIN = 13
+UL_PIN = config.UL_SWITCH_PIN
+LL_PIN = config.LL_SWITCH_PIN
+UR_PIN = config.UR_SWITCH_PIN
+LR_PIN = config.LR_SWITCH_PIN
 
 ul_switch = Pin(UL_PIN, Pin.IN, Pin.PULL_UP)
 ll_switch = Pin(LL_PIN, Pin.IN, Pin.PULL_UP)

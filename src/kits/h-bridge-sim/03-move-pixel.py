@@ -1,9 +1,10 @@
 from machine import Pin
 from time import sleep
 from neopixel import NeoPixel
+import config
 
-NUMBER_PIXELS = 28
-LED_PIN = 12
+NUMBER_PIXELS = config.NUMBER_PIXELS
+LED_PIN = config.NEOPIXEL_PIN
 
 strip = NeoPixel(Pin(LED_PIN), NUMBER_PIXELS)
 

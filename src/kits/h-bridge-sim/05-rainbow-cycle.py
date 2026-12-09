@@ -1,9 +1,10 @@
 from machine import Pin
 from neopixel import NeoPixel
 from utime import sleep
+import config
 
-NEOPIXEL_PIN = 12
-NUMBER_PIXELS = 28
+NEOPIXEL_PIN = config.NEOPIXEL_PIN
+NUMBER_PIXELS = config.NUMBER_PIXELS
 strip = NeoPixel(Pin(NEOPIXEL_PIN), NUMBER_PIXELS)
 
 def wheel(pos):

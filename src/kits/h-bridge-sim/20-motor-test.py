@@ -7,23 +7,21 @@
 
 from machine import Pin, PWM
 from utime import sleep
+import config
 
-# MAX_POWER_LEVEL = 65025
-MAX_POWER_LEVEL = 25000
+# all pins and power levels come from config.py
+POWER_LEVEL = config.POWER_LEVEL
 
-# Cytron Maker Pi RP2040 MOTOR 2 port: M2A = GP10, M2B = GP11
-# (MOTOR 1 uses GP8/GP9, but its GP8 forward signal does not reach
-# the motor driver on this board, so the motor is wired to MOTOR 2.)
-MOTOR_FORWARD_PIN = 10
-MOTOR_REVERSE_PIN = 11
+MOTOR_FORWARD_PIN = config.MOTOR_FORWARD_PIN
+MOTOR_REVERSE_PIN = config.MOTOR_REVERSE_PIN
 
 # setup the pins
 forward = PWM(Pin(MOTOR_FORWARD_PIN))
 reverse = PWM(Pin(MOTOR_REVERSE_PIN))
 
-# set the PWM frequency to 50 Hz
-forward.freq(50)
-reverse.freq(50)
+# set the PWM frequency
+forward.freq(config.MOTOR_PWM_FREQUENCY)
+reverse.freq(config.MOTOR_PWM_FREQUENCY)
 
 def stop():
     reverse.duty_u16(0)
@@ -32,7 +30,7 @@ def stop():
 def main():
     while True:
         print('forward')
-        forward.duty_u16(MAX_POWER_LEVEL)
+        forward.duty_u16(POWER_LEVEL)
         reverse.duty_u16(0)
         sleep(2)
 
@@ -41,7 +39,7 @@ def main():
         sleep(1)
 
         print('reverse')
-        reverse.duty_u16(MAX_POWER_LEVEL)
+        reverse.duty_u16(POWER_LEVEL)
         forward.duty_u16(0)
         sleep(2)
 

@@ -5,14 +5,15 @@
 from machine import Pin, PWM
 from utime import sleep, ticks_ms
 from neopixel import NeoPixel
+import config
 
-NUMBER_PIXELS = 28
-LED_PIN = 12
+NUMBER_PIXELS = config.NUMBER_PIXELS
+LED_PIN = config.NEOPIXEL_PIN
 strip = NeoPixel(Pin(LED_PIN), NUMBER_PIXELS)
 
 # one segment for the 6 parts of the H brige
 # lower right, upper right, upper left, lower left, middle right, middle left
-segments = [[0,4], [5,9], [10,14], [15,19], [20, 23], [24, 27]]
+segments = config.SEGMENTS
 num_segments = len(segments)
 # upper left, middle left, middle right, lower right
 foward_segments = [2,4,5,0]
@@ -115,15 +116,14 @@ def clear():
         strip[i] = off
     strip.write()
 
-# The real DC motor, on the Cytron Maker Pi RP2040 MOTOR 2 port
-# M2A = GP10 (forward), M2B = GP11 (reverse)
-MOTOR_FORWARD_PIN = 10
-MOTOR_REVERSE_PIN = 11
-POWER_LEVEL = 30000  # 0 to 65535
+# The real DC motor (pins and power level come from config.py)
+MOTOR_FORWARD_PIN = config.MOTOR_FORWARD_PIN
+MOTOR_REVERSE_PIN = config.MOTOR_REVERSE_PIN
+POWER_LEVEL = config.POWER_LEVEL
 motor_forward = PWM(Pin(MOTOR_FORWARD_PIN))
 motor_reverse = PWM(Pin(MOTOR_REVERSE_PIN))
-motor_forward.freq(50)
-motor_reverse.freq(50)
+motor_forward.freq(config.MOTOR_PWM_FREQUENCY)
+motor_reverse.freq(config.MOTOR_PWM_FREQUENCY)
 
 # direction: 1 = forward, -1 = reverse, 0 = stop
 motor_direction = None
@@ -144,10 +144,10 @@ set_motor(0)
 
 # GPIO Pin assignements for the four switches
 # Upper left, lower left, upper right, lower right
-UL_PIN = 2
-LL_PIN = 3
-UR_PIN = 14
-LR_PIN = 13
+UL_PIN = config.UL_SWITCH_PIN
+LL_PIN = config.LL_SWITCH_PIN
+UR_PIN = config.UR_SWITCH_PIN
+LR_PIN = config.LR_SWITCH_PIN
 
 # Set up the Pin objects as input and use the internal pull up resistor
 # When the switches are open the pull up to +5

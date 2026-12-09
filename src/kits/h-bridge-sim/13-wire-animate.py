@@ -1,15 +1,16 @@
 from machine import Pin
 from utime import sleep
 from neopixel import NeoPixel
+import config
 
-NUMBER_PIXELS = 28
-LED_PIN = 12
+NUMBER_PIXELS = config.NUMBER_PIXELS
+LED_PIN = config.NEOPIXEL_PIN
 
 strip = NeoPixel(Pin(LED_PIN), NUMBER_PIXELS)
 
 # one segment for the 6 parts of the H brige
 # lower right, upper right, upper left, lower left, middle right, middle left
-segments = [[0,4], [5,9], [10,14], [15,19], [20, 23], [24, 27]]
+segments = config.SEGMENTS
 num_segments = len(segments)
 # upper left, middle left, middle right, lower right
 foward_segments = [2,4,5,0]

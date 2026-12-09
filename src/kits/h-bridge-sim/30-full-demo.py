@@ -2,14 +2,15 @@
 from machine import Pin, PWM
 from utime import sleep, ticks_ms
 from neopixel import NeoPixel
+import config
 
-NUMBER_PIXELS = 28
-LED_PIN = 12
+NUMBER_PIXELS = config.NUMBER_PIXELS
+LED_PIN = config.NEOPIXEL_PIN
 strip = NeoPixel(Pin(LED_PIN), NUMBER_PIXELS)
 
 # one segment for the 6 parts of the H brige
 # lower right, upper right, upper left, lower left, middle right, middle left
-segments = [[0,4], [5,9], [10,14], [15,19], [20, 23], [24, 27]]
+segments = config.SEGMENTS
 num_segments = len(segments)
 # upper left, middle left, middle right, lower right
 foward_segments = [2,4,5,0]
@@ -107,10 +108,10 @@ def clear():
     strip.write()
 
 # Upper left, lower left, upper right, lower right
-UL_PIN = 2
-LL_PIN = 3
-UR_PIN = 14
-LR_PIN = 13
+UL_PIN = config.UL_SWITCH_PIN
+LL_PIN = config.LL_SWITCH_PIN
+UR_PIN = config.UR_SWITCH_PIN
+LR_PIN = config.LR_SWITCH_PIN
 
 ul_switch = Pin(UL_PIN, Pin.IN, Pin.PULL_UP)
 ll_switch = Pin(LL_PIN, Pin.IN, Pin.PULL_UP)
@@ -163,18 +164,16 @@ ll_switch.irq(trigger=(Pin.IRQ_FALLING | Pin.IRQ_RISING), handler = switch_chang
 ur_switch.irq(trigger=(Pin.IRQ_FALLING | Pin.IRQ_RISING), handler = switch_changed_handler)
 lr_switch.irq(trigger=(Pin.IRQ_FALLING | Pin.IRQ_RISING), handler = switch_changed_handler)
 
-# Cytron Maker Pi RP2040 MOTOR 2 port: M2A = GP10, M2B = GP11
-# (MOTOR 1 on GP8/GP9 is not used: its GP8 forward signal does not
-# reach the motor driver on this board.)
-MOTOR_FORWARD_PIN = 10
-MOTOR_REVERSE_PIN = 11
-MAX_POWER_LEVEL = 65025
-POWER_LEVEL = 30000
+# motor pins and power levels come from config.py
+MOTOR_FORWARD_PIN = config.MOTOR_FORWARD_PIN
+MOTOR_REVERSE_PIN = config.MOTOR_REVERSE_PIN
+MAX_POWER_LEVEL = config.MAX_POWER_LEVEL
+POWER_LEVEL = config.POWER_LEVEL
 forward = PWM(Pin(MOTOR_FORWARD_PIN))
 reverse = PWM(Pin(MOTOR_REVERSE_PIN))
-# set the frequencey to be 50 Khz
-forward.freq(50)
-reverse.freq(50)
+# set the PWM frequency
+forward.freq(config.MOTOR_PWM_FREQUENCY)
+reverse.freq(config.MOTOR_PWM_FREQUENCY)
 
 def stop():
     reverse.duty_u16(0)
