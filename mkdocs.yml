@@ -65,6 +65,22 @@ nav:
     - sims/index.md
     - sims/learning-graph/index.md
     - sims/pwm/index.md
+  - Kits:
+    - H-Bridge Simulator:
+      - Introduction: kits/h-bridge-sim/index.md
+      - Move a Pixel: kits/h-bridge-sim/03-move-pixel.md
+      - Rainbow: kits/h-bridge-sim/05-rainbow-cycle.md
+      - Show the Parts of the H: kits/h-bridge-sim/07-show-segments.md
+      - Walk Through the Parts: kits/h-bridge-sim/08-animate-segments.md
+      - Follow the Forward Current: kits/h-bridge-sim/09-animate-forward.md
+      - Forward and Reverse: kits/h-bridge-sim/10-fwd-rev.md
+      - Flowing Current: kits/h-bridge-sim/11-fwd-rev-current.md
+      - Motor Test: kits/h-bridge-sim/20-motor-test.md
+      - Stop the Motor: kits/h-bridge-sim/21-stop-motors.md
+      - Switch Test: kits/h-bridge-sim/23-switch-test.md
+      - Switch Debounce: kits/h-bridge-sim/24-switch-debounce.md
+      - Switches Control the LEDs: kits/h-bridge-sim/25-switch-leds.md
+      - Full Demo: kits/h-bridge-sim/30-full-demo.md
   - Promoting Robot Day: promoting.md
   - Topic Lists: topic-list.md
   - Parts and Kits: kits.md
@@ -113,6 +129,10 @@ markdown_extensions:
   - admonition
   - pymdownx.details
   - pymdownx.superfences
+  # lets kit pages show the real source files: --8<-- "src/kits/..."
+  - pymdownx.snippets:
+      base_path: ['.']
+      check_paths: true
   - attr_list
   - pymdownx.highlight:
       linenums: true
