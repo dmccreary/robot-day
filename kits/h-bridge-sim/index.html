@@ -1,0 +1,2350 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Robot Day is content for hosting a robotics event at your organization. All content licensed Creative Commons ShareAlike Attribution Noncommercial">
+      
+      
+        <meta name="author" content="Dan McCreary">
+      
+      
+        <link rel="canonical" href="https://dmccreary.github.io/robot-day/kits/h-bridge-sim/">
+      
+      
+        <link rel="prev" href="../../sims/pwm/">
+      
+      
+        <link rel="next" href="03-move-pixel/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../img/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>Introduction - Robot Day</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../css/extra.css">
+    
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-9X7Q8719QV"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-9X7Q8719QV",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-9X7Q8719QV",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+  
+
+    
+    
+  
+  
+
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="orange">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#h-bridge-simulator-kit" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Robot Day" class="md-header__button md-logo" aria-label="Robot Day" data-md-component="logo">
+      
+  <img src="../../img/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Robot Day
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Introduction
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/dmccreary/robot-day" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    robot-day
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Robot Day" class="md-nav__button md-logo" aria-label="Robot Day" data-md-component="logo">
+      
+  <img src="../../img/logo.png" alt="logo">
+
+    </a>
+    Robot Day
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/dmccreary/robot-day" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    robot-day
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Robot Day Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../course-description/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Course Description
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../exploration-not-competition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Exploration not Competition
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../process/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Process
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../personas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Personas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Concepts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tables
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../activities/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Activities
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../lessons/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Discussions and Lesson Plans
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../prompts/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Prompts
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../sims/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MicroSims
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_13" id="__nav_13_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kits
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_13_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_13">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Kits
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13_1" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="./" class="md-nav__link md-nav__link--active">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    H-Bridge Simulator
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link md-nav__link--active" for="__nav_13_1" id="__nav_13_1_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_13_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_13_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    H-Bridge Simulator
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="03-move-pixel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Move a Pixel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="05-rainbow-cycle/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rainbow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="07-show-segments/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Show the Parts of the H
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="08-animate-segments/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Walk Through the Parts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="09-animate-forward/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Follow the Forward Current
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="10-fwd-rev/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Forward and Reverse
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="11-fwd-rev-current/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Flowing Current
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="20-motor-test/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Motor Test
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="21-stop-motors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stop the Motor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="23-switch-test/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Switch Test
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="24-switch-debounce/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Switch Debounce
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="25-switch-leds/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Switches Control the LEDs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="30-full-demo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Full Demo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../promoting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Promoting Robot Day
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../topic-list/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topic Lists
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Parts and Kits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../scaling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Scaling
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary of Terms
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../license/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    License
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../contact/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contact
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#what-is-an-h-bridge" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is an H-bridge?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wiring" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wiring
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Wiring">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#led-layout" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LED layout
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-configuration-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The configuration file
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getting-started" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Getting started
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Getting started">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#with-thonny-easiest" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        With Thonny (easiest)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#with-the-upload-script" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        With the upload script
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-lessons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The lessons
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#settings-you-can-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Settings you can change
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Robot Day Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="./" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Kits
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="./" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    H-Bridge Simulator
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="h-bridge-simulator-kit">H-Bridge Simulator Kit</h1>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/rtaaIjR2qmY?si=wnOkmseFNSZRSSjz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<p>The H-Bridge Simulator lets you <strong>see</strong> how a robot makes a motor spin
+forwards and backwards. Four switches, a strip of 28 color LEDs bent into
+the shape of the letter <strong>H</strong>, and a real DC motor show what happens when
+current flows (or doesn't) through each part of the circuit.</p>
+<ul>
+<li>Close the <strong>upper left</strong> and <strong>lower right</strong> switches: blue "current"
+  flows across the H and the motor spins one way.</li>
+<li>Close the <strong>upper right</strong> and <strong>lower left</strong> switches: green current flows
+  the other way and the motor reverses.</li>
+<li>Close both switches on the <strong>same side</strong>: that side of the H turns red.
+  That's a <strong>short circuit</strong>!</li>
+</ul>
+<p>The kit comes with a series of short MicroPython programs. Each one adds
+one new idea, starting with lighting a single LED and ending with the full
+simulator. All the code is in the
+<a href="https://github.com/dmccreary/robot-day/tree/main/src/kits/h-bridge-sim"><code>src/kits/h-bridge-sim</code></a>
+folder of this site's GitHub repository.</p>
+<h2 id="what-is-an-h-bridge">What is an H-bridge?</h2>
+<p>A DC motor spins one way when current goes through it from left to right,
+and the other way when current goes from right to left. An H-bridge is four
+switches arranged around the motor like the letter H:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span></pre></div></td><td class="code"><div><pre><span></span><code>        + power
+     ┌─────┴─────┐
+  UPPER        UPPER
+  LEFT         RIGHT
+     │           │
+     ├──(MOTOR)──┤
+     │           │
+  LOWER        LOWER
+  LEFT         RIGHT
+     └─────┬─────┘
+        ground
+</code></pre></div></td></tr></table></div>
+<table>
+<thead>
+<tr>
+<th>Switches closed</th>
+<th>Current path</th>
+<th>Motor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>upper left + lower right</td>
+<td>down the left, <strong>left → right</strong> through the motor, down the right</td>
+<td><strong>forward</strong></td>
+</tr>
+<tr>
+<td>upper right + lower left</td>
+<td>down the right, <strong>right → left</strong> through the motor, down the left</td>
+<td><strong>reverse</strong></td>
+</tr>
+<tr>
+<td>upper left + lower left (or both right)</td>
+<td>straight from power to ground, skipping the motor</td>
+<td><strong>short circuit!</strong></td>
+</tr>
+<tr>
+<td>any other combination</td>
+<td>no complete path</td>
+<td>off</td>
+</tr>
+</tbody>
+</table>
+<p>A short circuit sends current from power straight to ground with nothing
+in between to slow it down. In a real circuit that can make wires and parts
+very hot, so the simulator shows it in red and keeps the motor off.</p>
+<p>Robot motor driver chips do exactly this job, using tiny electronic
+switches called transistors instead of the switches in this kit. See the
+<a href="../../activities/h-bridge/">H-Bridge activity</a> for more background.</p>
+<h2 id="parts">Parts</h2>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cytron Maker Pi RP2040</td>
+<td>microcontroller board with a built-in two-motor driver</td>
+</tr>
+<tr>
+<td>NeoPixel (WS2812B) LED strip, 28 pixels</td>
+<td>laid out in an H shape</td>
+</tr>
+<tr>
+<td>4 switches</td>
+<td>each connects its pin to GND when closed</td>
+</tr>
+<tr>
+<td>Small DC gear motor</td>
+<td>plugged into the <strong>MOTOR 2</strong> port</td>
+</tr>
+<tr>
+<td>USB cable</td>
+<td>for power and programming</td>
+</tr>
+</tbody>
+</table>
+<p>The board runs MicroPython. The kit was tested with MicroPython 1.24.</p>
+<h2 id="wiring">Wiring</h2>
+<p>Every pin number lives in one file, <code>config.py</code>. If you wire something
+differently, change it there and every program follows.</p>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Pin</th>
+<th><code>config.py</code> name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NeoPixel strip data</td>
+<td>GP12</td>
+<td><code>NEOPIXEL_PIN</code></td>
+</tr>
+<tr>
+<td>Upper left switch</td>
+<td>GP2</td>
+<td><code>UPPER_LEFT_SWITCH_PIN</code></td>
+</tr>
+<tr>
+<td>Lower left switch</td>
+<td>GP3</td>
+<td><code>LOWER_LEFT_SWITCH_PIN</code></td>
+</tr>
+<tr>
+<td>Upper right switch</td>
+<td>GP14</td>
+<td><code>UPPER_RIGHT_SWITCH_PIN</code></td>
+</tr>
+<tr>
+<td>Lower right switch</td>
+<td>GP13</td>
+<td><code>LOWER_RIGHT_SWITCH_PIN</code></td>
+</tr>
+<tr>
+<td>Motor forward (M2A)</td>
+<td>GP10</td>
+<td><code>MOTOR_FORWARD_PIN</code></td>
+</tr>
+<tr>
+<td>Motor reverse (M2B)</td>
+<td>GP11</td>
+<td><code>MOTOR_REVERSE_PIN</code></td>
+</tr>
+</tbody>
+</table>
+<p>The other side of each switch goes to <strong>GND</strong>. The programs turn on each
+pin's internal pull-up resistor, so a pin reads <strong>1 when its switch is
+open</strong> and <strong>0 when it is closed</strong>.</p>
+<div class="admonition note">
+<p class="admonition-title">Why MOTOR 2 and not MOTOR 1?</p>
+<p>On the board this kit was built with, the MOTOR 1 forward signal (GP8)
+does not reach the motor driver, so a motor on MOTOR 1 could only spin
+one way. The motor was moved to MOTOR 2. If your board's MOTOR 1 works,
+you can use it by setting the motor pins in <code>config.py</code> to 8 and 9.</p>
+</div>
+<h3 id="led-layout">LED layout</h3>
+<p>These are the pixel numbers in the H:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span></pre></div></td><td class="code"><div><pre><span></span><code>   UPPER LEFT          UPPER RIGHT
+   10 (top)             9 (top)
+   11                   8
+   12                   7
+   13                   6
+   14                   5
+     20 21 22 23 24 25 26 27     &lt;- MIDDLE (the motor)
+   15                   4
+   16                   3
+   17                   2
+   18                   1
+   19 (bottom)          0 (bottom)
+   LOWER LEFT          LOWER RIGHT
+</code></pre></div></td></tr></table></div>
+<p><a href="07-show-segments/">Lesson 7</a> lights each part in its own color so you can
+check that this matches your strip.</p>
+<h2 id="the-configuration-file">The configuration file</h2>
+<p><code>config.py</code> describes the kit's hardware. Every program starts with
+<code>import config</code> and then uses names like <code>config.NEOPIXEL_PIN</code> instead of
+typing pin numbers.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span>
+<span class="normal">17</span>
+<span class="normal">18</span>
+<span class="normal">19</span>
+<span class="normal">20</span>
+<span class="normal">21</span>
+<span class="normal">22</span>
+<span class="normal">23</span>
+<span class="normal">24</span>
+<span class="normal">25</span>
+<span class="normal">26</span>
+<span class="normal">27</span>
+<span class="normal">28</span>
+<span class="normal">29</span>
+<span class="normal">30</span>
+<span class="normal">31</span>
+<span class="normal">32</span>
+<span class="normal">33</span>
+<span class="normal">34</span>
+<span class="normal">35</span>
+<span class="normal">36</span>
+<span class="normal">37</span>
+<span class="normal">38</span>
+<span class="normal">39</span>
+<span class="normal">40</span>
+<span class="normal">41</span>
+<span class="normal">42</span>
+<span class="normal">43</span>
+<span class="normal">44</span>
+<span class="normal">45</span>
+<span class="normal">46</span>
+<span class="normal">47</span>
+<span class="normal">48</span>
+<span class="normal">49</span>
+<span class="normal">50</span>
+<span class="normal">51</span>
+<span class="normal">52</span>
+<span class="normal">53</span>
+<span class="normal">54</span>
+<span class="normal">55</span>
+<span class="normal">56</span>
+<span class="normal">57</span>
+<span class="normal">58</span>
+<span class="normal">59</span>
+<span class="normal">60</span>
+<span class="normal">61</span>
+<span class="normal">62</span>
+<span class="normal">63</span>
+<span class="normal">64</span>
+<span class="normal">65</span>
+<span class="normal">66</span>
+<span class="normal">67</span>
+<span class="normal">68</span>
+<span class="normal">69</span>
+<span class="normal">70</span>
+<span class="normal">71</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="c1"># Hardware configuration for the Cytron Maker Pi RP2040</span>
+<span class="c1"># H-Bridge Simulator: four switches, a 28-pixel NeoPixel strip that draws</span>
+<span class="c1"># the current flow, and a real DC motor.</span>
+<span class="c1"># Every program in this folder imports this file instead of repeating pin</span>
+<span class="c1"># numbers, so the whole kit only needs to be described in one place.</span>
+
+<span class="c1"># ---------------------------------------------------------------------------</span>
+<span class="c1"># NeoPixel LED strip that draws the H-bridge</span>
+<span class="c1"># ---------------------------------------------------------------------------</span>
+<span class="n">NEOPIXEL_PIN</span> <span class="o">=</span> <span class="mi">12</span>
+<span class="n">NUMBER_PIXELS</span> <span class="o">=</span> <span class="mi">28</span>
+
+<span class="c1"># The strip is laid out in the shape of the letter H.</span>
+<span class="c1"># These lists say which pixels make up each part of the H.</span>
+<span class="c1"># The first pixel in each list is the one closest to where the strip</span>
+<span class="c1"># starts, so the order matches the way the strip is wired.</span>
+<span class="c1">#</span>
+<span class="c1">#        UPPER LEFT          UPPER RIGHT</span>
+<span class="c1">#        10 (top)             9 (top)</span>
+<span class="c1">#        11                   8</span>
+<span class="c1">#        12                   7</span>
+<span class="c1">#        13                   6</span>
+<span class="c1">#        14                   5</span>
+<span class="c1">#          20 21 22 23 24 25 26 27     &lt;- MIDDLE (the motor)</span>
+<span class="c1">#        15                   4</span>
+<span class="c1">#        16                   3</span>
+<span class="c1">#        17                   2</span>
+<span class="c1">#        18                   1</span>
+<span class="c1">#        19 (bottom)          0 (bottom)</span>
+<span class="c1">#        LOWER LEFT          LOWER RIGHT</span>
+<span class="c1">#</span>
+<span class="n">LOWER_RIGHT_PIXELS</span> <span class="o">=</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">]</span>
+<span class="n">UPPER_RIGHT_PIXELS</span> <span class="o">=</span> <span class="p">[</span><span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">9</span><span class="p">]</span>
+<span class="n">UPPER_LEFT_PIXELS</span> <span class="o">=</span> <span class="p">[</span><span class="mi">10</span><span class="p">,</span> <span class="mi">11</span><span class="p">,</span> <span class="mi">12</span><span class="p">,</span> <span class="mi">13</span><span class="p">,</span> <span class="mi">14</span><span class="p">]</span>
+<span class="n">LOWER_LEFT_PIXELS</span> <span class="o">=</span> <span class="p">[</span><span class="mi">15</span><span class="p">,</span> <span class="mi">16</span><span class="p">,</span> <span class="mi">17</span><span class="p">,</span> <span class="mi">18</span><span class="p">,</span> <span class="mi">19</span><span class="p">]</span>
+<span class="n">MIDDLE_LEFT_PIXELS</span> <span class="o">=</span> <span class="p">[</span><span class="mi">20</span><span class="p">,</span> <span class="mi">21</span><span class="p">,</span> <span class="mi">22</span><span class="p">,</span> <span class="mi">23</span><span class="p">]</span>
+<span class="n">MIDDLE_RIGHT_PIXELS</span> <span class="o">=</span> <span class="p">[</span><span class="mi">24</span><span class="p">,</span> <span class="mi">25</span><span class="p">,</span> <span class="mi">26</span><span class="p">,</span> <span class="mi">27</span><span class="p">]</span>
+
+<span class="c1"># The pixels that current flows through, in the order it flows.</span>
+<span class="c1"># FORWARD:  down the upper left, left-to-right through the motor,</span>
+<span class="c1">#           then down the lower right to ground.</span>
+<span class="n">FORWARD_PATH</span> <span class="o">=</span> <span class="p">[</span><span class="mi">10</span><span class="p">,</span> <span class="mi">11</span><span class="p">,</span> <span class="mi">12</span><span class="p">,</span> <span class="mi">13</span><span class="p">,</span> <span class="mi">14</span><span class="p">,</span>
+                <span class="mi">20</span><span class="p">,</span> <span class="mi">21</span><span class="p">,</span> <span class="mi">22</span><span class="p">,</span> <span class="mi">23</span><span class="p">,</span> <span class="mi">24</span><span class="p">,</span> <span class="mi">25</span><span class="p">,</span> <span class="mi">26</span><span class="p">,</span> <span class="mi">27</span><span class="p">,</span>
+                <span class="mi">4</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">]</span>
+<span class="c1"># REVERSE:  down the upper right, right-to-left through the motor,</span>
+<span class="c1">#           then down the lower left to ground.</span>
+<span class="n">REVERSE_PATH</span> <span class="o">=</span> <span class="p">[</span><span class="mi">9</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span>
+                <span class="mi">27</span><span class="p">,</span> <span class="mi">26</span><span class="p">,</span> <span class="mi">25</span><span class="p">,</span> <span class="mi">24</span><span class="p">,</span> <span class="mi">23</span><span class="p">,</span> <span class="mi">22</span><span class="p">,</span> <span class="mi">21</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span>
+                <span class="mi">15</span><span class="p">,</span> <span class="mi">16</span><span class="p">,</span> <span class="mi">17</span><span class="p">,</span> <span class="mi">18</span><span class="p">,</span> <span class="mi">19</span><span class="p">]</span>
+
+<span class="c1"># ---------------------------------------------------------------------------</span>
+<span class="c1"># H-bridge switches</span>
+<span class="c1"># Each switch connects its pin to GND (ground) when it is closed.</span>
+<span class="c1"># The programs turn on the pin&#39;s internal &quot;pull-up&quot; resistor, so a pin</span>
+<span class="c1"># reads 1 when its switch is open and 0 when its switch is closed.</span>
+<span class="c1"># ---------------------------------------------------------------------------</span>
+<span class="n">UPPER_LEFT_SWITCH_PIN</span> <span class="o">=</span> <span class="mi">2</span>
+<span class="n">LOWER_LEFT_SWITCH_PIN</span> <span class="o">=</span> <span class="mi">3</span>
+<span class="n">UPPER_RIGHT_SWITCH_PIN</span> <span class="o">=</span> <span class="mi">14</span>
+<span class="n">LOWER_RIGHT_SWITCH_PIN</span> <span class="o">=</span> <span class="mi">13</span>
+
+<span class="c1"># ---------------------------------------------------------------------------</span>
+<span class="c1"># Motor driver - MOTOR 2 port (M2A = GP10, M2B = GP11)</span>
+<span class="c1"># MOTOR 1 (GP8/GP9) is not used: on this board its GP8 forward signal does</span>
+<span class="c1"># not reach the motor driver, so the motor only turned one way.</span>
+<span class="c1"># ---------------------------------------------------------------------------</span>
+<span class="n">MOTOR_FORWARD_PIN</span> <span class="o">=</span> <span class="mi">10</span>
+<span class="n">MOTOR_REVERSE_PIN</span> <span class="o">=</span> <span class="mi">11</span>
+<span class="n">MOTOR_PWM_FREQUENCY</span> <span class="o">=</span> <span class="mi">50</span>
+<span class="n">MAX_POWER_LEVEL</span> <span class="o">=</span> <span class="mi">65535</span>  <span class="c1"># the largest number PWM accepts: always on</span>
+<span class="n">POWER_LEVEL</span> <span class="o">=</span> <span class="mi">30000</span>      <span class="c1"># how fast the motor runs, 0 to MAX_POWER_LEVEL</span>
+</code></pre></div></td></tr></table></div>
+<h2 id="getting-started">Getting started</h2>
+<h3 id="with-thonny-easiest">With Thonny (easiest)</h3>
+<ol>
+<li>Plug the board into your computer with the USB cable.</li>
+<li>Open <a href="https://thonny.org">Thonny</a> and choose the <strong>MicroPython (Raspberry
+   Pi Pico)</strong> interpreter in the bottom-right corner.</li>
+<li>Copy <code>config.py</code> to the board: open it, then choose <strong>File → Save as… →
+   Raspberry Pi Pico</strong>. Every program needs it.</li>
+<li>Open a lesson and press the green <strong>Run</strong> button.</li>
+<li>Press the red <strong>Stop</strong> button to end it.</li>
+</ol>
+<h3 id="with-the-upload-script">With the upload script</h3>
+<p>From the kit folder, with
+<a href="https://docs.micropython.org/en/latest/reference/mpremote.html">mpremote</a>
+installed (<code>pip install mpremote</code>):</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span></pre></div></td><td class="code"><div><pre><span></span><code>./upload-code.sh<span class="w">                    </span><span class="c1"># copy every .py file to the board</span>
+./upload-code.sh<span class="w"> </span><span class="m">30</span>-full-demo.py<span class="w">    </span><span class="c1"># copy just one file</span>
+</code></pre></div></td></tr></table></div>
+<p>The script finds the board by itself. Only one program can talk to the
+board at a time, so disconnect Thonny first (<strong>Run → Disconnect</strong>), or the
+script will tell you the port is busy.</p>
+<h2 id="the-lessons">The lessons</h2>
+<p>Do the lessons in order. Each one adds one new idea.</p>
+<table>
+<thead>
+<tr>
+<th>Lesson</th>
+<th>What it does</th>
+<th>New idea</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="03-move-pixel/">3. Move a Pixel</a></td>
+<td>A red dot runs along the strip</td>
+<td>NeoPixels, colors, <code>for</code> loops</td>
+</tr>
+<tr>
+<td><a href="05-rainbow-cycle/">5. Rainbow</a></td>
+<td>A spinning rainbow</td>
+<td>functions that return a value, <code>if / elif / else</code></td>
+</tr>
+<tr>
+<td><a href="07-show-segments/">7. Show the Parts of the H</a></td>
+<td>Colors the six parts of the H</td>
+<td>lists, and lists inside a list</td>
+</tr>
+<tr>
+<td><a href="08-animate-segments/">8. Walk Through the Parts</a></td>
+<td>A dot walks through each part in turn</td>
+<td>loops inside loops</td>
+</tr>
+<tr>
+<td><a href="09-animate-forward/">9. Follow the Forward Current</a></td>
+<td>A blue dot follows the <strong>forward</strong> current path</td>
+<td>a path made of a list of pixels</td>
+</tr>
+<tr>
+<td><a href="10-fwd-rev/">10. Forward and Reverse</a></td>
+<td>Forward in blue, then <strong>reverse</strong> in green</td>
+<td>writing your own function</td>
+</tr>
+<tr>
+<td><a href="11-fwd-rev-current/">11. Flowing Current</a></td>
+<td>A stream of dots flows along each path</td>
+<td>the <code>%</code> (remainder) trick for animation</td>
+</tr>
+<tr>
+<td><a href="20-motor-test/">20. Motor Test</a></td>
+<td>Motor: forward, stop, reverse, stop…</td>
+<td>PWM motor control, <code>try / finally</code></td>
+</tr>
+<tr>
+<td><a href="21-stop-motors/">21. Stop the Motor</a></td>
+<td>Turns the motor off</td>
+<td>a safety program</td>
+</tr>
+<tr>
+<td><a href="23-switch-test/">23. Switch Test</a></td>
+<td>Prints when each switch opens or closes</td>
+<td>reading inputs, pull-up resistors</td>
+</tr>
+<tr>
+<td><a href="24-switch-debounce/">24. Switch Debounce</a></td>
+<td>The same, without the extra "bounce" messages</td>
+<td>debouncing</td>
+</tr>
+<tr>
+<td><a href="25-switch-leds/">25. Switches Control the LEDs</a></td>
+<td>The switches draw the current on the LEDs</td>
+<td>deciding what's happening from several inputs</td>
+</tr>
+<tr>
+<td><a href="30-full-demo/">30. Full Demo</a></td>
+<td>Switches control the LEDs <strong>and</strong> the motor</td>
+<td>putting it all together</td>
+</tr>
+</tbody>
+</table>
+<p>The board also has a <code>main.py</code> file. The board runs <code>main.py</code> by itself
+every time it powers on, and this kit's <code>main.py</code> starts the
+<a href="30-full-demo/">full demo</a>. That way the simulator works as soon as you
+plug it in, with no computer needed.</p>
+<h2 id="settings-you-can-change">Settings you can change</h2>
+<p>All of these are in <code>config.py</code>:</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>POWER_LEVEL</code></td>
+<td>Motor speed, from 0 to 65535. The kit uses 30000. Small motors may not start below about 20000.</td>
+</tr>
+<tr>
+<td><code>MOTOR_PWM_FREQUENCY</code></td>
+<td>How many times a second the motor power is switched on and off (50).</td>
+</tr>
+<tr>
+<td><code>FORWARD_PATH</code>, <code>REVERSE_PATH</code></td>
+<td>The pixels the current flows through, in order.</td>
+</tr>
+<tr>
+<td><code>..._PIXELS</code> lists</td>
+<td>Which pixels make up each part of the H.</td>
+</tr>
+<tr>
+<td>pin numbers</td>
+<td>Where everything is plugged in.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ImportError: no module named 'config'</code></td>
+<td>Copy <code>config.py</code> to the board.</td>
+</tr>
+<tr>
+<td>The upload script says it can't open the port</td>
+<td>Thonny (or another program) is connected. Use <strong>Run → Disconnect</strong> in Thonny.</td>
+</tr>
+<tr>
+<td>The motor keeps running after a program stops</td>
+<td>Run <a href="21-stop-motors/">lesson 21</a>, or unplug the USB cable.</td>
+</tr>
+<tr>
+<td>The motor only spins one way</td>
+<td>Press the <strong>M2A</strong> and <strong>M2B</strong> buttons on the board. If both directions work there, check <code>MOTOR_FORWARD_PIN</code> and <code>MOTOR_REVERSE_PIN</code> in <code>config.py</code>. If one button doesn't work, that side of the motor driver or its connector is faulty, so try the other motor port.</td>
+</tr>
+<tr>
+<td>The motor hums but doesn't turn</td>
+<td>Raise <code>POWER_LEVEL</code> in <code>config.py</code>.</td>
+</tr>
+<tr>
+<td>The wrong part of the H lights up</td>
+<td>Run <a href="07-show-segments/">lesson 7</a> and fix the pixel lists and paths in <code>config.py</code>.</td>
+</tr>
+<tr>
+<td>One flip of a switch prints two messages</td>
+<td>That's switch bounce. <a href="24-switch-debounce/">Lesson 24</a> shows how to fix it.</td>
+</tr>
+<tr>
+<td>The board stops answering</td>
+<td>Unplug the USB cable and plug it back in.</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../../sims/pwm/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Pulse-Width Modulation">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Pulse-Width Modulation
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="03-move-pixel/" class="md-footer__link md-footer__link--next" aria-label="Next: Move a Pixel">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Move a Pixel
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["content.code.copy", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "toc.follow", "navigation.top", "navigation.footer"], "search": "../../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="../../js/copy-text.js"></script>
+      
+    
+  </body>
+</html>
