@@ -530,6 +530,14 @@ use every station's idea at once.
 
 ## Badges and Goodbye
 
+![Round Robot Expert badge. A blue ring says The Thinking Spot across the top and Robot Expert across the bottom, with a gold star on each side. A smiling cartoon robot car sits in the middle.](../img/robot-expert-badge.png){ width="240" align="right" }
+
+Students who finish every station earn the round **Robot Expert** badge.
+Download the [PNG](../img/robot-expert-badge.png) for printing on round
+sticker labels, or the [SVG](../img/robot-expert-badge.svg), which stays
+sharp at any size. To change the words or colors, edit the settings at the
+top of `src/badge/make_robot_expert_badge.py` and run it again.
+
 Students bring their checklists back to Table 1.
 
 1. **Say:** "Can I see your checklist? Wow, you finished every station!
