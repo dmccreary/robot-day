@@ -51,6 +51,11 @@ at the Batteries table here!*
 
 ## Table Activities
 
+!!! tip "New: ten stations on five tables"
+    For a smaller room, see [Robot Day Stations](stations/index.md). It lays out
+    ten 3-to-5-minute stations, two per table, with a floor plan, a script
+    for each station and a student checklist.
+
 A typical list of tables for a large 24'x36' foot room will have the following tables:
 
 1. Welcome and Checkin Table

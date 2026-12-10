@@ -1,0 +1,382 @@
+/* Robot Day Stations printables: student checklist and station signs.
+   Every sheet is one US Letter page (8.5 x 11 in), printed with no page
+   margins. Sizes are in inches and points so the screen preview matches
+   the printout. Same look as the kits' How to Demo guides. */
+
+:root {
+  --ink: #1f2933;
+  --muted: #52606d;
+  --line: #9aa5b1;
+  --tint: #f3f5f7;
+  --blue: #1565c0;
+  /* one color per table, used on the signs */
+  --t1: #2e7d32;
+  --t2: #1565c0;
+  --t3: #c25400;
+  --t4: #6b2fa0;
+  --t5: #c62828;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #d9dee3;
+  color: var(--ink);
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  line-height: 1.2;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+@page {
+  size: letter;
+  margin: 0;
+}
+
+/* ---------- screen toolbar ---------- */
+
+.toolbar {
+  width: 8.5in;
+  margin: 0.3in auto 0.15in;
+  display: flex;
+  align-items: center;
+  gap: 0.15in;
+  color: var(--muted);
+  font-size: 10pt;
+}
+
+.toolbar button {
+  flex: none;
+  font: inherit;
+  font-weight: 600;
+  padding: 6px 14px;
+  border: 1px solid var(--blue);
+  border-radius: 4px;
+  background: var(--blue);
+  color: #fff;
+  cursor: pointer;
+}
+
+/* ---------- the sheet ---------- */
+
+.sheet {
+  position: relative;
+  width: 8.5in;
+  height: 11in;
+  margin: 0 auto 0.4in;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.18);
+}
+
+/* dashed cut guides */
+.cut-h,
+.cut-v {
+  position: absolute;
+  border: 0 dashed var(--line);
+}
+.cut-h { left: 0; right: 0; top: 5.5in; border-top-width: 1pt; }
+.cut-v { top: 0; bottom: 0; left: 4.25in; border-left-width: 1pt; }
+
+/* ---------- student checklist: four quarter-sheet cards ---------- */
+
+.cards {
+  display: grid;
+  grid-template-columns: 4.25in 4.25in;
+  grid-template-rows: 5.5in 5.5in;
+}
+
+.card {
+  padding: 0.32in 0.36in 0.26in 0.4in;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-head {
+  display: flex;
+  align-items: center;
+  gap: 8pt;
+}
+
+.robot-icon {
+  flex: none;
+  width: 0.42in;
+  height: 0.42in;
+}
+
+.card h1 {
+  margin: 0;
+  font-size: 17pt;
+  letter-spacing: -0.01em;
+}
+
+.card .name {
+  display: flex;
+  align-items: flex-end;
+  gap: 5pt;
+  margin: 9pt 0 8pt;
+  font-size: 12pt;
+}
+
+.card .name span {
+  flex: 1;
+  height: 0.3in;
+  border-bottom: 1.2pt solid var(--ink);
+}
+
+.stations {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.stations li {
+  display: grid;
+  grid-template-columns: 0.27in 0.27in 1fr;
+  align-items: center;
+  column-gap: 5pt;
+  height: 0.33in;
+}
+
+/* a small gap after every second station: one table's pair */
+.stations li:nth-child(2n):not(:last-child) { margin-bottom: 4pt; }
+
+.box {
+  width: 0.24in;
+  height: 0.24in;
+  border: 1.3pt solid var(--ink);
+  border-radius: 2pt;
+}
+
+.num {
+  font-size: 11pt;
+  font-weight: 700;
+  text-align: right;
+}
+
+.what b {
+  display: block;
+  font-size: 11pt;
+}
+
+.what small {
+  display: block;
+  font-size: 7.5pt;
+  color: var(--muted);
+}
+
+.card .finish {
+  margin: auto 0 0;
+  padding-top: 5pt;
+  border-top: 1pt solid var(--line);
+  font-size: 8.5pt;
+  color: var(--muted);
+}
+
+/* ---------- station signs: two per sheet ---------- */
+
+.sign {
+  height: 5.5in;
+  padding: 0.42in 0.55in 0.38in;
+  display: flex;
+  flex-direction: column;
+  --c: var(--blue);
+}
+
+.sign.t1 { --c: var(--t1); }
+.sign.t2 { --c: var(--t2); }
+.sign.t3 { --c: var(--t3); }
+.sign.t4 { --c: var(--t4); }
+.sign.t5 { --c: var(--t5); }
+
+.sign-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11pt;
+  color: var(--muted);
+}
+
+.chip {
+  padding: 3pt 10pt;
+  border-radius: 20pt;
+  background: var(--c);
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.sign-main {
+  display: grid;
+  grid-template-columns: 1.7in 1fr;
+  align-items: center;
+  gap: 0.3in;
+  margin: 0.18in 0 0.2in;
+}
+
+.disc {
+  width: 1.7in;
+  height: 1.7in;
+  border-radius: 50%;
+  background: var(--c);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 76pt;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.sign h1 {
+  margin: 0;
+  font-size: 34pt;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  color: var(--c);
+}
+
+.sign .kit {
+  margin: 6pt 0 0;
+  font-size: 15pt;
+  color: var(--muted);
+}
+
+.challenge {
+  padding: 9pt 14pt 11pt;
+  border-left: 7pt solid var(--c);
+  border-radius: 0 6pt 6pt 0;
+  background: var(--tint);
+}
+
+.challenge .label {
+  display: block;
+  margin-bottom: 3pt;
+  font-size: 10pt;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--c);
+}
+
+.challenge p {
+  margin: 0;
+  font-size: 22pt;
+  line-height: 1.22;
+}
+
+.sign-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-top: auto;
+  font-size: 12pt;
+  color: var(--muted);
+}
+
+.sign-foot .next {
+  font-size: 14pt;
+  font-weight: 700;
+  color: var(--c);
+}
+
+/* ---------- the robot's rule card ---------- */
+
+.sign.rule h1 {
+  font-size: 30pt;
+  color: var(--ink);
+}
+
+.rule-code {
+  margin: 0.15in 0 0;
+  padding: 12pt 18pt;
+  border-radius: 8pt;
+  background: var(--tint);
+  font-family: Menlo, Consolas, "Courier New", monospace;
+  font-size: 21pt;
+  line-height: 1.32;
+  white-space: pre;
+}
+
+.rule-code .kw { font-weight: 700; color: var(--t5); }
+.rule-code .act { color: var(--t2); font-weight: 700; }
+
+/* ---------- tally sheet ---------- */
+
+.tally {
+  padding: 0.55in 0.6in;
+}
+
+.tally h1 {
+  margin: 0;
+  padding-bottom: 5pt;
+  border-bottom: 3pt solid var(--t1);
+  font-size: 24pt;
+}
+
+.tally .sub {
+  margin: 6pt 0 14pt;
+  font-size: 11pt;
+  color: var(--muted);
+}
+
+.counts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.25in;
+  margin-bottom: 0.3in;
+}
+
+.count {
+  height: 1.45in;
+  padding: 8pt 10pt;
+  border: 1.3pt solid var(--ink);
+  border-radius: 6pt;
+}
+
+.count b { font-size: 13pt; }
+.count small { display: block; font-size: 9pt; color: var(--muted); }
+
+.tally h2 {
+  margin: 0 0 6pt;
+  font-size: 14pt;
+}
+
+.tally table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12pt;
+}
+
+.tally td {
+  height: 0.62in;
+  border: 1pt solid var(--line);
+  padding: 0 8pt;
+}
+
+.tally td.n {
+  width: 0.45in;
+  font-weight: 700;
+  text-align: center;
+}
+
+.tally td.s { width: 2.3in; }
+
+/* ---------- print ---------- */
+
+@media print {
+  body { background: #fff; }
+  .no-print { display: none !important; }
+  .sheet {
+    margin: 0;
+    box-shadow: none;
+    break-after: page;
+  }
+  .sheet:last-of-type { break-after: auto; }
+}

@@ -14,6 +14,7 @@ nav:
   - Personas: personas.md
   - Concepts: concepts.md
   - Tables: tables.md
+  - Stations: stations/index.md
   - Activities:
     - Introduction: activities/index.md
     - Batteries: activities/batteries.md
