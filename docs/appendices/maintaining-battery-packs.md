@@ -2,7 +2,7 @@
 
 Most Robot Day robots run on four AA batteries in a plastic
 battery pack, such as the black 4×AA holders that come with the
-[2WD robot car chassis kits](../kits.md). Between annual events the
+[2WD robot car chassis kits](../parts.md). Between annual events the
 robots sit in storage bins. When you open the bins a year later you
 will often find dead batteries and a white or blue-green crust on the
 battery contacts. Even after you put in fresh batteries, the corroded

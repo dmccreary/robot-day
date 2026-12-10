@@ -65,9 +65,11 @@ nav:
     - sims/index.md
     - sims/learning-graph/index.md
     - sims/pwm/index.md
+  
   - Kits:
+    - Overview of Robot Day Kits: kits/index.md
     - H-Bridge Simulator:
-      - Introduction: kits/h-bridge-sim/index.md
+      - kits/h-bridge-sim/index.md
       - Move a Pixel: kits/h-bridge-sim/03-move-pixel.md
       - Rainbow: kits/h-bridge-sim/05-rainbow-cycle.md
       - Show the Parts of the H: kits/h-bridge-sim/07-show-segments.md
@@ -84,7 +86,7 @@ nav:
     - Spinner Spiral: kits/spinner-spiral/index.md
   - Promoting Robot Day: promoting.md
   - Topic Lists: topic-list.md
-  - Parts and Kits: kits.md
+  - Parts and Kits: parts.md
   - Scaling: scaling.md
   - Glossary of Terms: glossary.md
   - Appendices:
