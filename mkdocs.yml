@@ -81,6 +81,7 @@ nav:
       - Switch Debounce: kits/h-bridge-sim/24-switch-debounce.md
       - Switches Control the LEDs: kits/h-bridge-sim/25-switch-leds.md
       - Full Demo: kits/h-bridge-sim/30-full-demo.md
+    - Spinner Spiral: kits/spinner-spiral/index.md
   - Promoting Robot Day: promoting.md
   - Topic Lists: topic-list.md
   - Parts and Kits: kits.md

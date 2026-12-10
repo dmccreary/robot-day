@@ -1,0 +1,321 @@
+/* How to Demo the Spinner Spiral
+   One page, sized for a single US Letter (8.5 x 11 in) sheet.
+   Same layout as the H-Bridge Simulator guide (kits/h-bridge-sim/how-to-demo.css).
+   Sizes are in points/inches so the screen preview matches the printout. */
+
+:root {
+  --ink: #1f2933;
+  --muted: #52606d;
+  --line: #cbd2d9;
+  --blue: #1565c0;
+  --green: #2e7d32;
+  --red: #c62828;
+  --amber: #b45309;
+  --amber-bg: #fff7e6;
+  --purple: #6b2fa0;
+  --purple-bg: #f3ebf9;
+  --tint: #f3f5f7;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #d9dee3;
+  color: var(--ink);
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 9.5pt;
+  line-height: 1.28;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* ---------- the sheet ---------- */
+
+.page {
+  width: 8.5in;
+  min-height: 11in;
+  margin: 0 auto 0.4in;
+  padding: 0.4in 0.5in;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.18);
+}
+
+.toolbar {
+  width: 8.5in;
+  margin: 0.3in auto 0.15in;
+  display: flex;
+  align-items: center;
+  gap: 0.15in;
+  color: var(--muted);
+  font-size: 10pt;
+}
+
+.toolbar button {
+  font: inherit;
+  font-weight: 600;
+  padding: 6px 14px;
+  border: 1px solid var(--blue);
+  border-radius: 4px;
+  background: var(--blue);
+  color: #fff;
+  cursor: pointer;
+}
+
+/* ---------- type ---------- */
+
+h1 {
+  margin: 0;
+  font-size: 22pt;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+
+h2 {
+  margin: 0 0 2pt;
+  font-size: 11pt;
+  color: var(--blue);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+p { margin: 0 0 4pt; }
+
+ol { margin: 0; }
+
+.title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.2in;
+  border-bottom: 3pt solid var(--blue);
+  padding-bottom: 4pt;
+  margin-bottom: 7pt;
+}
+
+.subtitle {
+  margin: 3pt 0 0;
+  color: var(--muted);
+  font-size: 10pt;
+}
+
+.spiral-icon {
+  flex: none;
+  width: 0.62in;
+  height: 0.62in;
+}
+
+.say, .ask {
+  display: inline-block;
+  padding: 0 4pt;
+  border-radius: 3pt;
+  font-size: 7.5pt;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  vertical-align: 1pt;
+  color: #fff;
+}
+.say { background: var(--muted); }
+.ask { background: var(--amber); }
+
+section, aside { break-inside: avoid; }
+
+/* ---------- intro + diagram ---------- */
+
+.intro {
+  display: grid;
+  grid-template-columns: 1fr 2.75in;
+  gap: 0.25in;
+  align-items: start;
+  margin-bottom: 6pt;
+}
+
+.intro-text h2 + p { margin-bottom: 6pt; }
+
+.checklist { padding-left: 15pt; }
+.checklist li { margin-bottom: 1.5pt; }
+
+.diagram {
+  margin: 0;
+  padding: 4pt 5pt 4pt;
+  border: 1px solid var(--line);
+  border-radius: 6pt;
+  background: var(--tint);
+  text-align: center;
+}
+
+.diagram svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.diagram figcaption {
+  margin-top: 2pt;
+  font-size: 8pt;
+  line-height: 1.25;
+}
+
+/* board drawing */
+.board { fill: var(--purple-bg); stroke: var(--purple); stroke-width: 2; }
+
+.wire { fill: none; stroke-width: 3.5; stroke-linecap: round; }
+.wire.red   { stroke: #d32f2f; }
+.wire.black { stroke: #222; }
+
+.terminal { fill: #222; }
+.screw circle { fill: #cfd4da; stroke: #7b8794; stroke-width: 1; }
+.screw-slot path { stroke: #52606d; stroke-width: 1.6; }
+
+.motor-tag { fill: #fff; stroke: var(--purple); stroke-width: 1.4; }
+.motor-tag-text {
+  font-size: 10.5px;
+  font-weight: 700;
+  text-anchor: middle;
+  fill: var(--purple);
+}
+
+.button rect { fill: #e9e2d0; stroke: #8a8070; stroke-width: 1; }
+.button-cap circle { fill: #fbf8f0; stroke: #8a8070; stroke-width: 1; }
+.btn-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-anchor: middle;
+  fill: var(--ink);
+}
+
+.chip { fill: #333; }
+.chip-pin path { stroke: #8a8f96; stroke-width: 1.6; }
+
+.switch { fill: #cfd4da; stroke: #52606d; stroke-width: 1.2; }
+.switch-knob { fill: #333; }
+.sw-pos { font-size: 9.5px; font-weight: 700; fill: var(--purple); }
+
+.pwr-glow { fill: #2e9d44; opacity: 0.25; }
+.pwr { fill: #2e9d44; }
+
+.bracket { fill: none; stroke: var(--muted); stroke-width: 1.2; }
+
+.callout { font-size: 12px; font-weight: 700; fill: var(--ink); }
+.note { font-size: 10px; font-style: italic; fill: var(--muted); }
+
+/* ---------- numbered steps ---------- */
+
+.steps {
+  list-style: none;
+  counter-reset: step;
+  padding: 0;
+}
+
+.steps li {
+  counter-increment: step;
+  position: relative;
+  padding-left: 21pt;
+  margin-bottom: 3pt;
+}
+
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 15pt;
+  height: 15pt;
+  border-radius: 50%;
+  background: var(--blue);
+  color: #fff;
+  font-size: 8.5pt;
+  font-weight: 700;
+  line-height: 15pt;
+  text-align: center;
+}
+
+.steps.compact li { padding-left: 20pt; }
+
+.demo { margin-bottom: 5pt; }
+
+/* ---------- callouts ---------- */
+
+.rule {
+  margin: 0 0 7pt;
+  padding: 5pt 9pt;
+  border-left: 5pt solid var(--amber);
+  background: var(--amber-bg);
+  border-radius: 0 5pt 5pt 0;
+}
+.rule p { margin: 0; }
+.rule strong:first-child { color: var(--amber); }
+
+
+/* ---------- reference + troubleshooting ---------- */
+
+.bottom {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 0.25in;
+  align-items: start;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 9pt;
+}
+th, td {
+  text-align: left;
+  padding: 2.5pt 5pt;
+  border-bottom: 1px solid var(--line);
+}
+th {
+  background: var(--tint);
+  font-size: 8.5pt;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--muted);
+}
+
+.trouble { margin: 0; font-size: 9pt; }
+.trouble dt { font-weight: 700; }
+.trouble dd { margin: 0 0 3pt 10pt; }
+
+footer {
+  margin-top: 6pt;
+  padding-top: 3pt;
+  border-top: 1px solid var(--line);
+  font-size: 8pt;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* ---------- print: exactly one Letter sheet ---------- */
+
+@page {
+  size: letter portrait;
+  margin: 0;
+}
+
+@media print {
+  body { background: #fff; }
+
+  .no-print { display: none !important; }
+
+  /* The sheet is exactly one page of content. If edits make it too long,
+     it spills onto a second page instead of being cut off silently. */
+  .page {
+    width: 8.5in;
+    min-height: 0;
+    margin: 0;
+    box-shadow: none;
+  }
+}
+
+.table-note {
+  margin: 2pt 0 0;
+  font-size: 8pt;
+  color: var(--muted);
+}
