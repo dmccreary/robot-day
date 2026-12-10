@@ -29,11 +29,11 @@
          <lastmod>2026-12-10</lastmod>
     </url>
     <url>
-         <loc>https://dmccreary.github.io/robot-day/kits/</loc>
+         <loc>https://dmccreary.github.io/robot-day/license/</loc>
          <lastmod>2026-12-10</lastmod>
     </url>
     <url>
-         <loc>https://dmccreary.github.io/robot-day/license/</loc>
+         <loc>https://dmccreary.github.io/robot-day/parts/</loc>
          <lastmod>2026-12-10</lastmod>
     </url>
     <url>
@@ -154,6 +154,10 @@
     </url>
     <url>
          <loc>https://dmccreary.github.io/robot-day/appendices/maintaining-battery-packs/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/robot-day/kits/</loc>
          <lastmod>2026-12-10</lastmod>
     </url>
     <url>
@@ -298,6 +302,10 @@
     </url>
     <url>
          <loc>https://dmccreary.github.io/robot-day/sims/pwm/</loc>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/robot-day/stations/</loc>
          <lastmod>2026-12-10</lastmod>
     </url>
 </urlset>

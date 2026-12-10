@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Robot Day floor plan: ten stations on five tables</title>
+  <desc id="desc">A 30 by 10 foot room. Tables 2, 3, 4 and 5 run left to right along the back wall, holding stations 3 through 10. The Robot Corral sits in the back right corner, next to the exterior door. Table 1, with stations 1 and 2, sits on the Makerspace side at the left, next to the entrance. Students enter from the Makerspace, start at Table 1, cross to Table 2, walk right along the back wall to the corral, then return along the Makerspace side to Table 1 for their badge.</desc>
+  <defs>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#e65100"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/>
+    </marker>
+  </defs>
+
+  <!-- dimension labels -->
+  <text x="450" y="32" font-size="15" font-weight="bold" fill="#263238" text-anchor="middle">Back wall (about 30 ft)</text>
+  <text x="32" y="190" font-size="14" fill="#263238" text-anchor="middle" transform="rotate(-90 32 190)">about 10 ft</text>
+
+  <!-- floor -->
+  <rect x="60" y="50" width="780" height="280" fill="#fafafa"/>
+
+  <!-- keep-clear zone in front of the exterior door -->
+  <rect x="780" y="236" width="60" height="80" fill="#ffcdd2" opacity="0.7"/>
+  <text x="812" y="276" font-size="11" fill="#b71c1c" text-anchor="middle" transform="rotate(-90 812 276)">keep clear</text>
+
+  <!-- walls: back, left, right (with door gap), Makerspace side (with entrance gap) -->
+  <g stroke="#37474f" stroke-width="5" stroke-linecap="square">
+    <line x1="60" y1="50" x2="840" y2="50"/>
+    <line x1="60" y1="50" x2="60" y2="330"/>
+    <line x1="840" y1="50" x2="840" y2="236"/>
+    <line x1="840" y1="316" x2="840" y2="330"/>
+    <line x1="60" y1="330" x2="300" y2="330"/>
+    <line x1="420" y1="330" x2="840" y2="330"/>
+  </g>
+  <text x="864" y="276" font-size="12" fill="#263238" text-anchor="middle" transform="rotate(90 864 276)">Exterior door</text>
+
+  <!-- volunteer lane label -->
+  <text x="370" y="74" font-size="12" font-style="italic" fill="#607d8b" text-anchor="middle">volunteers stand behind the tables</text>
+
+  <!-- back-wall tables -->
+  <g fill="#e3f2fd" stroke="#1565c0" stroke-width="2">
+    <rect x="64" y="90" width="152" height="70" rx="4"/>
+    <rect x="218" y="90" width="152" height="70" rx="4"/>
+    <rect x="372" y="90" width="152" height="70" rx="4"/>
+    <rect x="526" y="90" width="152" height="70" rx="4"/>
+  </g>
+  <g stroke="#1565c0" stroke-width="1.5" stroke-dasharray="4 3">
+    <line x1="140" y1="94" x2="140" y2="156"/>
+    <line x1="294" y1="94" x2="294" y2="156"/>
+    <line x1="448" y1="94" x2="448" y2="156"/>
+    <line x1="602" y1="94" x2="602" y2="156"/>
+  </g>
+
+  <!-- station numbers and names, back wall -->
+  <g fill="#0d47a1" text-anchor="middle">
+    <g font-size="20" font-weight="bold">
+      <text x="102" y="116">3</text><text x="178" y="116">4</text>
+      <text x="256" y="116">5</text><text x="332" y="116">6</text>
+      <text x="410" y="116">7</text><text x="486" y="116">8</text>
+      <text x="564" y="116">9</text><text x="640" y="116">10</text>
+    </g>
+    <g font-size="11" fill="#263238">
+      <text x="102" y="134">Motor</text><text x="102" y="148">Direction</text>
+      <text x="178" y="134">Motor</text><text x="178" y="148">Driver</text>
+      <text x="256" y="134">Motor</text><text x="256" y="148">Speed</text>
+      <text x="332" y="134">Sensors</text>
+      <text x="410" y="134">Displays</text><text x="410" y="148">&amp; Faces</text>
+      <text x="486" y="134">Listen</text><text x="486" y="148">&amp; Talk</text>
+      <text x="564" y="134">Study</text><text x="564" y="148">Buddy</text>
+      <text x="640" y="134">Robot</text><text x="640" y="148">Rules</text>
+    </g>
+  </g>
+  <g font-size="11" font-weight="bold" fill="#546e7a" text-anchor="middle">
+    <text x="140" y="176">Table 2</text>
+    <text x="294" y="176">Table 3</text>
+    <text x="448" y="176">Table 4</text>
+    <text x="602" y="176">Table 5</text>
+  </g>
+
+  <!-- robot corral in the back right corner -->
+  <circle cx="757" cy="128" r="74" fill="#fff3e0" stroke="#ef6c00" stroke-width="3"/>
+  <text x="757" y="124" font-size="15" font-weight="bold" fill="#bf360c" text-anchor="middle">Robot Corral</text>
+  <text x="757" y="142" font-size="11" fill="#263238" text-anchor="middle">about 6 ft across</text>
+
+  <!-- Table 1 on the Makerspace side -->
+  <text x="156" y="252" font-size="11" font-weight="bold" fill="#546e7a" text-anchor="middle">Table 1</text>
+  <rect x="80" y="258" width="152" height="66" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+  <line x1="156" y1="262" x2="156" y2="320" stroke="#2e7d32" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <g text-anchor="middle">
+    <text x="118" y="282" font-size="20" font-weight="bold" fill="#1b5e20">1</text>
+    <text x="194" y="282" font-size="20" font-weight="bold" fill="#1b5e20">2</text>
+    <text x="118" y="298" font-size="11" fill="#263238">Welcome</text>
+    <text x="118" y="312" font-size="11" fill="#263238">&amp; Badges</text>
+    <text x="194" y="298" font-size="11" fill="#263238">Make It</text>
+    <text x="194" y="312" font-size="11" fill="#263238">Spin</text>
+  </g>
+
+  <!-- visitor path: enter, Table 1, across to Table 2, along the back wall to the corral -->
+  <path d="M360,400 V228 H150 V196 H668 L702,214" fill="none" stroke="#e65100" stroke-width="3" stroke-dasharray="9 6" marker-end="url(#arrow-orange)"/>
+
+  <!-- return path: corral back to Table 1 for the badge -->
+  <path d="M736,212 Q712,290 620,292 H244" fill="none" stroke="#2e7d32" stroke-width="2.5" stroke-dasharray="4 5" marker-end="url(#arrow-green)"/>
+  <text x="560" y="284" font-size="12" fill="#2e7d32" text-anchor="middle">back to Table 1 for your badge</text>
+
+  <!-- Makerspace side labels -->
+  <text x="372" y="372" font-size="13" font-weight="bold" fill="#263238">Enter and exit from the Makerspace</text>
+  <text x="630" y="350" font-size="13" fill="#263238" text-anchor="middle">Makerspace side</text>
+
+  <!-- legend -->
+  <g font-size="12" fill="#263238">
+    <line x1="60" y1="428" x2="100" y2="428" stroke="#e65100" stroke-width="3" stroke-dasharray="9 6"/>
+    <text x="108" y="432">Student path, stations 1 to 10</text>
+    <line x1="330" y1="428" x2="370" y2="428" stroke="#2e7d32" stroke-width="2.5" stroke-dasharray="4 5"/>
+    <text x="378" y="432">Return for the badge</text>
+    <rect x="560" y="420" width="16" height="16" fill="#ffcdd2"/>
+    <text x="584" y="432">Keep the door clear</text>
+  </g>
+</svg>
