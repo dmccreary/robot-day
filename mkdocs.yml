@@ -86,6 +86,8 @@ nav:
   - Parts and Kits: kits.md
   - Scaling: scaling.md
   - Glossary of Terms: glossary.md
+  - Appendices:
+    - Maintaining Battery Packs: appendices/maintaining-battery-packs.md
   - License: license.md
   - Contact: contact.md
 
