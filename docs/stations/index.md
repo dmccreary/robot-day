@@ -32,7 +32,7 @@ The stations tell one story, in order:
 | 2 | [Make It Spin](#station-2-make-it-spin-motors-and-circuits) | 1 | Build a motor circuit, then make the motor spin the other way |
 | 3 | [Motor Direction](#station-3-motor-direction-h-bridge-simulator) | 2 | Use the H-bridge switches to spin the motor both ways |
 | 4 | [Motor Driver](#station-4-motor-driver-spinner-spiral) | 2 | Spin each motor both ways with the test buttons |
-| 5 | [Motor Speed](#station-5-motor-speed-pwm) | 3 | Find the slowest speed where the motor still spins |
+| 5 | [Motor Speed](#station-5-motor-speed-pwm) | 3 | Turn the knob and find which part of the wave changes |
 | 6 | [Sensors](#station-6-sensors) | 3 | Hold your hand 10 cm from the distance sensor |
 | 7 | [Displays and Robot Faces](#station-7-displays-and-robot-faces) | 4 | Pick the right face for a robot's mood |
 | 8 | [Listen and Talk](#station-8-listen-and-talk-microphones-and-sound) | 4 | Whistle or hum to move the sound peak from low to high |
@@ -123,8 +123,11 @@ how many finished.
 ### Station 2: Make It Spin (Motors and Circuits)
 
 **Kit:** A two-AA battery pack, a small DC hobby motor with a tape flag on
-its shaft, and two alligator clip leads. See [Motors](../activities/motors.md)
-and [Batteries](../activities/batteries.md).
+its shaft, two alligator clip leads, and an optional current meter for older
+students. Print the one-page
+[How to Demo](../kits/make-it-spin/how-to-demo.html) guide for the volunteer.
+See [Motors](../activities/motors.md) and
+[Batteries](../activities/batteries.md).
 
 **Big idea:** Electricity has to flow in a loop, out of the battery, through
 the motor and back, to make the motor spin.
@@ -231,43 +234,53 @@ pack.
 
 ### Station 5: Motor Speed (PWM)
 
-**Kit:** The [PWM lab](../activities/pwm.md) box, where a knob (a
-[potentiometer](../activities/pot-lab.md)) sets the motor speed. A tablet
-showing the [PWM MicroSim](../sims/pwm/index.md). A spare motor, AA battery
-pack and clip lead for "human PWM." Optional: the
+**Kit:** The [PWM box](../activities/pwm.md): a power switch, a knob (a
+[potentiometer](../activities/pot-lab.md)), a light, and a small display that
+shows the pulses. A tablet showing the [PWM MicroSim](../sims/pwm/index.md).
+A spare motor, AA battery pack and clip lead for "human PWM." Optional: the
 [RPM Lab](https://dmccreary.github.io/stem-robots/kits/rpm-lab/), whose round
-display shows the motor's speed like a speedometer.
+display shows the motor's speed like a speedometer. Print the one-page
+[How to Demo](../kits/pwm-box/how-to-demo.html) guide for the volunteer.
 
-**Big idea:** A robot slows a motor down by switching its power on and off
-very fast. The longer the power stays on each time, the faster the motor
-spins. This is called **pulse width modulation**, or **PWM**.
+**Big idea:** A tiny computer controls power by switching it on and off very
+fast. Each burst of power is a **pulse**. The wider the pulses, the more "on"
+time: a light glows brighter and a motor spins faster. Changing the width of
+the pulses is called **pulse-width modulation**, or **PWM**.
 
 **The engagement:**
 
-1. Have the student turn the knob all the way down. The motor stops. Then
-   turn it up slowly. **Ask:** "Where does the motor start to spin?"
-2. **Ask:** "How do you think a robot makes a motor go slower?" Most students
-   say "less electricity."
-3. **Human PWM:** Have the student tap a clip lead on and off the spare
-   motor's battery pack, quickly. The motor runs, but slower than full speed.
-   **Say:** "You just did PWM by hand! The robot's chip does this thousands
-   of times every second."
-4. Show the PWM MicroSim and move its slider. **Say:** "When the line is up,
-   the power is on. The wider the 'on' part, the faster the motor."
-5. **Challenge:** "Find the slowest speed where the motor still spins." Then:
-   "Touch the wheel gently. What happens?" (A slow motor stops easily. It
-   doesn't have much push.)
-6. **Hand-off:** "You used a knob to tell the robot what speed you want. A
-   knob is a kind of sensor! Next, see sensors that let a robot notice the
-   world by itself."
+1. The box starts off. Have the student pick it up and turn on the power
+   switch. Then have them turn the knob slowly, all the way each way.
+2. **Ask:** "What do you see? Did the light dim when you turned the knob
+   down?"
+3. **Ask:** "Did the wave on the display change when you turned the knob?
+   What part of the wave changes? Does the height change?" Let them look
+   closely: the height stays the same. The **width** changes.
+4. **Say:** "The shapes that jump up to the top of the display are called
+   **pulses**. When the width of the pulses changes, we call it
+   **pulse-width modulation**, or **PWM**."
+5. Hand over the tablet with the PWM MicroSim. **Ask:** "Can you make this
+   screen look like the box?" **Say:** "The duty cycle is how much of the
+   time the pulse is on. 50% means on half the time."
+6. **Say:** "Wider pulses mean more on-time, so the light looks brighter.
+   This turns out to be a very cool way for a microcontroller to tell a motor
+   how fast to spin!"
+7. **Hand-off:** "You used a knob to tell the computer what you want. A knob
+   is a kind of sensor! Next, see sensors that let a robot notice the world
+   by itself."
 
-**Checkmark when** the student finds the slowest speed that still spins the
-motor and explains, in their own words, that more "on" time means more
-speed.
+**Checkmark when** the student says, in their own words, that turning the
+knob changes the width of the pulses, not their height.
 
-**If there's time:** **Ask:** "Why does the motor need a little power before
-it starts to move?" (Like pushing a heavy box, it takes extra push to get
-going.)
+**If there's time:**
+
+- **Human PWM:** Have the student tap a clip lead on and off the spare
+  motor's battery pack, quickly. The motor runs, but slower than full speed.
+  **Say:** "You just did PWM by hand! The robot's chip does this thousands
+  of times every second."
+- **For older students:** Have them set the MicroSim slider to 0%, then
+  100%. **Ask:** "What does the wave look like?" (A flat line along the
+  bottom: always off. A flat line along the top: always on, full speed.)
 
 ### Station 6: Sensors
 
@@ -592,7 +605,7 @@ land in the middle of the page.
   pack spares.
 - Print the [student checklists](checklist.html), the
   [station signs](signs.html) (with the rule cards and the tally sheet), and
-  the two How to Demo guides for Stations 3 and 4.
+  the four How to Demo guides for Stations 2, 3, 4 and 5.
 - Pack pencils, the badge box, sticky notes, markers, the "My Study Buddy
   would…" poster and painter's tape.
 - Load the PWM MicroSim on a tablet for Station 5.

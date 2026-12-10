@@ -5,9 +5,20 @@ kit page explains how the kit works and what you need to build it. Each kit
 also has a one-page printable guide for running a five-minute demo at a
 Robot Day table.
 
-The kits work well in this order: the H-Bridge Simulator shows *why*
-reversing the current reverses a motor, and the Spinner Spiral shows the
-same idea on a real robot motor board.
+The kits work well in this order: Make It Spin shows that a motor needs a
+complete circuit, the H-Bridge Simulator shows *why* reversing the current
+reverses a motor, the Spinner Spiral shows the same idea on a real robot
+motor board, and the PWM Box shows how a robot sets a motor's speed.
+
+## Make It Spin
+
+The simplest robot circuit: students clip a battery pack to a motor with two
+alligator clip leads, discover that the current needs a complete loop, then
+swap the wires to make the motor spin the other way. Older students can add a
+current meter to the loop.
+
+- [How to Demo Make It Spin](make-it-spin/how-to-demo.html)
+  (printable one-page guide)
 
 ## H-Bridge Simulator
 
@@ -28,6 +39,16 @@ turns.
 - [Spinner Spiral kit](spinner-spiral/index.md)
 - [How to Demo the Spinner Spiral](spinner-spiral/how-to-demo.html)
   (printable one-page guide)
+
+## PWM Box
+
+Students turn a knob and watch the pulses on a small display get wider or
+narrower as a light brightens and dims. This is pulse-width modulation (PWM),
+the same trick a robot's microcontroller uses to set a motor's speed.
+
+- [How to Demo the PWM Box](pwm-box/how-to-demo.html)
+  (printable one-page guide)
+- [PWM MicroSim](../sims/pwm/index.md)
 
 ## Buying Parts
 
