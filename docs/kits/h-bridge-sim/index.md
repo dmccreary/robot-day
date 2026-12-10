@@ -20,6 +20,12 @@ simulator. All the code is in the
 [`src/kits/h-bridge-sim`](https://github.com/dmccreary/robot-day/tree/main/src/kits/h-bridge-sim)
 folder of this site's GitHub repository.
 
+!!! tip "Showing the kit to students?"
+    Print the one-page guide
+    [How to Demo the H-Bridge Simulator](how-to-demo.html). It walks you
+    through setup, a five-minute hands-on demo, and an optional short
+    circuit demo, and fits on one 8.5 × 11 sheet.
+
 ## What is an H-bridge?
 
 A DC motor spins one way when current goes through it from left to right,

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spinner Spirals</title>
+  <link rel="stylesheet" href="spinner-spirals.css">
+</head>
+<body>
+
+<div class="screen-only">
+  <div class="toolbar">
+    <button type="button" onclick="window.print()">Print this page</button>
+    <span>Print at <strong>100% / Actual size</strong> (not "Fit to page") so every circle is
+      exactly 1 inch across.</span>
+  </div>
+
+  <div class="card">
+    <h1>Spinner Spirals</h1>
+    <p>Seventy 1-inch spiral circles to glue onto spinning motors. The sheet below prints on one
+      8.5 × 11 in page with a 0.5 in border all around.</p>
+    <ol>
+      <li>Cut out a circle along its thin gray line.</li>
+      <li>Glue the <strong>center dot</strong> onto the end of the motor shaft or hub. Keep it
+        centered so it doesn't wobble.</li>
+      <li>Spin the motor one way, then the other. In one direction the spiral seems to
+        <strong>shrink</strong> into the center. In the other it seems to <strong>grow</strong>
+        outward.</li>
+    </ol>
+    <p class="designs">Five designs, two rows each: classic, bold, double, three-color and
+      rainbow.</p>
+  </div>
+</div>
+
+<main class="sheet">
+  <svg id="spirals" xmlns="http://www.w3.org/2000/svg"
+       viewBox="0 0 750 1000" role="img"
+       aria-label="Seventy 1-inch spiral circles in 10 rows of 7"></svg>
+</main>
+
+<script>
+  // Units: 100 = 1 inch. Each circle has radius 50, so it is exactly 1 inch across.
+  // The grid fills 7.5 x 10 in, which leaves 0.5 in of paper on every side.
+  const RADIUS = 50;
+  const COLUMNS = 7;
+  const ROWS = 10;
+  const WIDTH = 750;
+  const HEIGHT = 1000;
+
+  // arms:    how many spiral arms
+  // spacing: distance from one arm to the next, measured outward (100 = 1 in)
+  // band:    how much of that spacing is colored (0.5 = half color, half white; 1 = solid)
+  // colors:  one color per arm (repeats if there are fewer colors than arms)
+  const DESIGNS = [
+    { id: "classic", arms: 1, spacing: 14.3, band: 0.5, colors: ["#111111"] },
+    { id: "bold",    arms: 1, spacing: 25,   band: 0.5, colors: ["#111111"] },
+    { id: "double",  arms: 2, spacing: 12.5, band: 0.5, colors: ["#111111"] },
+    { id: "triple",  arms: 3, spacing: 11,   band: 0.5,
+      colors: ["#d62828", "#1d4ed8", "#15803d"] },
+    { id: "rainbow", arms: 6, spacing: 8.5,  band: 1,
+      colors: ["#e53935", "#fb8c00", "#fdd835", "#43a047", "#1e88e5", "#8e24aa"] },
+  ];
+
+  // Which design goes in each row, top to bottom
+  const ROW_DESIGNS = ["classic", "classic", "bold", "bold", "double", "double",
+                       "triple", "triple", "rainbow", "rainbow"];
+
+  const SVG_NS = "http://www.w3.org/2000/svg";
+
+  function make(tag, attrs, parent) {
+    const el = document.createElementNS(SVG_NS, tag);
+    for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+    if (parent) parent.appendChild(el);
+    return el;
+  }
+
+  function point(r, angle) {
+    return (r * Math.cos(angle)).toFixed(1) + "," + (r * Math.sin(angle)).toFixed(1);
+  }
+
+  // One colored spiral band: the area between a spiral and the same spiral turned
+  // a little further around. Its width outward is the same all the way along.
+  function bandPath(a, start, sweep, thetaMax) {
+    const out = [], back = [], cap = [];
+    for (let t = 0; t <= thetaMax; t += 0.04) {
+      out.push(point(a * t, t + start));
+      back.push(point(a * t, t + start + sweep));
+    }
+    // Close the band with an arc outside the circle. A straight line here would
+    // cut right across the disc when the band is wide (like a one-arm spiral).
+    for (let s = 0; s <= sweep; s += 0.04) {
+      cap.push(point(a * thetaMax, thetaMax + start + s));
+    }
+    return "M" + out.concat(cap, back.reverse()).join("L") + "Z";
+  }
+
+  const svg = document.getElementById("spirals");
+  const defs = make("defs", {}, svg);
+  make("circle", { cx: 0, cy: 0, r: RADIUS }, make("clipPath", { id: "disc" }, defs));
+
+  for (const d of DESIGNS) {
+    const a = d.spacing * d.arms / (2 * Math.PI);          // r = a * angle
+    const sweep = d.band * 2 * Math.PI / d.arms
+                + (d.band >= 1 ? 0.03 : 0);                 // tiny overlap: no hairline gaps
+    const thetaMax = (RADIUS + 2 * d.spacing) / a;          // run past the edge, then clip
+
+    const g = make("g", { id: d.id }, defs);
+    make("circle", { cx: 0, cy: 0, r: RADIUS, fill: "#fff" }, g);
+    const arms = make("g", { "clip-path": "url(#disc)" }, g);
+    for (let k = 0; k < d.arms; k++) {
+      make("path", {
+        d: bandPath(a, k * 2 * Math.PI / d.arms, sweep, thetaMax),
+        fill: d.colors[k % d.colors.length],
+      }, arms);
+    }
+    // cut line and center mark
+    make("circle", { cx: 0, cy: 0, r: RADIUS, fill: "none",
+                     stroke: "#8a8f96", "stroke-width": 0.8 }, g);
+    make("circle", { cx: 0, cy: 0, r: 3, fill: "#fff",
+                     stroke: "#111111", "stroke-width": 0.6 }, g);
+    make("circle", { cx: 0, cy: 0, r: 0.9, fill: "#111111" }, g);
+  }
+
+  const columnStep = (WIDTH - 2 * RADIUS) / (COLUMNS - 1);
+  const rowStep = (HEIGHT - 2 * RADIUS) / (ROWS - 1);
+  for (let row = 0; row < ROWS; row++) {
+    for (let col = 0; col < COLUMNS; col++) {
+      make("use", {
+        href: "#" + ROW_DESIGNS[row],
+        x: RADIUS + col * columnStep,
+        y: RADIUS + row * rowStep,
+      }, svg);
+    }
+  }
+</script>
+</body>
+</html>

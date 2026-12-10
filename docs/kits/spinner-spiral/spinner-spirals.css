@@ -1,0 +1,101 @@
+/* Spinner Spirals
+   One US Letter sheet (8.5 x 11 in): a 7.5 x 10 in grid of 1-inch circles with
+   0.5 in of blank paper on every side. Sizes are in inches so the screen preview
+   matches the printout. */
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #d9dee3;
+  color: #1f2933;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 10pt;
+  line-height: 1.35;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* ---------- on-screen help (not printed) ---------- */
+
+.screen-only {
+  width: 8.5in;
+  margin: 0.3in auto 0.2in;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 0.15in;
+  margin-bottom: 0.15in;
+  color: #52606d;
+}
+
+.toolbar button {
+  font: inherit;
+  font-weight: 600;
+  padding: 6px 14px;
+  border: 1px solid #1565c0;
+  border-radius: 4px;
+  background: #1565c0;
+  color: #fff;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.card {
+  padding: 0.2in 0.3in;
+  background: #fff;
+  border-radius: 6pt;
+  border-top: 3pt solid #1565c0;
+}
+
+.card h1 {
+  margin: 0 0 4pt;
+  font-size: 18pt;
+}
+
+.card p { margin: 0 0 5pt; }
+.card ol { margin: 0 0 5pt; padding-left: 16pt; }
+.card li { margin-bottom: 2pt; }
+.card .designs { color: #52606d; margin: 0; }
+
+/* ---------- the sheet ---------- */
+
+.sheet {
+  width: 8.5in;
+  height: 11in;
+  margin: 0 auto 0.4in;
+  padding: 0.5in;            /* the 0.5 in border of blank paper */
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.18);
+}
+
+.sheet svg {
+  display: block;
+  width: 7.5in;
+  height: 10in;
+}
+
+/* ---------- print: exactly one Letter sheet ---------- */
+
+@page {
+  size: letter portrait;
+  margin: 0;
+}
+
+@media print {
+  body { background: #fff; }
+
+  .screen-only { display: none !important; }
+
+  .sheet {
+    margin: 0;
+    box-shadow: none;
+    overflow: hidden;   /* the grid is a fixed size; this only stops a stray blank page */
+  }
+}
