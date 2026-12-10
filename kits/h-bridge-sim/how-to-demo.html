@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Demo the H-Bridge Simulator</title>
+  <link rel="stylesheet" href="how-to-demo.css">
+</head>
+<body>
+
+<div class="toolbar no-print">
+  <button type="button" onclick="window.print()">Print this page</button>
+  <span>Prints on one 8.5 × 11 in sheet.</span>
+</div>
+
+<main class="page">
+
+  <header class="title">
+    <h1>How to Demo the H-Bridge Simulator</h1>
+    <p class="subtitle">A five-minute, hands-on demo: students flip the switches to make a
+      robot motor spin forwards <em>and</em> backwards.</p>
+  </header>
+
+  <section class="intro">
+    <div class="intro-text">
+      <h2>What it is</h2>
+      <p>A model of the circuit inside every robot's motor driver. Four switches sit around a
+        real motor in the shape of the letter <strong>H</strong>. A strip of color lights shows
+        where the electric current flows.</p>
+
+      <h2>Before the students arrive</h2>
+      <ol class="checklist">
+        <li>Plug the USB cable into a USB power bank or a computer. The demo
+          <strong>starts by itself</strong> in a few seconds. No laptop or code needed.</li>
+        <li>Turn all four switches <strong>off</strong> (open). The lights are dark and the
+          motor is still.</li>
+        <li>Quick test: close <span class="fwd">upper left + lower right</span>. Blue dots flow
+          and the motor spins. Then open both again.</li>
+        <li>Set the board where students can reach the switches and see the motor.</li>
+      </ol>
+    </div>
+
+    <figure class="diagram">
+      <svg viewBox="0 0 260 250" role="img"
+           aria-label="H-bridge: four switches around a motor, power at the top, ground at the bottom">
+        <g class="wire">
+          <line x1="130" y1="20" x2="130" y2="30"/>
+          <polyline points="80,60 80,30 180,30 180,60"/>
+          <line x1="80" y1="92" x2="80" y2="155"/>
+          <line x1="180" y1="92" x2="180" y2="155"/>
+          <line x1="80" y1="125" x2="112" y2="125"/>
+          <line x1="148" y1="125" x2="180" y2="125"/>
+          <polyline points="80,187 80,220 180,220 180,187"/>
+          <line x1="130" y1="220" x2="130" y2="230"/>
+          <line x1="116" y1="230" x2="144" y2="230"/>
+          <line x1="121" y1="236" x2="139" y2="236"/>
+          <line x1="126" y1="242" x2="134" y2="242"/>
+        </g>
+        <!-- switch blades, drawn open -->
+        <g class="blade">
+          <line x1="80" y1="60" x2="96" y2="88"/>
+          <line x1="180" y1="60" x2="164" y2="88"/>
+          <line x1="80" y1="155" x2="96" y2="183"/>
+          <line x1="180" y1="155" x2="164" y2="183"/>
+        </g>
+        <g class="node">
+          <circle cx="80" cy="60" r="3"/><circle cx="80" cy="92" r="3"/>
+          <circle cx="180" cy="60" r="3"/><circle cx="180" cy="92" r="3"/>
+          <circle cx="80" cy="155" r="3"/><circle cx="80" cy="187" r="3"/>
+          <circle cx="180" cy="155" r="3"/><circle cx="180" cy="187" r="3"/>
+          <circle cx="80" cy="125" r="3.5"/><circle cx="180" cy="125" r="3.5"/>
+        </g>
+        <circle class="motor" cx="130" cy="125" r="18"/>
+        <text class="motor-label" x="130" y="130">M</text>
+        <text class="rail-label" x="130" y="14" text-anchor="middle">+ Power</text>
+        <text class="rail-label" x="150" y="240" text-anchor="start">Ground</text>
+        <text class="sw-label fwd-fill" x="70" y="72" text-anchor="end">Upper</text>
+        <text class="sw-label fwd-fill" x="70" y="85" text-anchor="end">left</text>
+        <text class="sw-label rev-fill" x="190" y="72">Upper</text>
+        <text class="sw-label rev-fill" x="190" y="85">right</text>
+        <text class="sw-label rev-fill" x="70" y="167" text-anchor="end">Lower</text>
+        <text class="sw-label rev-fill" x="70" y="180" text-anchor="end">left</text>
+        <text class="sw-label fwd-fill" x="190" y="167">Lower</text>
+        <text class="sw-label fwd-fill" x="190" y="180">right</text>
+      </svg>
+      <figcaption><span class="fwd">Blue pair</span> = forward<br>
+        <span class="rev">Green pair</span> = reverse<br>
+        Both on one side = <span class="short">short circuit</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="demo">
+    <h2>Run the demo</h2>
+    <ol class="steps">
+      <li><strong>Introduce it.</strong> <span class="say">Say</span> "A robot's wheels have to
+        go forwards <em>and</em> backwards. This board shows the trick every robot uses: four
+        switches in the shape of an H."</li>
+      <li><strong>First challenge.</strong> <span class="ask">Ask</span> "Can you make the motor
+        spin?" Let the student flip the switches. If they get stuck, hint: "Try one switch on
+        top and one on the bottom."</li>
+      <li><strong>Forward.</strong> With <span class="fwd">upper left + lower right</span>
+        closed, blue dots flow down the left side, across the motor, and down the right side,
+        and the motor spins. <span class="ask">Ask</span> "Which way is the current going through
+        the motor?" (Left to right.)</li>
+      <li><strong>Second challenge.</strong> <span class="ask">Ask</span> "Now make the motor
+        spin the <em>other</em> way, using only the switches." They must open those two and
+        close <span class="rev">upper right + lower left</span>. Green dots flow right to left
+        and the motor reverses.</li>
+      <li><strong>The big idea.</strong> <span class="say">Say</span> "Change which switches are
+        closed, and you change which way the current goes through the motor. That changes which
+        way it spins. Inside a robot, tiny electronic switches called <em>transistors</em> do
+        this job."</li>
+      <li><strong>Reset.</strong> Open all four switches before the next group.</li>
+    </ol>
+  </section>
+
+  <aside class="rule">
+    <p><strong>Students change the switches, never the motor.</strong> The lesson is that the
+      <em>switches</em> decide which way the motor spins. Don't let anyone turn or hold the
+      motor shaft or swap the motor wires to reverse it. If the motor goes the wrong way, let
+      students fix it with the switches.</p>
+  </aside>
+
+  <section class="short-circuit">
+    <h2>If there's time: show a short circuit</h2>
+    <div class="sc-grid">
+      <ol class="steps compact">
+        <li>Start with all switches open, then close <strong>both switches on one side</strong>
+          (say, upper left + lower left).</li>
+        <li>That whole side of the H turns <span class="short">red</span> and the motor stays
+          off. (Close all four and both sides turn red.)</li>
+        <li><span class="ask">Ask</span> "Why doesn't the motor spin?" The current found a
+          shortcut from power straight to ground and skipped the motor.</li>
+      </ol>
+      <div class="sc-explain">
+        <p><span class="say">Say</span> "With nothing in the way, a huge current flows. In a
+          real circuit the wires get hot, the battery drains fast, and parts can burn out. That's
+          a <strong>short circuit</strong>. Motor driver chips are built so this can't happen by
+          accident."</p>
+        <p class="safe">It's safe on this board: the switches only signal the computer chip,
+          which shows the short in red and keeps the motor off. Never try it with real batteries
+          and wires!</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bottom">
+    <div>
+      <h2>Quick reference</h2>
+      <table>
+        <thead>
+          <tr><th>Close these switches</th><th>Lights</th><th>Motor</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Upper left + lower right</td><td><span class="fwd">Blue</span>, left → right</td><td>Forward</td></tr>
+          <tr><td>Upper right + lower left</td><td><span class="rev">Green</span>, right → left</td><td>Reverse</td></tr>
+          <tr><td>Both on one side</td><td>That side <span class="short">red</span></td><td>Off</td></tr>
+          <tr><td>Anything else</td><td>Dark</td><td>Off</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h2>If something goes wrong</h2>
+      <dl class="trouble">
+        <dt>Nothing lights up, or it stops responding</dt>
+        <dd>Unplug the USB cable, wait two seconds, and plug it back in.</dd>
+        <dt>The motor won't stop</dt>
+        <dd>Unplug the USB cable.</dd>
+        <dt>The demo stopped when a laptop was connected</dt>
+        <dd>Thonny stops it. Disconnect Thonny, then unplug and replug the board.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <footer>
+    Kit details and code: dmccreary.github.io/robot-day/kits/h-bridge-sim/
+  </footer>
+
+</main>
+</body>
+</html>
