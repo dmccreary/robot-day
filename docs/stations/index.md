@@ -1,4 +1,5 @@
 # Robot Day Stations
+(DRAFT for Dec. 12th event at The Bakken Museum)
 
 This page lays out ten hands-on stations for a Robot Day in a 30 × 10 foot
 classroom next to a Makerspace. Five six-foot tables hold two stations each.
