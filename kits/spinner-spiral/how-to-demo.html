@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Demo the Spinner Spiral</title>
+  <link rel="stylesheet" href="how-to-demo.css">
+</head>
+<body>
+
+<div class="toolbar no-print">
+  <button type="button" onclick="window.print()">Print this page</button>
+  <span>Prints on one 8.5 × 11 in sheet.</span>
+</div>
+
+<main class="page">
+
+  <header class="title">
+    <div>
+      <h1>How to Demo the Spinner Spiral</h1>
+      <p class="subtitle">A five-minute, hands-on demo: students press the test buttons on a real
+        robot motor board and use spinning spirals to see which way each motor turns.</p>
+    </div>
+    <svg class="spiral-icon" viewBox="-50 -50 100 100" aria-hidden="true">
+      <defs><clipPath id="disc"><circle r="50"/></clipPath></defs>
+      <circle r="50" fill="#fff"/>
+      <g clip-path="url(#disc)">
+        <path fill="#e53935" d="M0.0,0.0L0.6,0.1L1.3,0.2L1.9,0.5L2.5,0.8L3.0,1.3L3.5,1.8L3.9,2.4L4.2,3.1L4.4,3.9L4.5,4.7L4.6,5.5L4.5,6.4L4.3,7.3L4.0,8.2L3.5,9.1L3.0,10.0L2.3,10.8L1.5,11.6L0.6,12.3L-0.4,13.0L-1.5,13.6L-2.7,14.0L-4.0,14.4L-5.3,14.6L-6.8,14.8L-8.2,14.7L-9.7,14.6L-11.3,14.3L-12.8,13.8L-14.4,13.2L-15.9,12.4L-17.4,11.4L-18.8,10.3L-20.1,9.0L-21.4,7.6L-22.6,6.0L-23.6,4.3L-24.5,2.5L-25.3,0.5L-25.9,-1.5L-26.4,-3.7L-26.6,-5.9L-26.7,-8.2L-26.6,-10.6L-26.2,-12.9L-25.6,-15.3L-24.9,-17.7L-23.9,-20.0L-22.7,-22.3L-21.2,-24.6L-19.6,-26.7L-17.7,-28.7L-15.7,-30.6L-13.4,-32.4L-11.0,-34.0L-8.4,-35.4L-5.6,-36.6L-2.7,-37.6L0.3,-38.3L3.4,-38.8L6.6,-39.1L9.9,-39.0L13.2,-38.7L16.5,-38.2L19.8,-37.3L23.0,-36.1L26.2,-34.7L29.4,-33.0L32.4,-31.0L35.3,-28.7L38.0,-26.2L40.5,-23.4L42.8,-20.3L44.9,-17.1L46.8,-13.6L48.3,-10.0L49.6,-6.1L50.6,-2.2L51.3,1.9L51.6,6.1L51.6,10.3L51.2,14.6L50.5,18.8L49.4,23.1L48.0,27.3L46.2,31.4L44.0,35.4L41.5,39.2L38.7,42.9L35.6,46.4L32.1,49.6L28.3,52.6L24.3,55.3L20.0,57.7L15.5,59.7L10.8,61.4L5.9,62.7L0.9,63.6L-4.2,64.1L-9.4,64.2L-14.7,63.9L-20.0,63.2L-25.2,62.0L-26.1,61.7L-31.0,59.4L-35.6,56.8L-40.0,53.7L-44.2,50.4L-48.1,46.7L-51.7,42.7L-54.9,38.4L-57.8,33.9L-60.3,29.2L-62.5,24.3L-64.2,19.2L-65.5,14.0L-66.4,8.7L-66.5,7.2L-65.1,12.4L-63.3,17.3L-61.1,22.1L-58.5,26.7L-55.6,30.9L-52.4,34.9L-49.0,38.6L-45.2,41.9L-41.3,44.9L-37.2,47.6L-32.9,49.9L-28.5,51.8L-24.0,53.3L-19.4,54.4L-14.9,55.2L-10.3,55.5L-5.8,55.5L-1.3,55.2L3.1,54.5L7.3,53.4L11.5,52.0L15.4,50.3L19.1,48.3L22.6,46.0L25.9,43.5L28.9,40.8L31.7,37.8L34.1,34.7L36.3,31.5L38.2,28.1L39.8,24.6L41.0,21.0L42.0,17.4L42.6,13.8L43.0,10.2L43.0,6.7L42.7,3.2L42.2,-0.3L41.4,-3.6L40.3,-6.8L39.0,-9.8L37.5,-12.7L35.8,-15.4L33.9,-17.9L31.8,-20.2L29.6,-22.3L27.2,-24.1L24.7,-25.8L22.2,-27.2L19.6,-28.3L16.9,-29.2L14.2,-29.9L11.6,-30.3L8.9,-30.5L6.3,-30.5L3.8,-30.3L1.3,-29.8L-1.0,-29.2L-3.3,-28.4L-5.4,-27.4L-7.4,-26.2L-9.3,-25.0L-11.0,-23.6L-12.5,-22.0L-13.8,-20.4L-15.0,-18.8L-16.0,-17.0L-16.9,-15.3L-17.5,-13.5L-18.0,-11.7L-18.3,-9.9L-18.4,-8.1L-18.4,-6.4L-18.2,-4.8L-17.9,-3.2L-17.5,-1.7L-16.9,-0.3L-16.2,1.0L-15.4,2.2L-14.6,3.3L-13.6,4.3L-12.6,5.1L-11.6,5.8L-10.6,6.4L-9.5,6.8L-8.4,7.1L-7.4,7.3L-6.3,7.4L-5.3,7.4L-4.4,7.2L-3.5,7.0L-2.7,6.6L-2.0,6.2L-1.3,5.7L-0.8,5.1L-0.3,4.5L0.1,3.9L0.3,3.2L0.4,2.6L0.5,1.9L0.4,1.2L0.3,0.6L0.0,0.0Z"/>
+        <path fill="#fb8c00" d="M0.0,0.0L0.3,0.6L0.5,1.2L0.5,1.9L0.5,2.5L0.4,3.2L0.2,3.9L-0.2,4.5L-0.6,5.2L-1.1,5.7L-1.8,6.2L-2.5,6.7L-3.3,7.1L-4.2,7.3L-5.1,7.5L-6.1,7.6L-7.1,7.6L-8.2,7.4L-9.3,7.1L-10.4,6.7L-11.4,6.2L-12.5,5.5L-13.5,4.7L-14.5,3.8L-15.3,2.7L-16.2,1.5L-16.9,0.2L-17.5,-1.1L-18.0,-2.6L-18.4,-4.2L-18.6,-5.9L-18.7,-7.6L-18.6,-9.3L-18.3,-11.1L-17.9,-12.9L-17.3,-14.7L-16.5,-16.5L-15.6,-18.3L-14.4,-20.0L-13.1,-21.7L-11.7,-23.2L-10.0,-24.7L-8.2,-26.0L-6.2,-27.2L-4.1,-28.3L-1.9,-29.2L0.4,-29.9L2.9,-30.4L5.4,-30.7L8.0,-30.8L10.7,-30.7L13.3,-30.3L16.0,-29.7L18.7,-28.9L21.4,-27.8L23.9,-26.5L26.5,-24.9L28.9,-23.2L31.2,-21.1L33.3,-18.9L35.3,-16.5L37.1,-13.8L38.7,-11.0L40.1,-8.0L41.3,-4.8L42.2,-1.5L42.8,1.9L43.2,5.4L43.2,8.9L43.0,12.6L42.5,16.2L41.6,19.8L40.5,23.4L39.0,26.9L37.2,30.4L35.2,33.7L32.8,36.9L30.1,39.9L27.2,42.7L24.0,45.3L20.6,47.7L16.9,49.8L13.0,51.6L8.9,53.1L4.7,54.3L0.4,55.2L-4.1,55.7L-8.6,55.8L-13.2,55.6L-17.8,55.0L-22.4,54.0L-26.9,52.6L-31.4,50.8L-35.7,48.7L-39.9,46.2L-44.0,43.3L-47.8,40.0L-51.4,36.5L-54.7,32.6L-57.7,28.4L-60.4,23.9L-62.7,19.2L-64.7,14.3L-66.3,9.2L-66.5,8.2L-66.9,2.9L-67.0,-2.5L-66.5,-7.8L-65.7,-13.1L-64.4,-18.3L-62.8,-23.4L-60.7,-28.3L-58.3,-33.1L-55.4,-37.7L-52.2,-42.0L-48.7,-46.0L-44.9,-49.7L-40.8,-53.2L-39.5,-54.0L-43.2,-50.2L-46.6,-46.1L-49.7,-41.8L-52.3,-37.3L-54.6,-32.7L-56.5,-27.9L-57.9,-23.1L-58.9,-18.2L-59.6,-13.3L-59.8,-8.4L-59.6,-3.6L-59.1,1.2L-58.1,5.9L-56.9,10.4L-55.2,14.7L-53.3,18.9L-51.0,22.8L-48.4,26.5L-45.6,29.9L-42.6,33.1L-39.3,35.9L-35.9,38.5L-32.3,40.7L-28.6,42.6L-24.7,44.2L-20.9,45.4L-16.9,46.4L-13.0,46.9L-9.1,47.2L-5.2,47.1L-1.4,46.7L2.3,46.0L5.9,45.1L9.3,43.8L12.6,42.3L15.7,40.6L18.6,38.6L21.3,36.4L23.8,34.1L26.0,31.6L28.0,28.9L29.7,26.2L31.2,23.3L32.4,20.4L33.4,17.4L34.1,14.5L34.5,11.5L34.7,8.5L34.6,5.6L34.3,2.8L33.8,0.0L33.0,-2.6L32.1,-5.1L30.9,-7.5L29.6,-9.8L28.1,-11.9L26.5,-13.8L24.8,-15.5L22.9,-17.0L21.0,-18.4L19.0,-19.5L17.0,-20.5L14.9,-21.3L12.8,-21.8L10.8,-22.2L8.7,-22.4L6.7,-22.4L4.8,-22.2L2.9,-21.9L1.1,-21.4L-0.6,-20.8L-2.2,-20.0L-3.6,-19.1L-5.0,-18.2L-6.2,-17.1L-7.3,-16.0L-8.2,-14.8L-9.0,-13.5L-9.7,-12.2L-10.2,-10.9L-10.5,-9.7L-10.7,-8.4L-10.8,-7.1L-10.8,-5.9L-10.7,-4.8L-10.4,-3.7L-10.0,-2.7L-9.6,-1.8L-9.0,-0.9L-8.4,-0.2L-7.8,0.4L-7.1,1.0L-6.3,1.4L-5.6,1.7L-4.8,1.9L-4.1,2.0L-3.3,2.0L-2.6,1.9L-2.0,1.7L-1.4,1.4L-0.9,1.0L-0.4,0.5L-0.0,0.0Z"/>
+        <path fill="#fdd835" d="M-0.0,0.0L-0.4,0.5L-0.8,1.0L-1.3,1.4L-1.9,1.7L-2.6,2.0L-3.3,2.1L-4.0,2.1L-4.8,2.1L-5.5,1.9L-6.3,1.6L-7.0,1.2L-7.8,0.7L-8.4,0.1L-9.1,-0.7L-9.6,-1.5L-10.1,-2.4L-10.5,-3.4L-10.8,-4.5L-11.0,-5.6L-11.1,-6.8L-11.0,-8.1L-10.8,-9.3L-10.5,-10.6L-10.0,-11.9L-9.4,-13.2L-8.7,-14.5L-7.8,-15.7L-6.7,-16.9L-5.5,-18.0L-4.2,-19.0L-2.8,-19.9L-1.2,-20.7L0.5,-21.4L2.2,-22.0L4.1,-22.4L6.1,-22.6L8.1,-22.6L10.1,-22.5L12.2,-22.2L14.3,-21.7L16.4,-21.0L18.4,-20.1L20.5,-19.0L22.4,-17.7L24.3,-16.2L26.1,-14.6L27.8,-12.7L29.3,-10.7L30.7,-8.4L31.9,-6.1L32.9,-3.6L33.8,-1.0L34.4,1.8L34.8,4.6L34.9,7.5L34.8,10.4L34.5,13.4L33.9,16.4L33.0,19.4L31.9,22.4L30.5,25.3L28.9,28.1L27.0,30.8L24.8,33.3L22.4,35.8L19.8,38.0L16.9,40.1L13.9,41.9L10.6,43.5L7.2,44.9L3.7,46.0L-0.0,46.8L-3.8,47.2L-7.7,47.4L-11.6,47.3L-15.5,46.8L-19.5,46.0L-23.4,44.9L-27.3,43.5L-31.0,41.7L-34.7,39.5L-38.2,37.1L-41.6,34.3L-44.7,31.3L-47.6,27.9L-50.3,24.3L-52.7,20.4L-54.8,16.4L-56.5,12.1L-57.9,7.6L-59.0,3.0L-59.7,-1.8L-60.0,-6.6L-59.9,-11.5L-59.5,-16.4L-58.6,-21.4L-57.3,-26.2L-55.6,-31.0L-53.4,-35.7L-50.9,-40.3L-48.0,-44.7L-44.7,-48.9L-41.1,-52.8L-40.4,-53.5L-36.0,-56.5L-31.3,-59.2L-26.5,-61.5L-21.5,-63.5L-16.4,-65.0L-11.1,-66.1L-5.8,-66.7L-0.5,-67.0L4.9,-66.8L10.2,-66.2L15.5,-65.2L20.6,-63.7L25.7,-61.9L27.0,-61.2L21.8,-62.5L16.6,-63.4L11.4,-63.9L6.2,-64.0L1.0,-63.6L-4.0,-62.9L-8.9,-61.7L-13.7,-60.1L-18.3,-58.2L-22.6,-56.0L-26.7,-53.4L-30.6,-50.6L-34.1,-47.4L-37.4,-44.1L-40.3,-40.5L-43.0,-36.7L-45.2,-32.8L-47.1,-28.7L-48.7,-24.5L-49.9,-20.3L-50.8,-16.1L-51.3,-11.8L-51.4,-7.6L-51.2,-3.4L-50.6,0.7L-49.8,4.7L-48.6,8.5L-47.1,12.2L-45.4,15.7L-43.4,19.0L-41.2,22.1L-38.7,25.0L-36.1,27.6L-33.3,30.0L-30.3,32.1L-27.3,33.9L-24.1,35.4L-20.9,36.7L-17.6,37.6L-14.3,38.3L-11.0,38.7L-7.8,38.8L-4.6,38.7L-1.4,38.3L1.6,37.6L4.5,36.7L7.3,35.6L10.0,34.3L12.4,32.8L14.7,31.1L16.8,29.3L18.8,27.3L20.5,25.2L22.0,23.0L23.3,20.7L24.3,18.4L25.2,16.1L25.8,13.7L26.2,11.3L26.4,9.0L26.4,6.7L26.2,4.5L25.9,2.3L25.3,0.2L24.6,-1.8L23.8,-3.6L22.8,-5.4L21.6,-7.0L20.4,-8.4L19.1,-9.7L17.7,-10.9L16.2,-11.9L14.8,-12.7L13.2,-13.4L11.7,-13.9L10.2,-14.3L8.7,-14.5L7.2,-14.6L5.8,-14.5L4.4,-14.3L3.1,-13.9L1.9,-13.5L0.8,-13.0L-0.3,-12.3L-1.2,-11.6L-2.0,-10.9L-2.7,-10.0L-3.3,-9.2L-3.7,-8.3L-4.1,-7.4L-4.3,-6.5L-4.4,-5.6L-4.4,-4.8L-4.3,-4.0L-4.1,-3.2L-3.8,-2.5L-3.4,-1.9L-3.0,-1.4L-2.4,-0.9L-1.9,-0.5L-1.3,-0.2L-0.6,-0.1L-0.0,-0.0Z"/>
+        <path fill="#43a047" d="M-0.0,0.0L-0.6,-0.1L-1.3,-0.2L-1.9,-0.5L-2.5,-0.8L-3.0,-1.3L-3.5,-1.8L-3.9,-2.4L-4.2,-3.1L-4.4,-3.9L-4.5,-4.7L-4.6,-5.5L-4.5,-6.4L-4.3,-7.3L-4.0,-8.2L-3.5,-9.1L-3.0,-10.0L-2.3,-10.8L-1.5,-11.6L-0.6,-12.3L0.4,-13.0L1.5,-13.6L2.7,-14.0L4.0,-14.4L5.3,-14.6L6.8,-14.8L8.2,-14.7L9.7,-14.6L11.3,-14.3L12.8,-13.8L14.4,-13.2L15.9,-12.4L17.4,-11.4L18.8,-10.3L20.1,-9.0L21.4,-7.6L22.6,-6.0L23.6,-4.3L24.5,-2.5L25.3,-0.5L25.9,1.5L26.4,3.7L26.6,5.9L26.7,8.2L26.6,10.6L26.2,12.9L25.6,15.3L24.9,17.7L23.9,20.0L22.7,22.3L21.2,24.6L19.6,26.7L17.7,28.7L15.7,30.6L13.4,32.4L11.0,34.0L8.4,35.4L5.6,36.6L2.7,37.6L-0.3,38.3L-3.4,38.8L-6.6,39.1L-9.9,39.0L-13.2,38.7L-16.5,38.2L-19.8,37.3L-23.0,36.1L-26.2,34.7L-29.4,33.0L-32.4,31.0L-35.3,28.7L-38.0,26.2L-40.5,23.4L-42.8,20.3L-44.9,17.1L-46.8,13.6L-48.3,10.0L-49.6,6.1L-50.6,2.2L-51.3,-1.9L-51.6,-6.1L-51.6,-10.3L-51.2,-14.6L-50.5,-18.8L-49.4,-23.1L-48.0,-27.3L-46.2,-31.4L-44.0,-35.4L-41.5,-39.2L-38.7,-42.9L-35.6,-46.4L-32.1,-49.6L-28.3,-52.6L-24.3,-55.3L-20.0,-57.7L-15.5,-59.7L-10.8,-61.4L-5.9,-62.7L-0.9,-63.6L4.2,-64.1L9.4,-64.2L14.7,-63.9L20.0,-63.2L25.2,-62.0L26.1,-61.7L31.0,-59.4L35.6,-56.8L40.0,-53.7L44.2,-50.4L48.1,-46.7L51.7,-42.7L54.9,-38.4L57.8,-33.9L60.3,-29.2L62.5,-24.3L64.2,-19.2L65.5,-14.0L66.4,-8.7L66.5,-7.2L65.1,-12.4L63.3,-17.3L61.1,-22.1L58.5,-26.7L55.6,-30.9L52.4,-34.9L49.0,-38.6L45.2,-41.9L41.3,-44.9L37.2,-47.6L32.9,-49.9L28.5,-51.8L24.0,-53.3L19.4,-54.4L14.9,-55.2L10.3,-55.5L5.8,-55.5L1.3,-55.2L-3.1,-54.5L-7.3,-53.4L-11.5,-52.0L-15.4,-50.3L-19.1,-48.3L-22.6,-46.0L-25.9,-43.5L-28.9,-40.8L-31.7,-37.8L-34.1,-34.7L-36.3,-31.5L-38.2,-28.1L-39.8,-24.6L-41.0,-21.0L-42.0,-17.4L-42.6,-13.8L-43.0,-10.2L-43.0,-6.7L-42.7,-3.2L-42.2,0.3L-41.4,3.6L-40.3,6.8L-39.0,9.8L-37.5,12.7L-35.8,15.4L-33.9,17.9L-31.8,20.2L-29.6,22.3L-27.2,24.1L-24.7,25.8L-22.2,27.2L-19.6,28.3L-16.9,29.2L-14.2,29.9L-11.6,30.3L-8.9,30.5L-6.3,30.5L-3.8,30.3L-1.3,29.8L1.0,29.2L3.3,28.4L5.4,27.4L7.4,26.2L9.3,25.0L11.0,23.6L12.5,22.0L13.8,20.4L15.0,18.8L16.0,17.0L16.9,15.3L17.5,13.5L18.0,11.7L18.3,9.9L18.4,8.1L18.4,6.4L18.2,4.8L17.9,3.2L17.5,1.7L16.9,0.3L16.2,-1.0L15.4,-2.2L14.6,-3.3L13.6,-4.3L12.6,-5.1L11.6,-5.8L10.6,-6.4L9.5,-6.8L8.4,-7.1L7.4,-7.3L6.3,-7.4L5.3,-7.4L4.4,-7.2L3.5,-7.0L2.7,-6.6L2.0,-6.2L1.3,-5.7L0.8,-5.1L0.3,-4.5L-0.1,-3.9L-0.3,-3.2L-0.4,-2.6L-0.5,-1.9L-0.4,-1.2L-0.3,-0.6L-0.0,-0.0Z"/>
+        <path fill="#1e88e5" d="M-0.0,-0.0L-0.3,-0.6L-0.5,-1.2L-0.5,-1.9L-0.5,-2.5L-0.4,-3.2L-0.2,-3.9L0.2,-4.5L0.6,-5.2L1.1,-5.7L1.8,-6.2L2.5,-6.7L3.3,-7.1L4.2,-7.3L5.1,-7.5L6.1,-7.6L7.1,-7.6L8.2,-7.4L9.3,-7.1L10.4,-6.7L11.4,-6.2L12.5,-5.5L13.5,-4.7L14.5,-3.8L15.3,-2.7L16.2,-1.5L16.9,-0.2L17.5,1.1L18.0,2.6L18.4,4.2L18.6,5.9L18.7,7.6L18.6,9.3L18.3,11.1L17.9,12.9L17.3,14.7L16.5,16.5L15.6,18.3L14.4,20.0L13.1,21.7L11.7,23.2L10.0,24.7L8.2,26.0L6.2,27.2L4.1,28.3L1.9,29.2L-0.4,29.9L-2.9,30.4L-5.4,30.7L-8.0,30.8L-10.7,30.7L-13.3,30.3L-16.0,29.7L-18.7,28.9L-21.4,27.8L-23.9,26.5L-26.5,24.9L-28.9,23.2L-31.2,21.1L-33.3,18.9L-35.3,16.5L-37.1,13.8L-38.7,11.0L-40.1,8.0L-41.3,4.8L-42.2,1.5L-42.8,-1.9L-43.2,-5.4L-43.2,-8.9L-43.0,-12.6L-42.5,-16.2L-41.6,-19.8L-40.5,-23.4L-39.0,-26.9L-37.2,-30.4L-35.2,-33.7L-32.8,-36.9L-30.1,-39.9L-27.2,-42.7L-24.0,-45.3L-20.6,-47.7L-16.9,-49.8L-13.0,-51.6L-8.9,-53.1L-4.7,-54.3L-0.4,-55.2L4.1,-55.7L8.6,-55.8L13.2,-55.6L17.8,-55.0L22.4,-54.0L26.9,-52.6L31.4,-50.8L35.7,-48.7L39.9,-46.2L44.0,-43.3L47.8,-40.0L51.4,-36.5L54.7,-32.6L57.7,-28.4L60.4,-23.9L62.7,-19.2L64.7,-14.3L66.3,-9.2L66.5,-8.2L66.9,-2.9L67.0,2.5L66.5,7.8L65.7,13.1L64.4,18.3L62.8,23.4L60.7,28.3L58.3,33.1L55.4,37.7L52.2,42.0L48.7,46.0L44.9,49.7L40.8,53.2L39.5,54.0L43.2,50.2L46.6,46.1L49.7,41.8L52.3,37.3L54.6,32.7L56.5,27.9L57.9,23.1L58.9,18.2L59.6,13.3L59.8,8.4L59.6,3.6L59.1,-1.2L58.1,-5.9L56.9,-10.4L55.2,-14.7L53.3,-18.9L51.0,-22.8L48.4,-26.5L45.6,-29.9L42.6,-33.1L39.3,-35.9L35.9,-38.5L32.3,-40.7L28.6,-42.6L24.7,-44.2L20.9,-45.4L16.9,-46.4L13.0,-46.9L9.1,-47.2L5.2,-47.1L1.4,-46.7L-2.3,-46.0L-5.9,-45.1L-9.3,-43.8L-12.6,-42.3L-15.7,-40.6L-18.6,-38.6L-21.3,-36.4L-23.8,-34.1L-26.0,-31.6L-28.0,-28.9L-29.7,-26.2L-31.2,-23.3L-32.4,-20.4L-33.4,-17.4L-34.1,-14.5L-34.5,-11.5L-34.7,-8.5L-34.6,-5.6L-34.3,-2.8L-33.8,-0.0L-33.0,2.6L-32.1,5.1L-30.9,7.5L-29.6,9.8L-28.1,11.9L-26.5,13.8L-24.8,15.5L-22.9,17.0L-21.0,18.4L-19.0,19.5L-17.0,20.5L-14.9,21.3L-12.8,21.8L-10.8,22.2L-8.7,22.4L-6.7,22.4L-4.8,22.2L-2.9,21.9L-1.1,21.4L0.6,20.8L2.2,20.0L3.6,19.1L5.0,18.2L6.2,17.1L7.3,16.0L8.2,14.8L9.0,13.5L9.7,12.2L10.2,10.9L10.5,9.7L10.7,8.4L10.8,7.1L10.8,5.9L10.7,4.8L10.4,3.7L10.0,2.7L9.6,1.8L9.0,0.9L8.4,0.2L7.8,-0.4L7.1,-1.0L6.3,-1.4L5.6,-1.7L4.8,-1.9L4.1,-2.0L3.3,-2.0L2.6,-1.9L2.0,-1.7L1.4,-1.4L0.9,-1.0L0.4,-0.5L0.0,-0.0Z"/>
+        <path fill="#8e24aa" d="M0.0,-0.0L0.4,-0.5L0.8,-1.0L1.3,-1.4L1.9,-1.7L2.6,-2.0L3.3,-2.1L4.0,-2.1L4.8,-2.1L5.5,-1.9L6.3,-1.6L7.0,-1.2L7.8,-0.7L8.4,-0.1L9.1,0.7L9.6,1.5L10.1,2.4L10.5,3.4L10.8,4.5L11.0,5.6L11.1,6.8L11.0,8.1L10.8,9.3L10.5,10.6L10.0,11.9L9.4,13.2L8.7,14.5L7.8,15.7L6.7,16.9L5.5,18.0L4.2,19.0L2.8,19.9L1.2,20.7L-0.5,21.4L-2.2,22.0L-4.1,22.4L-6.1,22.6L-8.1,22.6L-10.1,22.5L-12.2,22.2L-14.3,21.7L-16.4,21.0L-18.4,20.1L-20.5,19.0L-22.4,17.7L-24.3,16.2L-26.1,14.6L-27.8,12.7L-29.3,10.7L-30.7,8.4L-31.9,6.1L-32.9,3.6L-33.8,1.0L-34.4,-1.8L-34.8,-4.6L-34.9,-7.5L-34.8,-10.4L-34.5,-13.4L-33.9,-16.4L-33.0,-19.4L-31.9,-22.4L-30.5,-25.3L-28.9,-28.1L-27.0,-30.8L-24.8,-33.3L-22.4,-35.8L-19.8,-38.0L-16.9,-40.1L-13.9,-41.9L-10.6,-43.5L-7.2,-44.9L-3.7,-46.0L0.0,-46.8L3.8,-47.2L7.7,-47.4L11.6,-47.3L15.5,-46.8L19.5,-46.0L23.4,-44.9L27.3,-43.5L31.0,-41.7L34.7,-39.5L38.2,-37.1L41.6,-34.3L44.7,-31.3L47.6,-27.9L50.3,-24.3L52.7,-20.4L54.8,-16.4L56.5,-12.1L57.9,-7.6L59.0,-3.0L59.7,1.8L60.0,6.6L59.9,11.5L59.5,16.4L58.6,21.4L57.3,26.2L55.6,31.0L53.4,35.7L50.9,40.3L48.0,44.7L44.7,48.9L41.1,52.8L40.4,53.5L36.0,56.5L31.3,59.2L26.5,61.5L21.5,63.5L16.4,65.0L11.1,66.1L5.8,66.7L0.5,67.0L-4.9,66.8L-10.2,66.2L-15.5,65.2L-20.6,63.7L-25.7,61.9L-27.0,61.2L-21.8,62.5L-16.6,63.4L-11.4,63.9L-6.2,64.0L-1.0,63.6L4.0,62.9L8.9,61.7L13.7,60.1L18.3,58.2L22.6,56.0L26.7,53.4L30.6,50.6L34.1,47.4L37.4,44.1L40.3,40.5L43.0,36.7L45.2,32.8L47.1,28.7L48.7,24.5L49.9,20.3L50.8,16.1L51.3,11.8L51.4,7.6L51.2,3.4L50.6,-0.7L49.8,-4.7L48.6,-8.5L47.1,-12.2L45.4,-15.7L43.4,-19.0L41.2,-22.1L38.7,-25.0L36.1,-27.6L33.3,-30.0L30.3,-32.1L27.3,-33.9L24.1,-35.4L20.9,-36.7L17.6,-37.6L14.3,-38.3L11.0,-38.7L7.8,-38.8L4.6,-38.7L1.4,-38.3L-1.6,-37.6L-4.5,-36.7L-7.3,-35.6L-10.0,-34.3L-12.4,-32.8L-14.7,-31.1L-16.8,-29.3L-18.8,-27.3L-20.5,-25.2L-22.0,-23.0L-23.3,-20.7L-24.3,-18.4L-25.2,-16.1L-25.8,-13.7L-26.2,-11.3L-26.4,-9.0L-26.4,-6.7L-26.2,-4.5L-25.9,-2.3L-25.3,-0.2L-24.6,1.8L-23.8,3.6L-22.8,5.4L-21.6,7.0L-20.4,8.4L-19.1,9.7L-17.7,10.9L-16.2,11.9L-14.8,12.7L-13.2,13.4L-11.7,13.9L-10.2,14.3L-8.7,14.5L-7.2,14.6L-5.8,14.5L-4.4,14.3L-3.1,13.9L-1.9,13.5L-0.8,13.0L0.3,12.3L1.2,11.6L2.0,10.9L2.7,10.0L3.3,9.2L3.7,8.3L4.1,7.4L4.3,6.5L4.4,5.6L4.4,4.8L4.3,4.0L4.1,3.2L3.8,2.5L3.4,1.9L3.0,1.4L2.4,0.9L1.9,0.5L1.3,0.2L0.6,0.1L0.0,0.0Z"/>
+      </g>
+      <circle r="50" fill="none" stroke="#8a8f96" stroke-width="1"/>
+      <circle r="3" fill="#fff" stroke="#111" stroke-width="0.8"/>
+    </svg>
+  </header>
+
+  <section class="intro">
+    <div class="intro-text">
+      <h2>What it is</h2>
+      <p>The motor control board from our robots (a Cytron Maker Pi RP2040) with two DC motors.
+        Each motor wears a rainbow spiral: spin it one way and the spiral seems to
+        <strong>shrink</strong> into the center; spin it the other way and it seems to
+        <strong>grow</strong>. Four test buttons run the motors with no code.</p>
+
+      <h2>Before the students arrive</h2>
+      <ol class="checklist">
+        <li>Plug the USB cable into a USB power bank or a computer.</li>
+        <li>Slide the power switch to <strong>ON</strong>. The green PWR light comes on.</li>
+        <li>Press and hold each test button. One spiral should spin each time.</li>
+        <li>Slide the switch to <strong>OFF</strong>. Set the board where students can reach
+          the buttons and see both spirals.</li>
+      </ol>
+    </div>
+
+    <figure class="diagram">
+      <svg viewBox="0 0 300 212" role="img"
+           aria-label="The motor corner of the board: power switch, two screw terminals labeled Motor 2 and Motor 1, and four test buttons M2B, M2A, M1B and M1A">
+        <text class="note" x="180" y="11" text-anchor="middle">wires to the motors</text>
+        <!-- motor wires -->
+        <path class="wire red"   d="M118,40 C118,30 114,24 116,16"/>
+        <path class="wire black" d="M146,40 C146,30 150,24 148,16"/>
+        <path class="wire red"   d="M214,40 C214,30 210,24 212,16"/>
+        <path class="wire black" d="M242,40 C242,30 246,24 244,16"/>
+
+        <rect class="board" x="8" y="50" width="284" height="156" rx="10"/>
+
+        <!-- screw terminals -->
+        <rect class="terminal" x="104" y="28" width="56" height="34" rx="3"/>
+        <rect class="terminal" x="200" y="28" width="56" height="34" rx="3"/>
+        <g class="screw">
+          <circle cx="118" cy="42" r="9"/><circle cx="146" cy="42" r="9"/>
+          <circle cx="214" cy="42" r="9"/><circle cx="242" cy="42" r="9"/>
+        </g>
+        <g class="screw-slot">
+          <path d="M112,42h12M118,36v12"/><path d="M140,42h12M146,36v12"/>
+          <path d="M208,42h12M214,36v12"/><path d="M236,42h12M242,36v12"/>
+        </g>
+        <text class="note" x="98" y="31" text-anchor="end">screw</text>
+        <text class="note" x="98" y="43" text-anchor="end">terminals</text>
+
+        <!-- motor labels, as printed on the board -->
+        <rect class="motor-tag" x="103" y="67" width="58" height="16" rx="5"/>
+        <rect class="motor-tag" x="199" y="67" width="58" height="16" rx="5"/>
+        <text class="motor-tag-text" x="132" y="79">MOTOR 2</text>
+        <text class="motor-tag-text" x="228" y="79">MOTOR 1</text>
+
+        <!-- test buttons and driver chip -->
+        <g class="button">
+          <rect x="107" y="93" width="22" height="22" rx="3"/>
+          <rect x="135" y="93" width="22" height="22" rx="3"/>
+          <rect x="203" y="93" width="22" height="22" rx="3"/>
+          <rect x="231" y="93" width="22" height="22" rx="3"/>
+        </g>
+        <g class="button-cap">
+          <circle cx="118" cy="104" r="7"/><circle cx="146" cy="104" r="7"/>
+          <circle cx="214" cy="104" r="7"/><circle cx="242" cy="104" r="7"/>
+        </g>
+        <text class="btn-label" x="118" y="131">M2B</text>
+        <text class="btn-label" x="146" y="131">M2A</text>
+        <text class="btn-label" x="214" y="131">M1B</text>
+        <text class="btn-label" x="242" y="131">M1A</text>
+
+        <rect class="chip" x="166" y="90" width="28" height="30" rx="2"/>
+        <g class="chip-pin">
+          <path d="M166,95h-3M166,101h-3M166,107h-3M166,113h-3"/>
+          <path d="M194,95h3M194,101h3M194,107h3M194,113h3"/>
+        </g>
+        <text class="note" x="180" y="146" text-anchor="middle">driver chip</text>
+
+        <path class="bracket" d="M107,158v6h146v-6"/>
+        <text class="callout" x="180" y="180" text-anchor="middle">Test buttons</text>
+        <text class="note" x="180" y="193" text-anchor="middle">press and hold to spin</text>
+
+        <!-- power switch and power light -->
+        <text class="callout" x="50" y="82" text-anchor="middle">Power</text>
+        <text class="callout" x="50" y="95" text-anchor="middle">switch</text>
+        <rect class="switch" x="27" y="104" width="46" height="16" rx="3"/>
+        <rect class="switch-knob" x="51" y="106" width="20" height="12" rx="2"/>
+        <text class="sw-pos" x="35" y="133" text-anchor="middle">OFF</text>
+        <text class="sw-pos" x="65" y="133" text-anchor="middle">ON</text>
+        <circle class="pwr-glow" cx="50" cy="160" r="8"/>
+        <circle class="pwr" cx="50" cy="160" r="4"/>
+        <text class="note" x="50" y="181" text-anchor="middle">PWR light</text>
+      </svg>
+      <figcaption>Motor 2 is on the left, Motor 1 on the right. Each motor has two test
+        buttons, <strong>A</strong> and <strong>B</strong>.</figcaption>
+    </figure>
+  </section>
+
+  <section class="demo">
+    <h2>Run the demo</h2>
+    <ol class="steps">
+      <li><strong>Remember the rule.</strong> <span class="say">Say</span> "In the last labs you
+        learned that switching the direction of the current makes a motor spin the other way.
+        Let's see it on a real robot board."</li>
+      <li><strong>Meet the board.</strong> <span class="say">Say</span> "This board from our
+        robots can control two DC motors." Point to the <strong>screw terminals</strong> that
+        hold each motor's two wires. <span class="ask">Ask</span> "Which terminal is each motor
+        wired to?"</li>
+      <li><strong>Find the test buttons.</strong> Point to the four buttons under the MOTOR
+        labels. <span class="ask">Ask</span> "If you designed a motor test, what would these
+        buttons do? Why does each motor get <em>two</em>?"</li>
+      <li><strong>Power on, power off.</strong> Have a student slide the switch ON (green PWR
+        light on), then OFF (lights out), then ON again. <span class="say">Say</span> "Your
+        robots have this switch too. Turn it on first!"</li>
+      <li><strong>Test Motor 1.</strong> Press and hold <em>one</em> MOTOR 1 button.
+        <span class="ask">Ask</span> "What's happening? Are both motors spinning?" (Just one.)
+        "Is the spiral shrinking into the center or growing outward?"</li>
+      <li><strong>Reverse it.</strong> Press the <em>other</em> MOTOR 1 button.
+        <span class="ask">Ask</span> "What changed?" The same motor spins the other way and the
+        spiral flips. <span class="say">Say</span> "The black chip between the buttons holds an
+        H-bridge for each motor. This button sends the current through the motor the other
+        way."</li>
+      <li><strong>Predict Motor 2.</strong> <span class="ask">Ask</span> "What will a MOTOR 2
+        button do? What will the other one do?" Then let them test their guesses.</li>
+      <li><strong>Both motors.</strong> Press a MOTOR 1 and a MOTOR 2 button together: both
+        spirals spin. <span class="ask">Ask</span> "These are a robot's two wheels. What if one
+        goes forward and the other backward?" (The robot turns in place.)</li>
+      <li><strong>The red light.</strong> <span class="ask">Ask</span> "Did a tiny red light come
+        on when you pressed a button?" <span class="say">Say</span> "It lights when the chip
+        sends power to the motor. A robot's program uses a <strong>PWM</strong> signal: power
+        switched on and off very fast. The longer each 'on' lasts, the faster the
+        motor spins. A test button turns it on all the way: full speed."</li>
+      <li><strong>Questions and reset.</strong> <span class="ask">Ask</span> "What other
+        questions do you have?" Then switch the board OFF for the next group.</li>
+    </ol>
+  </section>
+
+  <aside class="rule">
+    <p><strong>Predict first, then press.</strong> Before each button press, have students say
+      what they think will happen. A wrong guess they fix themselves teaches more than a right
+      answer you give them.</p>
+  </aside>
+
+  <section class="bottom">
+    <div>
+      <h2>Quick reference</h2>
+      <table>
+        <thead>
+          <tr><th>Press and hold</th><th>What happens</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>M1A / M1B</td><td>Motor 1 forward / backward*</td></tr>
+          <tr><td>M2A / M2B</td><td>Motor 2 forward / backward*</td></tr>
+          <tr><td>A Motor 1 + a Motor 2 button</td><td>Both motors spin</td></tr>
+          <tr><td>Both buttons of one motor</td><td>That motor stays still: the chip won't
+            make a short circuit</td></tr>
+        </tbody>
+      </table>
+      <p class="table-note">* Swap a motor's two wires and A and B swap too.</p>
+    </div>
+    <div>
+      <h2>If something goes wrong</h2>
+      <dl class="trouble">
+        <dt>The green PWR light is off</dt>
+        <dd>Slide the switch to ON. Check the USB cable at both ends.</dd>
+        <dt>A button doesn't spin its motor</dt>
+        <dd>Press firmly and hold. Check that the motor's wires are tight in their screw
+          terminal.</dd>
+        <dt>A spiral is loose or wobbles</dt>
+        <dd>Glue on a new one, centered on the hub. Spares print from the Spinner Spirals
+          sheet.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <footer>
+    Kit details and spare spirals: dmccreary.github.io/robot-day/kits/spinner-spiral/
+  </footer>
+
+</main>
+</body>
+</html>

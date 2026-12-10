@@ -15,6 +15,10 @@
         <link rel="canonical" href="https://dmccreary.github.io/robot-day/kits/spinner-spiral/">
       
       
+        <link rel="prev" href="../h-bridge-sim/30-full-demo/">
+      
+      
+        <link rel="next" href="../../promoting/">
       
       
       <link rel="icon" href="../../img/favicon.ico">
@@ -677,10 +681,93 @@
       
   
   
+    
+  
   
   
     
     
+      
+        
+      
+        
+          
+        
+      
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13" checked>
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="./" class="md-nav__link md-nav__link--active">
+              
+  
+  <span class="md-ellipsis">
+    Kits
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link md-nav__link--active" for="__nav_13" id="__nav_13_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_13_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_13">
+            <span class="md-nav__icon md-icon"></span>
+            Kits
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
       
         
       
@@ -697,14 +784,11 @@
         
   
   
-    
-  
-  
     <a href="../h-bridge-sim/" class="md-nav__link">
       
   
   <span class="md-ellipsis">
-    Kits
+    H-Bridge Simulator
   </span>
   
 
@@ -714,8 +798,16 @@
     </a>
   
 
+      
+    </li>
   
 
+              
+            
+              
+            
+          </ul>
+        </nav>
       
     </li>
   
@@ -939,6 +1031,48 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#circuit-diagram" class="md-nav__link">
+    <span class="md-ellipsis">
+      Circuit Diagram
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-motor-driver-chip" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Motor Driver Chip
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The Motor Driver Chip">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#truth-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      Truth Table
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#test-buttons-and-status-lights" class="md-nav__link">
+    <span class="md-ellipsis">
+      Test Buttons and Status Lights
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -958,14 +1092,115 @@
 
 
 <h1 id="spinner-spiral">Spinner Spiral</h1>
-<p>This lab we will show how the test button on the Cytron RP2040 board can be used to test the motor direction spin.</p>
+<p><img alt="" src="spinner-spirals-top-view.jpg" /></p>
+<p>This lab we will show how the test button on the Cytron RP2040 board can be used to test the motor connections and also show
+how the direction of the motor spin can be viewed using a special
+spiral pattern printed on the motor hubs.</p>
+<div class="admonition tip">
+<p class="admonition-title">Showing the kit to students?</p>
+<p>Print the one-page guide
+<a href="how-to-demo.html">How to Demo the Spinner Spiral</a>. It walks you
+through setup and a five-minute, hands-on demo, and fits on one
+8.5 × 11 sheet.</p>
+</div>
 <h2 id="hardware-required">Hardware Required</h2>
 <ol>
 <li>Cytron board</li>
 <li>2 DC Hobby motors</li>
 <li>2 1-inch disks</li>
-<li>2 spinner spiral patterns</li>
+<li>2 <a href="spinner-spirals.html">spinner spiral patterns</a></li>
+<li>USB battery pack</li>
+<li>USB cable</li>
 </ol>
+<h2 id="circuit-diagram">Circuit Diagram</h2>
+<figure>
+  <img src="spinner-spiral-schematic.svg" width="760"
+       alt="Schematic: a USB battery pack sends +5 volts and ground through a USB cable to the Cytron Maker Pi RP2040 board. On the right side of the board, Motor 1 connects to terminal M1B with a red wire and M1A with a black wire, and Motor 2 connects to M2B with a red wire and M2A with a black wire.">
+  <figcaption>The USB battery pack powers the board through the USB cable. Each
+    motor's red wire goes to its B terminal and its black wire to its A
+    terminal.</figcaption>
+</figure>
+
+<h2 id="the-motor-driver-chip">The Motor Driver Chip</h2>
+<p>One small chip drives both motors: the black 16-pin chip between the four
+motor test buttons. Inside it are two H-bridges, one for each motor, like the
+one in the <a href="../h-bridge-sim/">H-Bridge Simulator</a>.</p>
+<p>Cytron's
+<a href="https://docs.google.com/document/d/1DJASwxgbattM37V4AIlJVR4pxukq0up25LppA8-z_AY">Maker Pi RP2040 datasheet</a>
+does not give the chip's part number. Hardware reviews, such as
+<a href="https://www.tomshardware.com/uk/reviews/cytron-maker-pi-rp2040-review">Tom's Hardware's review of the board</a>,
+identify it as the <strong>MX1508</strong> dual-channel H-bridge motor driver.</p>
+<p>The datasheet (Rev 1.2, January 2022) lists these specifications for the
+motor driver:</p>
+<table>
+<thead>
+<tr>
+<th>Specification</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Motor channels</td>
+<td>2 (Motor 1 and Motor 2)</td>
+</tr>
+<tr>
+<td>Current per channel</td>
+<td>1 A continuous, 1.5 A peak (for less than 5 seconds)</td>
+</tr>
+<tr>
+<td>Motor voltage</td>
+<td>Same as the power source. On USB power alone, about 0.4 V below the USB voltage.</td>
+</tr>
+<tr>
+<td>Maximum PWM frequency</td>
+<td>20 kHz</td>
+</tr>
+<tr>
+<td>Control pins</td>
+<td>M1A = GP8, M1B = GP9, M2A = GP10, M2B = GP11</td>
+</tr>
+</tbody>
+</table>
+<h3 id="truth-table">Truth Table</h3>
+<table>
+<thead>
+<tr>
+<th>Input A (GP8 / GP10)</th>
+<th>Input B (GP9 / GP11)</th>
+<th>Motor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Low</td>
+<td>Low</td>
+<td>Brake</td>
+</tr>
+<tr>
+<td>High</td>
+<td>Low</td>
+<td>Forward</td>
+</tr>
+<tr>
+<td>Low</td>
+<td>High</td>
+<td>Backward</td>
+</tr>
+<tr>
+<td>High</td>
+<td>High</td>
+<td>Coast (both outputs open)</td>
+</tr>
+</tbody>
+</table>
+<p>Which way is "forward" depends on how the motor is wired. Swapping a motor's
+two wires in its screw terminal reverses its direction.</p>
+<h3 id="test-buttons-and-status-lights">Test Buttons and Status Lights</h3>
+<p>Each motor has two test buttons, A and B. Holding one runs that motor at
+full speed in one direction, with no program needed. Each motor also has two
+status lights, one for each direction, that turn on while the motor is
+running.</p>
 
 
 
@@ -1001,6 +1236,44 @@
       
         <footer class="md-footer">
   
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../h-bridge-sim/30-full-demo/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Full Demo">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Full Demo
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../promoting/" class="md-footer__link md-footer__link--next" aria-label="Next: Promoting Robot Day">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Promoting Robot Day
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
     
   
   <div class="md-footer-meta md-typeset">
