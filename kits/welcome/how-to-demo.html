@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Run the Welcome Station</title>
+  <link rel="stylesheet" href="how-to-demo.css">
+</head>
+<body>
+
+<div class="toolbar no-print">
+  <button type="button" onclick="window.print()">Print this page</button>
+  <span>Prints on one 8.5 × 11 in sheet.</span>
+</div>
+
+<main class="page">
+
+  <header class="title">
+    <h1>How to Run the Welcome Station</h1>
+    <p class="subtitle">Table 1, Station 1. Students write their name on a checklist, check each
+      station's box as they go, and come back here for their Robot Expert sticker.</p>
+  </header>
+
+  <section class="intro">
+    <div class="intro-text">
+      <h2>What it is</h2>
+      <p>The first and last stop of Robot Day. Each student gets a checklist here, takes it to
+        every table, and comes back here for a <strong>Robot Expert sticker</strong> when every
+        box is checked.</p>
+      <p><strong>On the table:</strong> student checklists, pencils, Robot Expert stickers and the
+        Table 1 tally sheet.</p>
+
+      <h2>Before the students arrive</h2>
+      <ol class="checklist">
+        <li>Cut the checklist sheets into four. Stack them next to a cup of pencils.</li>
+        <li>Set one Robot Expert sticker out where students can see it. Keep the rest behind the
+          table.</li>
+        <li>Set out the tally sheet with its own pencil.</li>
+        <li>Learn the path: this table, then Tables 2 to 5 along the back wall, left to right,
+          then the Robot Corral in the corner.</li>
+      </ol>
+    </div>
+
+    <figure class="diagram">
+      <svg viewBox="0 0 250 254" role="img"
+           aria-label="The student checklist, titled Robot Expert Badge. Callout 1: write your name at the top. Callout 2: check each station's box as you go; four of the ten boxes are checked, four done and six to go. Callout 3, at the note at the bottom of the checklist: come back here for a Robot Expert sticker. A picture of the round Robot Expert sticker sits beside it.">
+        <rect class="card" x="4" y="4" width="124" height="246" rx="4"/>
+        <!-- robot icon from the checklist -->
+        <g transform="translate(9 8) scale(0.42)">
+          <line x1="20" y1="4" x2="20" y2="10" stroke="#1565c0" stroke-width="2"/>
+          <circle cx="20" cy="4" r="3" fill="#f57c00"/>
+          <rect class="robot-body" x="2" y="17" width="5" height="9" rx="2"/>
+          <rect class="robot-body" x="33" y="17" width="5" height="9" rx="2"/>
+          <rect class="robot-body" x="6" y="10" width="28" height="24" rx="6"/>
+          <circle class="robot-eye" cx="14" cy="20" r="4"/>
+          <circle class="robot-eye" cx="26" cy="20" r="4"/>
+          <rect class="robot-eye" x="13" y="27" width="14" height="3" rx="1.5"/>
+        </g>
+        <text class="card-title" x="29" y="21">Robot Expert Badge</text>
+
+        <!-- 1: name -->
+        <text class="name-label" x="11" y="43">Name:</text>
+        <line class="name-line" x1="41" y1="44" x2="120" y2="44"/>
+        <text class="hand" x="48" y="42">Sam</text>
+        <rect class="hl" x="7" y="30" width="118" height="18" rx="3"/>
+
+        <!-- 2: the ten stations -->
+        <rect class="box" x="11" y="54" width="9" height="9"/>
+        <text class="row-num" x="31" y="62" text-anchor="end">1</text>
+        <text class="row-name" x="36" y="62">Welcome</text>
+        <path class="check" d="M12.5,58 l2.5,3 l5,-7.5"/>
+        <rect class="box" x="11" y="70" width="9" height="9"/>
+        <text class="row-num" x="31" y="78" text-anchor="end">2</text>
+        <text class="row-name" x="36" y="78">Make It Spin</text>
+        <path class="check" d="M12.5,74 l2.5,3 l5,-7.5"/>
+        <rect class="box" x="11" y="86" width="9" height="9"/>
+        <text class="row-num" x="31" y="94" text-anchor="end">3</text>
+        <text class="row-name" x="36" y="94">Motor Direction</text>
+        <path class="check" d="M12.5,90 l2.5,3 l5,-7.5"/>
+        <rect class="box" x="11" y="102" width="9" height="9"/>
+        <text class="row-num" x="31" y="110" text-anchor="end">4</text>
+        <text class="row-name" x="36" y="110">Motor Driver</text>
+        <path class="check" d="M12.5,106 l2.5,3 l5,-7.5"/>
+        <rect class="box" x="11" y="118" width="9" height="9"/>
+        <text class="row-num" x="31" y="126" text-anchor="end">5</text>
+        <text class="row-name" x="36" y="126">Motor Speed</text>
+        <rect class="box" x="11" y="134" width="9" height="9"/>
+        <text class="row-num" x="31" y="142" text-anchor="end">6</text>
+        <text class="row-name" x="36" y="142">Sensors</text>
+        <rect class="box" x="11" y="150" width="9" height="9"/>
+        <text class="row-num" x="31" y="158" text-anchor="end">7</text>
+        <text class="row-name" x="36" y="158">Robot Faces</text>
+        <rect class="box" x="11" y="166" width="9" height="9"/>
+        <text class="row-num" x="31" y="174" text-anchor="end">8</text>
+        <text class="row-name" x="36" y="174">Listen and Talk</text>
+        <rect class="box" x="11" y="182" width="9" height="9"/>
+        <text class="row-num" x="31" y="190" text-anchor="end">9</text>
+        <text class="row-name" x="36" y="190">Study Buddy</text>
+        <rect class="box" x="11" y="198" width="9" height="9"/>
+        <text class="row-num" x="31" y="206" text-anchor="end">10</text>
+        <text class="row-name" x="36" y="206">Robot Rules</text>
+        <rect class="hl" x="7" y="50" width="118" height="162" rx="3"/>
+
+        <!-- 3: bring it back -->
+        <text class="finish-text" x="11" y="227">All done? Bring this sheet</text>
+        <text class="finish-text" x="11" y="238">back for your sticker!</text>
+        <rect class="hl" x="7" y="216" width="118" height="28" rx="3"/>
+
+        <!-- callouts -->
+        <line class="hl-link" x1="125" y1="39" x2="135" y2="39"/>
+        <circle class="num-dot" cx="142" cy="39" r="7"/>
+        <text class="num-text" x="142" y="42.5" text-anchor="middle">1</text>
+        <text class="call-text" x="153" y="37">Write your</text>
+        <text class="call-text" x="153" y="48">name at the top.</text>
+
+        <line class="hl-link" x1="125" y1="96" x2="135" y2="96"/>
+        <circle class="num-dot" cx="142" cy="96" r="7"/>
+        <text class="num-text" x="142" y="99.5" text-anchor="middle">2</text>
+        <text class="call-text" x="153" y="94">Check each</text>
+        <text class="call-text" x="153" y="105">station's box</text>
+        <text class="call-text" x="153" y="116">as you go.</text>
+        <text class="call-note" x="153" y="129">Four done, six to go!</text>
+
+        <image href="../../img/robot-expert-badge.png" x="158" y="141" width="64" height="64"/>
+
+        <line class="hl-link" x1="125" y1="229" x2="135" y2="229"/>
+        <circle class="num-dot" cx="142" cy="229" r="7"/>
+        <text class="num-text" x="142" y="232.5" text-anchor="middle">3</text>
+        <text class="call-text" x="153" y="220">Come back</text>
+        <text class="call-text" x="153" y="231">here for a Robot</text>
+        <text class="call-text" x="153" y="242">Expert sticker!</text>
+      </svg>
+    </figure>
+  </section>
+
+  <section class="demo">
+    <h2>Run the welcome</h2>
+    <ol class="steps">
+      <li><strong>Greet.</strong> <span class="ask">Ask</span> "Do you like robots? Want to earn a
+        Robot Expert sticker?" Show them the sticker.</li>
+      <li><strong>Name at the top.</strong> Hand them a checklist and a pencil.
+        <span class="say">Say</span> "Write your name at the top." Help younger students write
+        it.</li>
+      <li><strong>Check the first box.</strong> Check Station 1 together.
+        <span class="say">Say</span> "Look, you already have one!" Make a tally mark under
+        "Checklists handed out."</li>
+      <li><strong>Check each station.</strong> <span class="say">Say</span> "Take this to every
+        table. At each station, try the challenge and check its box." Point along the back wall:
+        Tables 2 to 5 go left to right.</li>
+      <li><strong>Come back here.</strong> <span class="say">Say</span> "When every box is
+        checked, watch the robots in the corral. Then come back to this table for your Robot
+        Expert sticker!" Point to the corral.</li>
+      <li><strong>Hand-off.</strong> Send the student to Station 2, Make It Spin, on the other
+        half of this table.</li>
+    </ol>
+  </section>
+
+  <aside class="rule">
+    <p><strong>Every table, then the sticker.</strong> Trying counts, not passing. If a young
+      student gets tired and has to leave before the end, give them a sticker anyway.</p>
+  </aside>
+
+  <section class="extra">
+    <h2>When students come back</h2>
+    <div class="extra-grid">
+      <div>
+        <h3>Give the sticker</h3>
+        <ol class="steps compact">
+          <li><span class="ask">Ask</span> "Can I see your checklist?" Look for a check in every
+            box. <span class="say">Say</span> "You visited every station! You're a Robot
+            Expert!"</li>
+          <li>Give them a Robot Expert sticker. Make a tally mark under "Badges given."</li>
+        </ol>
+      </div>
+      <div>
+        <h3>Ask and tally</h3>
+        <ol class="steps compact">
+          <li><span class="ask">Ask</span> "What was your favorite station?" Make a tally mark
+            next to it on the tally sheet.</li>
+          <li><span class="ask">Ask</span> parents "Any questions about how kids can learn more
+            about robots?" Point them to codesavvy.org.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="bottom">
+    <div>
+      <h2>Where the tables are</h2>
+      <dl class="words">
+        <dt>Table 1:</dt> <dd>Welcome and Make It Spin (here).</dd>
+        <dt>Table 2:</dt> <dd>Motor Direction.</dd>
+        <dt>Table 3:</dt> <dd>Speed and Sensing.</dd>
+        <dt>Table 4:</dt> <dd>Faces and Voices.</dd>
+        <dt>Table 5:</dt> <dd>Putting It All Together.</dd>
+        <dt>Robot Corral:</dt> <dd>the corner by the exterior door.</dd>
+      </dl>
+    </div>
+    <div>
+      <h2>If something goes wrong</h2>
+      <dl class="trouble">
+        <dt>A lost checklist</dt>
+        <dd>Give a new one, and check the stations they already did.</dd>
+        <dt>A line at the table</dt>
+        <dd>Hand out checklists first. Explain while they write.</dd>
+        <dt>A shy student</dt>
+        <dd>Let them look around first. They can start any time.</dd>
+        <dt>A box is missing</dt>
+        <dd>Send them back to that station. It's quick.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <footer>
+    Kit details: dmccreary.github.io/robot-day/kits/welcome/ ·
+    Station guide: dmccreary.github.io/robot-day/stations/ (Station 1)
+  </footer>
+
+</main>
+</body>
+</html>
