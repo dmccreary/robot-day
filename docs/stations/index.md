@@ -605,8 +605,8 @@ Students bring their checklists back to Table 1.
    under that station's number on the tally sheet. At the end of the day
    you'll know which stations students liked best.
 4. **Ask parents:** "Do you have any questions about how kids can learn more
-   about robots and STEM?" See [Assessment](../process.md#assessment) for the
-   Code Savvy link.
+   about robots and STEM?" Point them to
+   [The Thinking Spot](https://www.thethinkingspot.us/).
 
 Younger students get tired. If a student finishes most of the stations and
 needs to leave, we suggest giving them a badge anyway.

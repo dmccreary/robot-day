@@ -96,10 +96,10 @@ What was your favorite part?
 
 Do you have any questions on how kids can learn more about robots and STEM?
 
-If parents are interested in learning more we provide
-them with a QR code for Code Savvy:
+If parents are interested in learning more, point them to
+[The Thinking Spot](https://www.thethinkingspot.us/):
 
-http://codesavvy.org
+[https://www.thethinkingspot.us/](https://www.thethinkingspot.us/)
 
 
 
