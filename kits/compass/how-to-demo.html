@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Demo the Compass Kits</title>
+  <link rel="stylesheet" href="how-to-demo.css">
+</head>
+<body>
+
+<div class="toolbar no-print">
+  <button type="button" onclick="window.print()">Print this page</button>
+  <span>Prints on one 8.5 × 11 in sheet.</span>
+</div>
+
+<main class="page">
+
+  <header class="title">
+    <h1>How to Demo the Compass Kits</h1>
+    <p class="subtitle">Table 3, Station 6. Students turn a compass with no moving parts and find
+      north, the way a robot knows which way it's heading.</p>
+  </header>
+
+  <section class="intro">
+    <div class="intro-text">
+      <h2>What it is</h2>
+      <p>Two digital compasses. Each has an <strong>HMC5883L magnetometer</strong> that feels
+        Earth's magnetic field, and a Pico that draws a needle pointing north:</p>
+      <ul class="kits">
+        <li><strong>Compass Lab:</strong> a rectangular OLED screen with a round dial.</li>
+        <li><strong>Smartwatch Compass:</strong> a round color screen that also shows a heading,
+          like "E 90."</li>
+      </ul>
+
+      <h2>Before the students arrive</h2>
+      <ol class="checklist">
+        <li>Set up away from laptops, phones, speakers, magnets and metal table legs.</li>
+        <li>Find north with a phone compass app. Mark it with a painter's tape arrow.</li>
+        <li><strong>Compass Lab:</strong> turn it on. If the needle is off, hold Button A and turn
+          it slowly, flat, in a full circle.</li>
+        <li><strong>Smartwatch Compass:</strong> turn it on. At "Calibrating," turn it slowly, flat,
+          in a full circle. Then aim its top at your tape arrow and hold still.</li>
+      </ol>
+    </div>
+
+    <figure class="diagram">
+      <svg viewBox="0 0 250 205" role="img"
+           aria-label="Top: what the screens show. The Compass Lab's rectangular OLED shows a round dial with a needle. The Smartwatch Compass's round screen shows a needle and the heading N 0. Bottom: turn the kit and the needle keeps pointing north. A kit facing north has its needle pointing straight ahead. The same kit turned to face east still has its needle pointing north.">
+        <defs>
+          <marker id="north-tip" viewBox="0 0 10 10" refX="9" refY="5"
+                  markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+            <path class="north-tip" d="M0,0 L10,5 L0,10 z"/>
+          </marker>
+        </defs>
+
+        <text class="sec" x="4" y="11">What the screens show</text>
+        <!-- Compass Lab: rectangular OLED -->
+        <rect class="pcb-blue" x="6" y="22" width="120" height="60" rx="3"/>
+        <rect class="glass" x="10" y="26" width="112" height="52"/>
+        <circle class="dial-ring" cx="66" cy="52" r="21"/>
+        <line class="dial-needle" x1="66" y1="52" x2="66" y2="33"/>
+        <!-- Smartwatch Compass: round screen -->
+        <circle class="pcb-blue" cx="194" cy="52" r="34"/>
+        <circle class="glass" cx="194" cy="52" r="30"/>
+        <circle class="dial-ring" cx="194" cy="52" r="25"/>
+        <line class="dial-needle" x1="194" y1="52" x2="194" y2="31"/>
+        <text class="screen-text" x="194" y="70" text-anchor="middle">N 0</text>
+        <text class="part" x="66" y="98" text-anchor="middle">Compass Lab</text>
+        <text class="part" x="194" y="98" text-anchor="middle">Smartwatch Compass</text>
+
+        <line class="rule-line" x1="4" y1="106" x2="246" y2="106"/>
+
+        <text class="sec" x="4" y="120">Turn it: the needle still points north</text>
+        <!-- kit facing north -->
+        <rect class="kit" x="36" y="137" width="48" height="48" rx="6"/>
+        <path class="kit-front" d="M54,137 L60,129 L66,137 z"/>
+        <circle class="kit-dial" cx="60" cy="161" r="16"/>
+        <line class="needle" x1="60" y1="161" x2="60" y2="148"/>
+        <circle class="pivot" cx="60" cy="161" r="1.8"/>
+        <!-- the same kit, turned to face east -->
+        <g transform="rotate(90 190 161)">
+          <rect class="kit" x="166" y="137" width="48" height="48" rx="6"/>
+          <path class="kit-front" d="M184,137 L190,129 L196,137 z"/>
+          <circle class="kit-dial" cx="190" cy="161" r="16"/>
+        </g>
+        <line class="needle" x1="190" y1="161" x2="190" y2="148"/>
+        <circle class="pivot" cx="190" cy="161" r="1.8"/>
+        <!-- north arrow -->
+        <line class="north" x1="125" y1="184" x2="125" y2="140" marker-end="url(#north-tip)"/>
+        <text class="north-label" x="125" y="135" text-anchor="middle">N</text>
+
+        <text class="part" x="60" y="200" text-anchor="middle">facing north</text>
+        <text class="part" x="190" y="200" text-anchor="middle">facing east</text>
+      </svg>
+      <figcaption>The orange tab is the front of the kit. Turn the kit, and the needle turns
+        the other way on the screen, so it keeps pointing north.</figcaption>
+    </figure>
+  </section>
+
+  <section class="demo">
+    <h2>Run the demo</h2>
+    <ol class="steps">
+      <li><strong>Guess north.</strong> <span class="ask">Ask</span> "Which way do you think north
+        is?" Let them point. Then hand them a compass kit.</li>
+      <li><strong>Turn around.</strong> Have the student hold the kit flat and turn slowly in a
+        full circle. <span class="ask">Ask</span> "What does the needle do?" (It keeps pointing
+        the same way: north.)</li>
+      <li><strong>How does it know?</strong> <span class="say">Say</span> "Earth is a giant magnet.
+        This chip feels Earth's magnetic field, like a compass needle, but with no moving
+        parts."</li>
+      <li><strong>Robot connection.</strong> <span class="ask">Ask</span> "How could a robot use
+        this?" <span class="say">Say</span> "A robot uses it to know which way it's heading, so it
+        can drive north or turn all the way around."</li>
+      <li><strong>Fool it.</strong> Bring a small magnet near the kit and watch the needle swing.
+        <span class="ask">Ask</span> "Why should a robot's compass stay away from its motors?"
+        (Motors have magnets inside.)</li>
+      <li><strong>Back to the chart.</strong> The Station 6 checkmark comes from the
+        Time-of-Flight Lab. If the student hasn't drawn their planned shape yet, send them
+        there.</li>
+    </ol>
+  </section>
+
+  <aside class="rule">
+    <p><strong>Flat and slow.</strong> The compass reads best held flat and turned slowly. Tilting
+      it or spinning it fast makes the needle jump.</p>
+  </aside>
+
+  <section class="extra">
+    <h2>If there's time</h2>
+    <div class="extra-grid">
+      <div>
+        <h3>Do the two compasses agree?</h3>
+        <ol class="steps compact">
+          <li>Set both kits side by side, facing the same way. <span class="ask">Ask</span> "Do
+            the needles agree?"</li>
+          <li>(Close, but not perfect. Each chip sits at its own angle and feels nearby metal a
+            little differently. Real engineers calibrate for that.)</li>
+        </ol>
+      </div>
+      <div>
+        <h3>Older students: degrees</h3>
+        <ol class="steps compact">
+          <li><span class="say">Say</span> "The round screen shows your heading in degrees: 0 is
+            north, 90 is east, 180 is south and 270 is west."</li>
+          <li><span class="ask">Ask</span> "Turn until it says 180. Which way are you facing?"
+            (South.)</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="bottom">
+    <div>
+      <h2>Words to use</h2>
+      <dl class="words">
+        <dt>Magnetic field:</dt> <dd>the invisible pull around a magnet. Earth has one.</dd>
+        <dt>Magnetometer:</dt> <dd>a sensor that measures magnetic fields. It's a digital
+          compass.</dd>
+        <dt>Heading:</dt> <dd>the direction you're facing.</dd>
+        <dt>Calibrate:</dt> <dd>teach a sensor what's normal so its readings come out right.</dd>
+      </dl>
+    </div>
+    <div>
+      <h2>If something goes wrong</h2>
+      <dl class="trouble">
+        <dt>The needle points the wrong way</dt>
+        <dd>Calibrate again (see setup), away from metal and magnets.</dd>
+        <dt>The needle swings around</dt>
+        <dd>Something magnetic is close: a phone, laptop or magnet. Move it away.</dd>
+        <dt>Nothing on the display</dt>
+        <dd>Unplug the USB power, plug it back in, and calibrate again.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <footer>
+    Kit details: dmccreary.github.io/robot-day/kits/compass/ ·
+    Station guide: dmccreary.github.io/robot-day/stations/ (Station 6)
+  </footer>
+
+</main>
+</body>
+</html>
