@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Demo the PWM Box</title>
+  <link rel="stylesheet" href="how-to-demo.css">
+</head>
+<body>
+
+<div class="toolbar no-print">
+  <button type="button" onclick="window.print()">Print this page</button>
+  <span>Prints on one 8.5 × 11 in sheet.</span>
+</div>
+
+<main class="page">
+
+  <header class="title">
+    <h1>How to Demo the PWM Box</h1>
+    <p class="subtitle">Table 3, Station 5. Students turn a knob and discover how a tiny computer
+      controls power with pulses.</p>
+  </header>
+
+  <section class="intro">
+    <div class="intro-text">
+      <div class="what">
+        <figure class="kit-photo">
+          <img src="pwm-oled-kit.jpg"
+               alt="The PWM box: a clear plastic box holding a Raspberry Pi Pico on a small breadboard, a glowing blue LED, and a display showing a square wave and the words Duty Cycle: 47. A toggle power switch and a black knob with a yellow pointer stick out of the front.">
+          <span class="tag" style="left: 72%; top: 9%;">Display</span>
+          <span class="tag" style="left: 44%; top: 30%;">Light</span>
+          <span class="tag" style="left: 27%; top: 82%;">Power switch</span>
+          <span class="tag" style="left: 86%; top: 80%;">Knob</span>
+        </figure>
+        <div>
+          <h2>What it is</h2>
+          <p>A clear box with a tiny computer (a Raspberry Pi Pico), a switch, a knob, a blue
+            light, and a display that shows the <strong>pulses</strong> sent to the light and
+            their <strong>duty cycle</strong>.</p>
+        </div>
+      </div>
+
+      <h2>Before the students arrive</h2>
+      <ol class="checklist">
+        <li>Test the box: turn it on and turn the knob end to end. The light dims and
+          brightens, and the pulses and duty cycle change.</li>
+        <li>Open the PWM MicroSim on the tablet and set its slider to 50%.</li>
+        <li>Turn the box <strong>off</strong> and set the knob to the middle.</li>
+        <li>Set out the spare motor, battery pack, and clip lead for "human PWM."</li>
+      </ol>
+    </div>
+
+    <figure class="diagram">
+      <svg viewBox="0 0 300 208" role="img"
+           aria-label="Three displays like the one on the box, each with a pulse wave and a duty cycle number. Knob down: narrow pulses, duty cycle 20, dim light. Knob in the middle: pulses as wide as the gaps, duty cycle 50, brighter light. Knob up: wide pulses, duty cycle 80, brightest light. Every pulse is the same height.">
+        <defs>
+          <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5"
+                  markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+            <path class="tip" d="M0,0 L10,5 L0,10 z"/>
+          </marker>
+        </defs>
+        <text class="callout" x="254" y="14" text-anchor="middle">Light</text>
+        <text class="callout" x="8" y="14">Knob down</text>
+        <rect class="screen" x="8" y="20" width="198" height="46" rx="2"/>
+        <path class="wave" d="M8,47 L16,47 L16,28 L24.8,28 L24.8,47 L60,47 L60,28 L68.8,28 L68.8,47 L104,47 L104,28 L112.8,28 L112.8,47 L148,47 L148,28 L156.8,28 L156.8,47 L206,47"/>
+        <text class="duty" x="14" y="60">Duty Cycle: 20</text>
+        <circle class="glow" cx="254" cy="43" r="17" opacity="0.12"/>
+        <circle class="bulb" cx="254" cy="43" r="8" fill-opacity="0.3"/>
+        <text class="note" x="254" y="74" text-anchor="middle">dim</text>
+        <text class="callout" x="8" y="80">Knob in the middle</text>
+        <rect class="screen" x="8" y="86" width="198" height="46" rx="2"/>
+        <path class="wave" d="M8,113 L16,113 L16,94 L38,94 L38,113 L60,113 L60,94 L82,94 L82,113 L104,113 L104,94 L126,94 L126,113 L148,113 L148,94 L170,94 L170,113 L206,113"/>
+        <text class="duty" x="14" y="126">Duty Cycle: 50</text>
+        <circle class="glow" cx="254" cy="109" r="17" opacity="0.3"/>
+        <circle class="bulb" cx="254" cy="109" r="8" fill-opacity="0.65"/>
+        <text class="note" x="254" y="140" text-anchor="middle">brighter</text>
+        <text class="callout" x="8" y="146">Knob up</text>
+        <rect class="screen" x="8" y="152" width="198" height="46" rx="2"/>
+        <path class="wave" d="M8,179 L16,179 L16,160 L51.2,160 L51.2,179 L60,179 L60,160 L95.2,160 L95.2,179 L104,179 L104,160 L139.2,160 L139.2,179 L148,179 L148,160 L183.2,160 L183.2,179 L206,179"/>
+        <text class="duty" x="14" y="192">Duty Cycle: 80</text>
+        <circle class="glow" cx="254" cy="175" r="17" opacity="0.6"/>
+        <circle class="bulb" cx="254" cy="175" r="8" fill-opacity="1.0"/>
+        <text class="note" x="254" y="206" text-anchor="middle">brightest</text>
+        <line class="width-arrow" x1="106" y1="156" x2="137.2" y2="156" marker-start="url(#tip)" marker-end="url(#tip)"/>
+        <text class="width-label" x="121.6" y="146" text-anchor="middle">pulse width</text>
+      </svg>
+      <figcaption>Turn the knob up and the pulses get <strong>wider</strong>, never taller, and
+        the duty cycle goes up. More "on" time makes the light brighter.</figcaption>
+    </figure>
+  </section>
+
+  <section class="demo">
+    <h2>Run the demo</h2>
+    <ol class="steps">
+      <li><strong>Power on.</strong> The box starts off. Have the student pick it up and find the
+        power switch. <span class="say">Say</span> "Turn it on!" Then have them turn the knob
+        slowly, all the way each way.</li>
+      <li><strong>The light.</strong> <span class="ask">Ask</span> "What do you see? What
+        happened to the light when you turned the knob down?" (It got dimmer.) "And up?"
+        (Brighter.)</li>
+      <li><strong>The wave.</strong> <span class="ask">Ask</span> "Did the wave on the display
+        change when you turned the knob? What part of the wave changes? Does the height
+        change?" Let them look closely: the height stays the same. The <em>width</em>
+        changes.</li>
+      <li><strong>Name it.</strong> <span class="say">Say</span> "The shapes that jump up to the
+        top are called <strong>pulses</strong>. Up means the power is on; down means off.
+        Changing the width of the pulses is called <strong>pulse-width modulation</strong>, or
+        <strong>PWM</strong>."</li>
+      <li><strong>Read the duty cycle.</strong> <span class="ask">Ask</span> "What does the
+        number under the wave do when you turn the knob?" <span class="say">Say</span> "That's
+        the <strong>duty cycle</strong>: the percent of the time the pulse is on. 50 means on
+        half the time."</li>
+      <li><strong>The big idea.</strong> <span class="say">Say</span> "The light blinks on and off
+        faster than your eyes can see. Wider pulses mean more on-time, so it looks brighter. A
+        microcontroller uses the same trick to tell a motor how fast to spin: wider pulses,
+        faster motor!"</li>
+      <li><strong>Checkmark and hand-off.</strong> Check off Station 5 once the student says the
+        <em>width</em> changes, not the height. <span class="say">Say</span> "A knob is a kind of
+        sensor! Next, see more sensors." Turn the box off for the next student.</li>
+    </ol>
+  </section>
+
+  <aside class="rule">
+    <p><strong>Ask before you tell.</strong> Let students notice on their own that the pulses
+      get wider but never taller.</p>
+  </aside>
+
+  <section class="extra">
+    <h2>If there's time</h2>
+    <div class="extra-grid">
+      <div>
+        <h3>Human PWM (spare motor, battery pack, clip lead)</h3>
+        <ol class="steps compact">
+          <li>Clip the motor to the battery, leaving one clip loose. Have the student tap it on
+            and off, fast. The motor runs, but slower.</li>
+          <li><span class="say">Say</span> "You just did PWM by hand! A microcontroller does it
+            thousands of times every second."</li>
+        </ol>
+      </div>
+      <div>
+        <h3>Older students: the PWM MicroSim on the tablet</h3>
+        <ol class="steps compact">
+          <li><span class="ask">Ask</span> "Make the tablet match the box. Now try 0%. What does
+            the wave look like?" (Flat along the bottom: always off.)</li>
+          <li><span class="ask">Ask</span> "Now 100%?" (Flat along the top: always on, full
+            speed.) "Which number gives about half speed?" (50%.)</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="bottom">
+    <div>
+      <h2>Words to use</h2>
+      <dl class="words">
+        <dt>Pulse:</dt> <dd>a short burst of power. The wave jumps up (on), then back down
+          (off).</dd>
+        <dt>Pulse width:</dt> <dd>how long each pulse stays on.</dd>
+        <dt>PWM (pulse-width modulation):</dt> <dd>changing the pulse width to control power.</dd>
+        <dt>Duty cycle:</dt> <dd>the percent of the time the power is on.</dd>
+      </dl>
+    </div>
+    <div>
+      <h2>If something goes wrong</h2>
+      <dl class="trouble">
+        <dt>Nothing comes on</dt>
+        <dd>Check the switch, then the batteries or power cable.</dd>
+        <dt>The display or light is stuck</dt>
+        <dd>Turn it off, wait two seconds, and turn it back on.</dd>
+        <dt>The light change is hard to see</dt>
+        <dd>Cup your hands around the light.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <footer>
+    Station guide: dmccreary.github.io/robot-day/stations/ (Station 5) ·
+    PWM MicroSim: dmccreary.github.io/robot-day/sims/pwm/
+  </footer>
+
+</main>
+</body>
+</html>

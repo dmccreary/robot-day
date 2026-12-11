@@ -1490,12 +1490,15 @@
 
 
 <h1 id="robot-day-stations">Robot Day Stations</h1>
+<p>(DRAFT for Dec. 12th event at The Bakken Museum)</p>
 <p>This page lays out ten hands-on stations for a Robot Day in a 30 × 10 foot
 classroom next to a Makerspace. Five six-foot tables hold two stations each.
 Each station takes three to five minutes. A student who does a station's
 challenge gets a checkmark on their checklist. The path ends at the
 <a href="../glossary/#robot-corral">Robot Corral</a>, where robots drive themselves
 using everything the students just learned.</p>
+<p>We will be in the classroom space on the first floor.  Our space will be the West Classroom space next to the makerspace.  The suggestion was about 30 feet by 10 feet but there might be some flexibility based on how many other groups there are.</p>
+<p><img alt="Bakken First Floor Map" src="bakken-first-floor-map.png" /></p>
 <p>The stations tell one story, in order:</p>
 <ol>
 <li><strong>Power.</strong> A battery makes a motor spin.</li>
@@ -1554,7 +1557,7 @@ using everything the students just learned.</p>
 <td>5</td>
 <td><a href="#station-5-motor-speed-pwm">Motor Speed</a></td>
 <td>3</td>
-<td>Find the slowest speed where the motor still spins</td>
+<td>Turn the knob and find which part of the wave changes</td>
 </tr>
 <tr>
 <td>6</td>
@@ -1667,8 +1670,11 @@ badge you give. At the end of the day you'll know how many students came and
 how many finished.</p>
 <h3 id="station-2-make-it-spin-motors-and-circuits">Station 2: Make It Spin (Motors and Circuits)</h3>
 <p><strong>Kit:</strong> A two-AA battery pack, a small DC hobby motor with a tape flag on
-its shaft, and two alligator clip leads. See <a href="../activities/motors/">Motors</a>
-and <a href="../activities/batteries/">Batteries</a>.</p>
+its shaft, two alligator clip leads, and an optional current meter for older
+students. Print the one-page
+<a href="../kits/make-it-spin/how-to-demo.html">How to Demo</a> guide for the volunteer.
+See <a href="../activities/motors/">Motors</a> and
+<a href="../activities/batteries/">Batteries</a>.</p>
 <p><strong>Big idea:</strong> Electricity has to flow in a loop, out of the battery, through
 the motor and back, to make the motor spin.</p>
 <p><strong>The engagement:</strong></p>
@@ -1756,40 +1762,51 @@ button. It shows when the chip is sending power to that motor.</p>
 pack.</p>
 <h2 id="table-3-speed-and-sensing">Table 3: Speed and Sensing</h2>
 <h3 id="station-5-motor-speed-pwm">Station 5: Motor Speed (PWM)</h3>
-<p><strong>Kit:</strong> The <a href="../activities/pwm/">PWM lab</a> box, where a knob (a
-<a href="../activities/pot-lab/">potentiometer</a>) sets the motor speed. A tablet
-showing the <a href="../sims/pwm/">PWM MicroSim</a>. A spare motor, AA battery
-pack and clip lead for "human PWM." Optional: the
+<p><strong>Kit:</strong> The <a href="../activities/pwm/">PWM box</a>: a power switch, a knob (a
+<a href="../activities/pot-lab/">potentiometer</a>), a light, and a small display that
+shows the pulses. A tablet showing the <a href="../sims/pwm/">PWM MicroSim</a>.
+A spare motor, AA battery pack and clip lead for "human PWM." Optional: the
 <a href="https://dmccreary.github.io/stem-robots/kits/rpm-lab/">RPM Lab</a>, whose round
-display shows the motor's speed like a speedometer.</p>
-<p><strong>Big idea:</strong> A robot slows a motor down by switching its power on and off
-very fast. The longer the power stays on each time, the faster the motor
-spins. This is called <strong>pulse width modulation</strong>, or <strong>PWM</strong>.</p>
+display shows the motor's speed like a speedometer. Print the one-page
+<a href="../kits/pwm-box/how-to-demo.html">How to Demo</a> guide for the volunteer.</p>
+<p><strong>Big idea:</strong> A tiny computer controls power by switching it on and off very
+fast. Each burst of power is a <strong>pulse</strong>. The wider the pulses, the more "on"
+time: a light glows brighter and a motor spins faster. Changing the width of
+the pulses is called <strong>pulse-width modulation</strong>, or <strong>PWM</strong>.</p>
 <p><strong>The engagement:</strong></p>
 <ol>
-<li>Have the student turn the knob all the way down. The motor stops. Then
-   turn it up slowly. <strong>Ask:</strong> "Where does the motor start to spin?"</li>
-<li><strong>Ask:</strong> "How do you think a robot makes a motor go slower?" Most students
-   say "less electricity."</li>
-<li><strong>Human PWM:</strong> Have the student tap a clip lead on and off the spare
-   motor's battery pack, quickly. The motor runs, but slower than full speed.
-   <strong>Say:</strong> "You just did PWM by hand! The robot's chip does this thousands
-   of times every second."</li>
-<li>Show the PWM MicroSim and move its slider. <strong>Say:</strong> "When the line is up,
-   the power is on. The wider the 'on' part, the faster the motor."</li>
-<li><strong>Challenge:</strong> "Find the slowest speed where the motor still spins." Then:
-   "Touch the wheel gently. What happens?" (A slow motor stops easily. It
-   doesn't have much push.)</li>
-<li><strong>Hand-off:</strong> "You used a knob to tell the robot what speed you want. A
-   knob is a kind of sensor! Next, see sensors that let a robot notice the
-   world by itself."</li>
+<li>The box starts off. Have the student pick it up and turn on the power
+   switch. Then have them turn the knob slowly, all the way each way.</li>
+<li><strong>Ask:</strong> "What do you see? Did the light dim when you turned the knob
+   down?"</li>
+<li><strong>Ask:</strong> "Did the wave on the display change when you turned the knob?
+   What part of the wave changes? Does the height change?" Let them look
+   closely: the height stays the same. The <strong>width</strong> changes.</li>
+<li><strong>Say:</strong> "The shapes that jump up to the top of the display are called
+   <strong>pulses</strong>. When the width of the pulses changes, we call it
+   <strong>pulse-width modulation</strong>, or <strong>PWM</strong>."</li>
+<li>Hand over the tablet with the PWM MicroSim. <strong>Ask:</strong> "Can you make this
+   screen look like the box?" <strong>Say:</strong> "The duty cycle is how much of the
+   time the pulse is on. 50% means on half the time."</li>
+<li><strong>Say:</strong> "Wider pulses mean more on-time, so the light looks brighter.
+   This turns out to be a very cool way for a microcontroller to tell a motor
+   how fast to spin!"</li>
+<li><strong>Hand-off:</strong> "You used a knob to tell the computer what you want. A knob
+   is a kind of sensor! Next, see sensors that let a robot notice the world
+   by itself."</li>
 </ol>
-<p><strong>Checkmark when</strong> the student finds the slowest speed that still spins the
-motor and explains, in their own words, that more "on" time means more
-speed.</p>
-<p><strong>If there's time:</strong> <strong>Ask:</strong> "Why does the motor need a little power before
-it starts to move?" (Like pushing a heavy box, it takes extra push to get
-going.)</p>
+<p><strong>Checkmark when</strong> the student says, in their own words, that turning the
+knob changes the width of the pulses, not their height.</p>
+<p><strong>If there's time:</strong></p>
+<ul>
+<li><strong>Human PWM:</strong> Have the student tap a clip lead on and off the spare
+  motor's battery pack, quickly. The motor runs, but slower than full speed.
+  <strong>Say:</strong> "You just did PWM by hand! The robot's chip does this thousands
+  of times every second."</li>
+<li><strong>For older students:</strong> Have them set the MicroSim slider to 0%, then
+  100%. <strong>Ask:</strong> "What does the wave look like?" (A flat line along the
+  bottom: always off. A flat line along the top: always on, full speed.)</li>
+</ul>
 <h3 id="station-6-sensors">Station 6: Sensors</h3>
 <p><strong>Kit:</strong> Three distance sensors, each showing its reading: an IR sensor, an
 HC-SR04 ultrasonic sensor and a VL53L0X
@@ -2018,6 +2035,12 @@ use every station's idea at once.</p>
 <li><strong>Turn robots off when they're not running</strong> to save their batteries.</li>
 </ul>
 <h2 id="badges-and-goodbye">Badges and Goodbye</h2>
+<p><img align="right" alt="Round Robot Expert badge. A blue ring says The Thinking Spot across the top and Robot Expert across the bottom, with a gold star on each side. A smiling cartoon robot car sits in the middle." src="../img/robot-expert-badge.png" width="240" /></p>
+<p>Students who finish every station earn the round <strong>Robot Expert</strong> badge.
+Download the <a href="../img/robot-expert-badge.png">PNG</a> for printing on round
+sticker labels, or the <a href="../img/robot-expert-badge.svg">SVG</a>, which stays
+sharp at any size. To change the words or colors, edit the settings at the
+top of <code>src/badge/make_robot_expert_badge.py</code> and run it again.</p>
 <p>Students bring their checklists back to Table 1.</p>
 <ol>
 <li><strong>Say:</strong> "Can I see your checklist? Wow, you finished every station!
@@ -2067,7 +2090,7 @@ land in the middle of the page.</p>
   pack spares.</li>
 <li>Print the <a href="checklist.html">student checklists</a>, the
   <a href="signs.html">station signs</a> (with the rule cards and the tally sheet), and
-  the two How to Demo guides for Stations 3 and 4.</li>
+  the four How to Demo guides for Stations 2, 3, 4 and 5.</li>
 <li>Pack pencils, the badge box, sticky notes, markers, the "My Study Buddy
   would…" poster and painter's tape.</li>
 <li>Load the PWM MicroSim on a tablet for Station 5.</li>

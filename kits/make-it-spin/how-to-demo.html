@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Demo Make It Spin</title>
+  <link rel="stylesheet" href="how-to-demo.css">
+</head>
+<body>
+
+<div class="toolbar no-print">
+  <button type="button" onclick="window.print()">Print this page</button>
+  <span>Prints on one 8.5 × 11 in sheet.</span>
+</div>
+
+<main class="page">
+
+  <header class="title">
+    <h1>How to Demo Make It Spin</h1>
+    <p class="subtitle">Table 1, Station 2. Students clip a battery to a motor and find out that
+      electricity must flow in a complete loop.</p>
+  </header>
+
+  <section class="intro">
+    <div class="intro-text">
+      <h2>What it is</h2>
+      <p>A battery pack (two AA, 3 volts), a motor, and two alligator clip leads: no
+        switches, chip, or code. The motor spins only when the current has a <strong>complete
+        path</strong>: out of the battery, through the motor, and back.</p>
+
+      <h2>Before the students arrive</h2>
+      <ol class="checklist">
+        <li>Load fresh AA batteries (match <strong>+</strong> and <strong>−</strong>). Keep
+          spares nearby.</li>
+        <li>Test each kit: clip the battery's red wire to one motor wire and black to the
+          other. The motor spins. Unclip both.</li>
+        <li>Put a <strong>flag</strong> (paper disk or tape) on each motor's shaft.</li>
+        <li>Lay the parts out <strong>unconnected</strong> for each student.</li>
+      </ol>
+    </div>
+
+    <figure class="diagram">
+      <svg viewBox="0 0 300 186" role="img"
+           aria-label="A battery pack on the left and a motor on the right. A red clip lead joins the battery's red wire to one motor wire, and a black clip lead joins the battery's black wire to the other motor wire. A blue arrow in the middle circles clockwise: the complete circuit.">
+        <defs>
+          <marker id="head" viewBox="0 0 10 10" refX="5" refY="5"
+                  markerWidth="4" markerHeight="4" orient="auto">
+            <path class="loop-head" d="M0,0 L10,5 L0,10 z"/>
+          </marker>
+        </defs>
+
+        <!-- battery pack -->
+        <rect class="pack" x="8" y="62" width="98" height="68" rx="5"/>
+        <rect class="cell" x="14" y="70" width="78" height="22" rx="4"/>
+        <rect class="cell-cap" x="14" y="70" width="22" height="22" rx="4"/>
+        <rect class="cell" x="14" y="100" width="78" height="22" rx="4"/>
+        <rect class="cell-cap" x="70" y="100" width="22" height="22" rx="4"/>
+        <text class="cell-text" x="64" y="84">AA</text>
+        <text class="cell-text" x="42" y="114">AA</text>
+        <text class="pole" x="99" y="81">+</text>
+        <text class="pole" x="99" y="125">−</text>
+        <text class="callout" x="57" y="146" text-anchor="middle">Battery pack</text>
+        <text class="note" x="57" y="159" text-anchor="middle">2 AA = 3 volts</text>
+
+        <!-- wires: battery side, then motor side (drawn under the clips) -->
+        <path class="wire red"   d="M106,76 C124,76 116,26 136,26"/>
+        <path class="wire black" d="M106,116 C124,116 116,168 136,168"/>
+        <path class="wire red"   d="M218,26 C240,26 220,86 230,86"/>
+        <path class="wire black" d="M218,168 C240,168 220,114 230,114"/>
+
+        <!-- clip leads -->
+        <text class="note" x="178" y="12" text-anchor="middle">alligator clip leads</text>
+        <line class="wire red"   x1="164" y1="26"  x2="192" y2="26"/>
+        <line class="wire black" x1="164" y1="168" x2="192" y2="168"/>
+        <rect class="clip red"   x="146" y="20.5"  width="20" height="11" rx="4"/>
+        <rect class="clip red"   x="190" y="20.5"  width="20" height="11" rx="4"/>
+        <rect class="clip black" x="146" y="162.5" width="20" height="11" rx="4"/>
+        <rect class="clip black" x="190" y="162.5" width="20" height="11" rx="4"/>
+        <polygon class="jaw" points="146,21 132,26 146,31"/>
+        <polygon class="jaw" points="210,21 224,26 210,31"/>
+        <polygon class="jaw" points="146,163 132,168 146,173"/>
+        <polygon class="jaw" points="210,163 224,168 210,173"/>
+
+        <!-- motor -->
+        <rect class="tab" x="226" y="82" width="6" height="8"/>
+        <rect class="tab" x="226" y="110" width="6" height="8"/>
+        <rect class="can" x="230" y="74" width="22" height="52" rx="3"/>
+        <rect class="gearbox" x="252" y="62" width="44" height="76" rx="5"/>
+        <circle class="flag" cx="274" cy="100" r="17"/>
+        <path class="flag-mark" d="M263,94 A12,12 0 0 1 284,93"/>
+        <circle class="hub" cx="274" cy="100" r="2"/>
+        <text class="note" x="274" y="54" text-anchor="middle">flag</text>
+        <text class="callout" x="264" y="154" text-anchor="middle">Motor</text>
+
+        <!-- the loop -->
+        <path class="loop" d="M168,72 A27,27 0 1 1 141,99" marker-end="url(#head)"/>
+        <text class="loop-text" x="168" y="97">complete</text>
+        <text class="loop-text" x="168" y="108">circuit</text>
+      </svg>
+      <figcaption>Current flows out of the battery's <strong>+</strong> wire, through the
+        motor, and back into the <strong>−</strong> wire. Open the loop anywhere and the
+        motor stops.</figcaption>
+    </figure>
+  </section>
+
+  <section class="demo">
+    <h2>Run the demo</h2>
+    <ol class="steps">
+      <li><strong>Set the goal.</strong> <span class="say">Say</span> "Motors make robots move.
+        Can you make this one spin?" Hand over the clip leads. <span class="ask">Ask</span>
+        "What do you think we need to connect?"</li>
+      <li><strong>One wire.</strong> Have them clip one battery wire to one motor wire.
+        <span class="ask">Ask</span> "Is it spinning? Why not?" Hint if they're stuck:
+        "Electricity needs a way <em>out</em> of the battery and a way <em>back</em>."</li>
+      <li><strong>Close the loop.</strong> They clip the second wire, and the motor spins!
+        <span class="say">Say</span> "You made a <strong>complete circuit</strong>: a loop from
+        the battery, through the motor, and back." Trace the loop with your finger.</li>
+      <li><strong>Break the loop.</strong> <span class="ask">Ask</span> "Can you stop it without
+        touching the battery?" Opening <em>any</em> clip stops it. <span class="say">Say</span>
+        "No loop, no current. A switch is just a quick way to open the loop."</li>
+      <li><strong>Reverse it.</strong> <span class="ask">Ask</span> "Which way is the flag
+        spinning? Can you make it spin the <em>other</em> way?" Let them work it out: swap the
+        two wires. <span class="say">Say</span> "Now the current goes through the motor the
+        other way."</li>
+      <li><strong>Checkmark and hand-off.</strong> Once it has spun both ways, check off
+        Station 2. <span class="say">Say</span> "A robot has no hands to swap wires! At the next
+        table, see how it uses switches." Unclip one wire for the next student.</li>
+    </ol>
+  </section>
+
+  <aside class="rule">
+    <p><strong>Let the students make every connection.</strong> Don't clip anything for them:
+      the moment the second clip closes the loop and the motor starts is the whole lesson. If
+      they're stuck, ask a question instead.</p>
+  </aside>
+
+  <section class="meter">
+    <h2>For older students: measure the current <span class="tag">Optional</span></h2>
+    <div class="meter-grid">
+      <ol class="steps compact">
+        <li><strong>Add the meter.</strong> Unclip one clip lead and put the meter in the gap:
+          one meter lead to the battery wire, the other to the motor wire. Now all the current
+          flows <em>through</em> the meter.</li>
+        <li><span class="ask">Ask</span> "How much current does the motor use?" Read it while
+          the motor spins freely. (0.15 A is 150 milliamps.)</li>
+        <li><span class="ask">Ask</span> "What if the motor has to work harder?" Pinch the flag
+          lightly for a second to slow it. The current goes <strong>up</strong>.</li>
+      </ol>
+      <div class="meter-explain">
+        <p><span class="say">Say</span> "Current is how much electricity flows around the loop
+          each second, measured in <strong>amps</strong>. A motor working harder pulls more
+          current, so a robot's battery drains faster when it climbs a ramp."</p>
+        <p class="safe">Put the meter <em>in</em> the loop, never straight across the battery:
+          that's a short circuit. On a multimeter, use the 10 A jack and setting.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bottom">
+    <div class="caution">
+      <h2>Watch for a short circuit</h2>
+      <p>If a clip joins the battery's red wire straight to its black wire, or both battery
+        wires land on the <em>same</em> motor wire, the current skips the motor. The wires and
+        batteries get hot and drain fast.</p>
+      <p>Unclip right away, then <span class="ask">Ask</span> "Why didn't the motor spin?" (The
+        current took a shortcut back to the battery.)</p>
+    </div>
+    <div>
+      <h2>If something goes wrong</h2>
+      <dl class="trouble">
+        <dt>Both wires are clipped, but nothing happens</dt>
+        <dd>Each clip must bite bare metal, not plastic. Then try fresh batteries.</dd>
+        <dt>The motor hums or barely turns</dt>
+        <dd>The batteries are low. Swap in fresh ones.</dd>
+        <dt>The meter reads zero</dt>
+        <dd>Check that it's in the loop, with its red lead in the 10 A jack.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <footer>
+    Station guide: dmccreary.github.io/robot-day/stations/ (Station 2: Make It Spin)
+  </footer>
+
+</main>
+</body>
+</html>
