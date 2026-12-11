@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Demo the Study Buddy</title>
+  <link rel="stylesheet" href="how-to-demo.css">
+</head>
+<body>
+
+<div class="toolbar no-print">
+  <button type="button" onclick="window.print()">Print this page</button>
+  <span>Prints on one 8.5 × 11 in sheet.</span>
+</div>
+
+<main class="page">
+
+  <header class="title">
+    <h1>How to Demo the Study Buddy</h1>
+    <p class="subtitle">Table 5, Station 9. Students record their voice, hear it played back, and
+      find the parts that listened and talked.</p>
+  </header>
+
+  <section class="intro">
+    <div class="intro-text">
+      <div class="what">
+        <figure class="kit-photo">
+          <img src="study-buddy-front.jpg"
+               alt="The Study Buddy: a round color screen on a clear stand that lists its parts: Pico 2 W, display, buttons, speaker and microphone. A round microphone board sits at the bottom of the screen, a purple amplifier board to its left, and a Pico on a breadboard behind.">
+          <span class="tag" style="left: 62%; top: 9%;">Display</span>
+          <span class="tag" style="left: 16%; top: 31%;">Pico</span>
+          <span class="tag" style="left: 25%; top: 57%;">Amplifier</span>
+          <span class="tag" style="left: 40%; top: 85%;">Microphone</span>
+        </figure>
+        <div>
+          <h2>What it is</h2>
+          <p>A <strong>Study Buddy</strong>: a Pico 2 W with a round color screen, a
+            <strong>microphone</strong>, a <strong>speaker</strong> and three buttons (MODE, UP and
+            DOWN). It's like a robot without wheels. Its demos include a clock, a timer, a
+            recorder and a Spanish quiz.</p>
+        </div>
+      </div>
+
+      <h2>Before the students arrive</h2>
+      <ol class="checklist">
+        <li>Plug in the USB power. A slide show of the demos starts.</li>
+        <li>Press UP to skip to <strong>Record &amp; Play</strong>, then hold any button for one
+          second to open it.</li>
+        <li>Tap UP and say "testing." You should hear it played back.</li>
+      </ol>
+    </div>
+
+    <figure class="diagram">
+      <svg viewBox="0 0 300 192" role="img"
+           aria-label="Top: record and play back. Your voice goes into the microphone, the ears. The Pico saves the numbers. The speaker, the mouth, plays it back so you hear it. Bottom: the three buttons in Record and Play. Tap MODE or UP to record 3 seconds, tap DOWN to play it again. Hold MODE one second for the slide show, hold UP for the next demo, hold DOWN for the demo before.">
+        <defs>
+          <marker id="flow-tip" viewBox="0 0 10 10" refX="9" refY="5"
+                  markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+            <path class="flow-tip" d="M0,0 L10,5 L0,10 z"/>
+          </marker>
+        </defs>
+
+        <text class="sec" x="6" y="11">Record and play back</text>
+        <!-- you talk -->
+        <rect class="bubble" x="8" y="24" width="40" height="22" rx="8"/>
+        <path class="bubble" d="M18,45.4 l-4,8 l10,-7.6"/>
+        <text class="bubble-text" x="28" y="39" text-anchor="middle">hi!</text>
+        <!-- microphone -->
+        <circle class="mic" cx="88" cy="35" r="13"/>
+        <circle class="mic-hole" cx="88" cy="35" r="2.5"/>
+        <!-- Pico -->
+        <rect class="pico" x="128" y="22" width="44" height="28" rx="3"/>
+        <text class="bits" x="150" y="34" text-anchor="middle">10110</text>
+        <text class="bits" x="150" y="44" text-anchor="middle">01101</text>
+        <!-- speaker -->
+        <rect class="spk-box" x="198" y="22" width="28" height="28" rx="4"/>
+        <circle class="spk-cone" cx="212" cy="36" r="10"/>
+        <circle cx="212" cy="36" r="3" fill="#333"/>
+        <!-- you hear it -->
+        <rect class="bubble" x="252" y="24" width="40" height="22" rx="8"/>
+        <path class="bubble" d="M282,45.4 l4,8 l-10,-7.6"/>
+        <text class="bubble-text" x="272" y="39" text-anchor="middle">hi!</text>
+
+        <line class="flow" x1="51" y1="36" x2="71" y2="36" marker-end="url(#flow-tip)"/>
+        <line class="flow" x1="104" y1="36" x2="124" y2="36" marker-end="url(#flow-tip)"/>
+        <line class="flow" x1="175" y1="36" x2="195" y2="36" marker-end="url(#flow-tip)"/>
+        <line class="flow" x1="229" y1="36" x2="249" y2="36" marker-end="url(#flow-tip)"/>
+
+        <text class="part" x="28" y="68" text-anchor="middle">you talk</text>
+        <text class="part" x="88" y="68" text-anchor="middle">microphone</text>
+        <text class="part-note" x="88" y="78" text-anchor="middle">the ears</text>
+        <text class="part" x="150" y="68" text-anchor="middle">Pico</text>
+        <text class="part-note" x="150" y="78" text-anchor="middle">saves the numbers</text>
+        <text class="part" x="212" y="68" text-anchor="middle">speaker</text>
+        <text class="part-note" x="212" y="78" text-anchor="middle">the mouth</text>
+        <text class="part" x="272" y="68" text-anchor="middle">you hear it</text>
+
+        <line class="rule-line" x1="6" y1="88" x2="294" y2="88"/>
+
+        <text class="sec" x="6" y="104">The buttons in Record &amp; Play</text>
+        <rect class="btn-base" x="99" y="112" width="22" height="22" rx="3"/>
+        <circle class="btn-cap" cx="110" cy="123" r="7"/>
+        <rect class="btn-base" x="169" y="112" width="22" height="22" rx="3"/>
+        <circle class="btn-cap" cx="180" cy="123" r="7"/>
+        <rect class="btn-base" x="239" y="112" width="22" height="22" rx="3"/>
+        <circle class="btn-cap" cx="250" cy="123" r="7"/>
+        <text class="btn-name" x="110" y="146" text-anchor="middle">MODE</text>
+        <text class="btn-name" x="180" y="146" text-anchor="middle">UP</text>
+        <text class="btn-name" x="250" y="146" text-anchor="middle">DOWN</text>
+
+        <text class="row-label" x="6" y="164">tap</text>
+        <text class="btn-do" x="110" y="164" text-anchor="middle">record</text>
+        <text class="btn-do" x="180" y="164" text-anchor="middle">record 3 sec</text>
+        <text class="btn-do" x="250" y="164" text-anchor="middle">play again</text>
+        <text class="row-label" x="6" y="182">hold 1 sec</text>
+        <text class="btn-do" x="110" y="182" text-anchor="middle">slide show</text>
+        <text class="btn-do" x="180" y="182" text-anchor="middle">next demo</text>
+        <text class="btn-do" x="250" y="182" text-anchor="middle">demo before</text>
+      </svg>
+      <figcaption>The microphone turns your voice into numbers, the Pico saves them, and the
+        speaker turns them back into sound. Tap a button to use the recorder. Hold one to
+        change demos.</figcaption>
+    </figure>
+  </section>
+
+  <section class="demo">
+    <h2>Run the demo</h2>
+    <ol class="steps">
+      <li><strong>Find the parts.</strong> <span class="ask">Ask</span> "This gadget uses parts
+        from the last two stations. Can you find its face, its ears and its mouth?" (Display,
+        microphone, speaker.) "Where is its brain?" (The Pico.)</li>
+      <li><strong>Challenge: record your voice.</strong> "Tap UP, then say something for three
+        seconds." The bar turns red while it listens, then green while it plays your voice
+        back. Tap DOWN to hear it again.</li>
+      <li><strong>Which part did what?</strong> <span class="ask">Ask</span> "Which part heard
+        you? Which part talked back?" <span class="say">Say</span> "The microphone turned your
+        voice into numbers, the Pico saved them, and the speaker turned the numbers back into
+        your voice."</li>
+      <li><strong>Always listening?</strong> <span class="ask">Ask</span> "This Study Buddy only
+        listens when you press the button. Should a gadget always be listening, or only when you
+        ask it to?" Let them explain. <span class="say">Say</span> "Good engineers think about
+        privacy too."</li>
+      <li><strong>Checkmark and hand-off.</strong> Check off Station 9 when the student records
+        their voice, plays it back, and says which part heard them (the microphone) and which
+        part talked back (the speaker). <span class="say">Say</span> "A Study Buddy has a face,
+        ears and a voice, but no wheels. Last stop: a robot that follows rules to drive by
+        itself."</li>
+    </ol>
+  </section>
+
+  <aside class="rule">
+    <p><strong>Tap, don't hold.</strong> A quick tap of UP records. Holding UP for a second jumps
+      to the next demo. If that happens, hold DOWN for a second to come back.</p>
+  </aside>
+
+  <section class="extra">
+    <h2>If there's time</h2>
+    <div class="extra-grid">
+      <div>
+        <h3>The Spanish quiz</h3>
+        <ol class="steps compact">
+          <li>From Record &amp; Play, hold UP for one second, twice, to reach the
+            <strong>Spanish Quiz</strong>.</li>
+          <li>The speaker says a Spanish word. UP and DOWN move the highlight, and a tap of MODE
+            picks the meaning. <span class="say">Say</span> "A Study Buddy can help you study,
+            too."</li>
+        </ol>
+      </div>
+      <div>
+        <h3>Dream one up</h3>
+        <ol class="steps compact">
+          <li>On a sticky note, have them draw what their Study Buddy would do, and add it to
+            the poster.</li>
+          <li>Older students: the microphone listens 12,800 times a second, so three seconds is
+            38,400 numbers!</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="bottom">
+    <div>
+      <h2>Words to use</h2>
+      <dl class="words">
+        <dt>Microphone:</dt> <dd>turns sound into numbers.</dd>
+        <dt>Speaker:</dt> <dd>turns numbers back into sound.</dd>
+        <dt>Memory:</dt> <dd>where the Pico saves the numbers.</dd>
+        <dt>Privacy:</dt> <dd>choosing who gets to hear or see things about you.</dd>
+      </dl>
+    </div>
+    <div>
+      <h2>If something goes wrong</h2>
+      <dl class="trouble">
+        <dt>UP jumped to a different demo</dt>
+        <dd>Hold DOWN for one second to come back.</dd>
+        <dt>The playback is hard to hear</dt>
+        <dd>Hold the Study Buddy close to their ear.</dd>
+        <dt>The screen is stuck</dt>
+        <dd>Unplug the USB power and plug it back in.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <footer>
+    Kit details: dmccreary.github.io/robot-day/kits/study-buddy/ ·
+    Station guide: dmccreary.github.io/robot-day/stations/ (Station 9)
+  </footer>
+
+</main>
+</body>
+</html>

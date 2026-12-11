@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Demo Displays and Robot Faces</title>
+  <link rel="stylesheet" href="how-to-demo.css">
+</head>
+<body>
+
+<div class="toolbar no-print">
+  <button type="button" onclick="window.print()">Print this page</button>
+  <span>Prints on one 8.5 × 11 in sheet.</span>
+</div>
+
+<main class="page">
+
+  <header class="title">
+    <h1>How to Demo Displays and Robot Faces</h1>
+    <p class="subtitle">Table 4, Station 7. Students meet three kinds of screens and pick the robot
+      face that fits a mood.</p>
+  </header>
+
+  <section class="intro">
+    <div class="intro-text">
+      <div class="what">
+        <figure class="kit-photo">
+          <img src="round-display-kit.jpg"
+               alt="A round smartwatch display on a clear stand showing a happy robot face with the word Happy above it. A rainbow ribbon cable arches from the display to a Raspberry Pi Pico on a small breadboard with a blue button.">
+          <span class="tag" style="left: 50%; top: 4%;">Display cable</span>
+          <span class="tag" style="left: 25%; top: 39%;">Pico</span>
+          <span class="tag" style="left: 30%; top: 56%;">Button</span>
+          <span class="tag" style="left: 66%; top: 85%;">Round display</span>
+        </figure>
+        <div>
+          <h2>What it is</h2>
+          <p>Three kinds of screens a robot can use for a face: a small <strong>OLED</strong>, a
+            color <strong>TFT</strong> and a round color <strong>smartwatch display</strong>. A
+            rainbow <strong>display cable</strong> wires each one to a Raspberry Pi Pico, which
+            draws robot faces: happy, sad, surprised, sleepy and more.</p>
+        </div>
+      </div>
+
+      <h2>Before the students arrive</h2>
+      <ol class="checklist">
+        <li>Plug in each kit's USB power. A face should appear within a few seconds.</li>
+        <li>Line the screens up where students can reach the buttons.</li>
+        <li>Check that every display cable is pushed all the way in.</li>
+      </ol>
+    </div>
+
+    <figure class="diagram">
+      <svg viewBox="0 0 300 212" role="img"
+           aria-label="Top: three screens showing the same robot face. A rectangular OLED with white dots on black, a rectangular color TFT, and a round color display. Bottom: the display cable. Seven colored wires run from the display to the Pico: ground, power, clock, data, reset, data or command, and chip select. The picture travels from the Pico to the display along the data wire, bit by bit, while the clock wire ticks.">
+        <!-- OLED -->
+        <rect class="pcb-blue" x="6" y="14" width="86" height="50" rx="3"/>
+        <rect class="glass" x="10" y="20" width="78" height="38"/>
+        <line class="lit-line" x1="29" y1="26" x2="41" y2="26"/>
+        <line class="lit-line" x1="57" y1="26" x2="69" y2="26"/>
+        <circle class="lit" cx="35" cy="36" r="6"/>
+        <circle class="pupil" cx="35" cy="36" r="2.4"/>
+        <circle class="lit" cx="63" cy="36" r="6"/>
+        <circle class="pupil" cx="63" cy="36" r="2.4"/>
+        <path class="lit-line" d="M39,47 Q49,55 59,47"/>
+
+        <!-- TFT -->
+        <rect class="pcb-red" x="104" y="8" width="92" height="62" rx="3"/>
+        <rect class="tft-glass" x="113" y="13" width="74" height="52"/>
+        <line class="tft-line" x1="131" y1="23" x2="145" y2="23"/>
+        <line class="tft-line" x1="155" y1="23" x2="169" y2="23"/>
+        <circle class="tft-eye" cx="138" cy="35" r="7"/>
+        <circle class="pupil" cx="138" cy="35" r="3"/>
+        <circle class="tft-eye" cx="162" cy="35" r="7"/>
+        <circle class="pupil" cx="162" cy="35" r="3"/>
+        <path class="tft-mouth" d="M138,50 Q150,59 162,50"/>
+
+        <!-- round smartwatch display -->
+        <circle class="pcb-blue" cx="250" cy="39" r="33"/>
+        <circle class="glass" cx="250" cy="39" r="29"/>
+        <line class="lit-line" x1="233" y1="25" x2="245" y2="25"/>
+        <line class="lit-line" x1="255" y1="25" x2="267" y2="25"/>
+        <circle class="lit" cx="239" cy="36" r="6.5"/>
+        <circle class="pupil" cx="239" cy="36" r="2.5"/>
+        <circle class="lit" cx="261" cy="36" r="6.5"/>
+        <circle class="pupil" cx="261" cy="36" r="2.5"/>
+        <path class="lit-line" d="M240,49 Q250,57 260,49"/>
+
+        <text class="callout" x="49" y="83" text-anchor="middle">OLED</text>
+        <text class="callout" x="150" y="83" text-anchor="middle">TFT</text>
+        <text class="callout" x="250" y="83" text-anchor="middle">Round</text>
+        <text class="note" x="49" y="95" text-anchor="middle">one color</text>
+        <text class="note" x="150" y="95" text-anchor="middle">full color</text>
+        <text class="note" x="250" y="95" text-anchor="middle">full color</text>
+
+        <!-- the display cable -->
+        <rect class="pcb-blue" x="6" y="118" width="34" height="86" rx="3"/>
+        <text class="board-label" transform="translate(27,161) rotate(-90)"
+              text-anchor="middle">display</text>
+        <rect class="pico" x="234" y="118" width="60" height="86" rx="3"/>
+        <text class="board-label" x="264" y="165" text-anchor="middle">Pico</text>
+
+        <g>
+          <line class="wire" x1="46" y1="128" x2="234" y2="128" stroke="#222"/>
+          <line class="wire" x1="46" y1="139" x2="234" y2="139" stroke="#d32f2f"/>
+          <line class="wire" x1="46" y1="150" x2="234" y2="150" stroke="#f57c00"/>
+          <line class="wire" x1="46" y1="161" x2="234" y2="161" stroke="#e0b000"/>
+          <line class="wire" x1="46" y1="172" x2="234" y2="172" stroke="#2e7d32"/>
+          <line class="wire" x1="46" y1="183" x2="234" y2="183" stroke="#1565c0"/>
+          <line class="wire" x1="46" y1="194" x2="234" y2="194" stroke="#7b1fa2"/>
+        </g>
+        <g>
+          <rect class="pin" x="40" y="126" width="6" height="4"/>
+          <rect class="pin" x="40" y="137" width="6" height="4"/>
+          <rect class="pin" x="40" y="148" width="6" height="4"/>
+          <rect class="pin" x="40" y="159" width="6" height="4"/>
+          <rect class="pin" x="40" y="170" width="6" height="4"/>
+          <rect class="pin" x="40" y="181" width="6" height="4"/>
+          <rect class="pin" x="40" y="192" width="6" height="4"/>
+        </g>
+        <g>
+          <text class="pin-name" x="52" y="125.5">GND</text>
+          <text class="pin-name" x="52" y="136.5">VCC</text>
+          <text class="pin-name" x="52" y="147.5">SCL</text>
+          <text class="pin-name" x="52" y="158.5">SDA</text>
+          <text class="pin-name" x="52" y="169.5">RES</text>
+          <text class="pin-name" x="52" y="180.5">DC</text>
+          <text class="pin-name" x="52" y="191.5">CS</text>
+          <text class="wire-word" x="76" y="125.5">ground</text>
+          <text class="wire-word" x="76" y="136.5">power</text>
+          <text class="wire-word" x="76" y="147.5">clock</text>
+          <text class="wire-word" x="76" y="158.5">data</text>
+          <text class="wire-word" x="76" y="169.5">reset</text>
+          <text class="wire-word" x="76" y="180.5">data or command</text>
+          <text class="wire-word" x="76" y="191.5">chip select</text>
+        </g>
+        <!-- the clock ticks; the picture flows from the Pico to the display -->
+        <path d="M134,146.5 h6 v-5 h6 v5 h6 v-5 h6 v5 h6 v-5 h6 v5 h6 v-5 h6 v5 h6 v-5 h6 v5 h6 v-5 h6 v5 h6"
+              fill="none" stroke="#f57c00" stroke-width="1.2"/>
+        <path class="flow-tip" d="M134,154 l7,-3.5 l0,7 z"/>
+        <text class="flow-label" x="145" y="157">picture, bit by bit</text>
+      </svg>
+      <figcaption>All three screens share the same seven main wires. The Pico sends the
+        picture down the data wire one bit at a time, in step with the clock. This is called
+        <strong>SPI</strong>.</figcaption>
+    </figure>
+  </section>
+
+  <section class="demo">
+    <h2>Run the demo</h2>
+    <ol class="steps">
+      <li><strong>Meet the screens.</strong> <span class="ask">Ask</span> "How are these three
+        screens different?" (Shape, size, color.) <span class="say">Say</span> "A robot can use a
+        screen to show you what it's thinking."</li>
+      <li><strong>Find the dots.</strong> <span class="say">Say</span> "Every picture here is made
+        of tiny dots called <strong>pixels</strong>. This little OLED has 128 across and 64 down:
+        8,192 dots." <span class="ask">Ask</span> "Look at the edge of a smile. Can you see the
+        dots make little steps?"</li>
+      <li><strong>Follow the cable.</strong> <span class="ask">Ask</span> "What do all three
+        have in common?" (A rainbow cable to a little computer.) <span class="say">Say</span>
+        "That's the display cable. The Pico sends the picture down it bit by bit, millions of bits
+        every second."</li>
+      <li><strong>Challenge: mood match.</strong> Describe a situation and hand over the
+        button. The student presses until the face fits: "The robot just found its charger."
+        (happy) "Its battery is almost empty." (sleepy) "It's about to crash into a wall!"
+        (surprised or afraid)</li>
+      <li><strong>Why that face?</strong> <span class="ask">Ask</span> "How can you tell? Point
+        to the part of the face that shows it." (The eyes, the eyebrows, the mouth.)</li>
+      <li><strong>Checkmark and hand-off.</strong> Check off Station 7 when the student matches a
+        face to at least one robot mood and explains their choice. <span class="say">Say</span>
+        "A face is one way a robot can talk to you. Next, see how a robot listens and talks with
+        sound."</li>
+    </ol>
+  </section>
+
+  <aside class="rule">
+    <p><strong>Give the mood, not the face.</strong> Let the student find the face. Naming it for
+      them skips the thinking.</p>
+  </aside>
+
+  <section class="extra">
+    <h2>If there's time</h2>
+    <div class="extra-grid">
+      <div>
+        <h3>Eyebrows do the talking</h3>
+        <ol class="steps compact">
+          <li><span class="ask">Ask</span> "Which part of a face shows feelings best?" (Many say
+            the mouth.)</li>
+          <li>Have them cover the eyebrows with a finger on two faces. <span class="say">Say</span>
+            "Robot face designers say the eyebrows matter most!"</li>
+        </ol>
+      </div>
+      <div>
+        <h3>Older students: how much memory?</h3>
+        <ol class="steps compact">
+          <li><span class="say">Say</span> "The OLED uses one bit per dot: 1 KB per picture. A
+            240 × 240 color screen uses 16 bits per dot: 115 KB, almost half the Pico's
+            memory!"</li>
+          <li><span class="ask">Ask</span> "Why might a robot builder pick the little OLED?"
+            (Cheaper, less memory, faster to draw.)</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="bottom">
+    <div>
+      <h2>Words to use</h2>
+      <dl class="words">
+        <dt>Pixel:</dt> <dd>one tiny dot in a picture.</dd>
+        <dt>OLED:</dt> <dd>a screen whose dots make their own light.</dd>
+        <dt>TFT:</dt> <dd>a color screen lit from behind. Each dot mixes red, green and
+          blue.</dd>
+        <dt>SPI:</dt> <dd>how the Pico sends a picture down the display cable, bit by bit, in step
+          with a clock.</dd>
+      </dl>
+    </div>
+    <div>
+      <h2>If something goes wrong</h2>
+      <dl class="trouble">
+        <dt>A screen is blank or frozen</dt>
+        <dd>Unplug the USB power and plug it back in.</dd>
+        <dt>A display cable came loose</dt>
+        <dd>Unplug the power first, then get a helper who knows the wiring. A cable plugged in
+          backwards can ruin a screen.</dd>
+        <dt>The face changes before they're done</dt>
+        <dd>Press a button to pause it, or have the student say "Stop!" at the right
+          face.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <footer>
+    Kit details: dmccreary.github.io/robot-day/kits/displays-and-faces/ ·
+    Station guide: dmccreary.github.io/robot-day/stations/ (Station 7)
+  </footer>
+
+</main>
+</body>
+</html>

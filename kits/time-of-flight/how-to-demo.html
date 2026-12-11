@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Demo the Time-of-Flight Lab</title>
+  <link rel="stylesheet" href="how-to-demo.css">
+</head>
+<body>
+
+<div class="toolbar no-print">
+  <button type="button" onclick="window.print()">Print this page</button>
+  <span>Prints on one 8.5 × 11 in sheet.</span>
+</div>
+
+<main class="page">
+
+  <header class="title">
+    <h1>How to Demo the Time-of-Flight Lab</h1>
+    <p class="subtitle">Table 3, Station 6. Students draw on a screen just by moving a hand in front
+      of a light sensor.</p>
+  </header>
+
+  <section class="intro">
+    <div class="intro-text">
+      <div class="what">
+        <figure class="kit-photo">
+          <img src="../../img/time-of-flight-lab.png"
+               alt="The time-of-flight lab: a clear plastic box holding a purple Cytron Maker Pi RP2040 board and a display showing a wavy line. A hand is held in front of the right end of the box, where the sensor is. A toggle switch sticks out of the front.">
+          <span class="tag" style="left: 44%; top: 19%;">Display</span>
+          <span class="tag" style="left: 72%; top: 46%;">Sensor</span>
+          <span class="tag" style="left: 45%; top: 73%;">Power switch</span>
+        </figure>
+        <div>
+          <h2>What it is</h2>
+          <p>A clear box with a robot board, a display, and a <strong>VL53L0X time-of-flight
+            sensor</strong> at its right end. The display charts how far away your hand
+            is.</p>
+        </div>
+      </div>
+
+      <h2>Before the students arrive</h2>
+      <ol class="checklist">
+        <li>Turn the box on. Move your hand in front of the sensor: the line should go up and
+          down as your hand moves.</li>
+        <li>Set the box at the table's edge with the sensor end pointing at open space, where a
+          student can stand in front of it.</li>
+        <li>Move cups, signs, and anything else out of the sensor's view.</li>
+      </ol>
+    </div>
+
+    <figure class="diagram">
+      <svg viewBox="0 0 300 200" role="img"
+           aria-label="Top: the box's sensor sends an invisible laser flash to a hand and the flash bounces back; the gap between them is the distance. Bottom: the display draws a chart. A hand close to the sensor draws low, a hand far away draws high. The chart shows a staircase, then a wave, with the newest dots at the right.">
+        <defs>
+          <marker id="beam-tip" viewBox="0 0 10 10" refX="9" refY="5"
+                  markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+            <path class="beam-tip" d="M0,0 L10,5 L0,10 z"/>
+          </marker>
+          <marker id="dim-tip" viewBox="0 0 10 10" refX="9" refY="5"
+                  markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+            <path class="dim-tip" d="M0,0 L10,5 L0,10 z"/>
+          </marker>
+        </defs>
+
+        <!-- side view: sensor, flash, hand -->
+        <rect class="box" x="8" y="22" width="68" height="44" rx="4"/>
+        <text class="note" x="42" y="48" text-anchor="middle">box</text>
+        <rect class="sensor" x="74" y="36" width="8" height="16" rx="1"/>
+        <line class="beam" x1="86" y1="38" x2="226" y2="38" marker-end="url(#beam-tip)"/>
+        <line class="beam" x1="226" y1="50" x2="86" y2="50" marker-end="url(#beam-tip)"/>
+        <text class="beam-label" x="156" y="32" text-anchor="middle">invisible laser flash</text>
+        <text class="beam-label" x="156" y="62" text-anchor="middle">bounces back</text>
+        <path class="hand" d="M232,22 q8,-3 12,4 l0,40 q-6,7 -12,2 z"/>
+        <text class="callout" x="262" y="40" text-anchor="middle">your</text>
+        <text class="callout" x="262" y="53" text-anchor="middle">hand</text>
+        <text class="note" x="78" y="17" text-anchor="middle">sensor</text>
+        <line class="dim-line" x1="80" y1="76" x2="230" y2="76"
+              marker-start="url(#dim-tip)" marker-end="url(#dim-tip)"/>
+        <text class="note" x="156" y="88" text-anchor="middle">distance</text>
+
+        <!-- the display's chart -->
+        <rect class="screen" x="70" y="100" width="160" height="80" rx="2"/>
+        <path class="chart" d="M74.0,170.0 L76.0,170.0 L78.0,170.0 L80.0,170.0 L82.0,170.0 L84.0,170.0 L86.0,170.0 L88.0,170.0 L90.0,170.0 L92.0,150.0 L94.0,150.0 L96.0,150.0 L98.0,150.0 L100.0,150.0 L102.0,150.0 L104.0,150.0 L106.0,150.0 L108.0,150.0 L110.0,130.0 L112.0,130.0 L114.0,130.0 L116.0,130.0 L118.0,130.0 L120.0,130.0 L122.0,130.0 L124.0,130.0 L126.0,130.0 L128.0,110.0 L130.0,110.0 L132.0,110.0 L134.0,110.0 L136.0,110.0 L138.0,110.0 L140.0,110.0 L142.0,110.0 L144.0,110.0 L146.0,128.8 L147.5,132.9 L149.0,137.1 L150.5,141.4 L152.0,145.7 L153.5,149.9 L155.0,153.7 L156.5,157.2 L158.0,160.2 L159.5,162.6 L161.0,164.4 L162.5,165.6 L164.0,166.0 L165.5,165.7 L167.0,164.7 L168.5,163.0 L170.0,160.7 L171.5,157.8 L173.0,154.4 L174.5,150.6 L176.0,146.5 L177.5,142.2 L179.0,137.9 L180.5,133.6 L182.0,129.5 L183.5,125.7 L185.0,122.3 L186.5,119.4 L188.0,117.1 L189.5,115.3 L191.0,114.3 L192.5,114.0 L194.0,114.4 L195.5,115.5 L197.0,117.3 L198.5,119.7 L200.0,122.7 L201.5,126.2 L203.0,130.0 L204.5,134.1 L206.0,138.4 L207.5,142.7 L209.0,147.0 L210.5,151.1 L212.0,154.8 L213.5,158.1 L215.0,161.0 L216.5,163.2 L218.0,164.9 L219.5,165.8 L221.0,166.0 L222.5,165.5 L224.0,164.3 L225.5,162.4"/>
+        <text class="note" x="64" y="110" text-anchor="end">far</text>
+        <text class="note" x="64" y="177" text-anchor="end">close</text>
+        <text class="note" x="104" y="194" text-anchor="middle">staircase</text>
+        <text class="note" x="190" y="194" text-anchor="middle">wave</text>
+        <text class="note" x="236" y="177">newest</text>
+      </svg>
+      <figcaption>Close hand, low line. Far hand, high line. New dots appear at the right and
+        the chart scrolls left.</figcaption>
+    </figure>
+  </section>
+
+  <section class="demo">
+    <h2>Run the demo</h2>
+    <ol class="steps">
+      <li><strong>Wave hello.</strong> <span class="say">Say</span> "This box can tell how far
+        away your hand is without touching it." Have the student hold a flat hand in front of the
+        sensor and move it slowly closer and farther.</li>
+      <li><strong>What changed?</strong> <span class="ask">Ask</span> "What happens to the line
+        when your hand comes closer? When it moves away?" (Closer, the line goes down. Farther,
+        it goes up.)</li>
+      <li><strong>How does it know?</strong> <span class="ask">Ask</span> "How could a box
+        measure your hand without touching it?" <span class="say">Say</span> "The sensor sends
+        out tiny flashes of invisible laser light and times how long each one takes to bounce
+        back. That's why it's called <strong>time of flight</strong>."</li>
+      <li><strong>Draw a shape.</strong> <span class="ask">Ask</span> "Can you draw a wave? A
+        flat line? A staircase? A mountain?" Let them play. Kids love how fast it follows their
+        hand.</li>
+      <li><strong>Robot connection.</strong> <span class="ask">Ask</span> "How could a robot use
+        this?" <span class="say">Say</span> "The robots in the corral use this same sensor to see
+        a wall and turn before they bump into it."</li>
+      <li><strong>Checkmark and hand-off.</strong> Check off Station 6 when the student draws a
+        shape they planned and explains that closer means lower. <span class="say">Say</span>
+        "Now the robot knows something about the world. Next, see how a robot tells
+        <em>you</em> what it knows."</li>
+    </ol>
+  </section>
+
+  <aside class="rule">
+    <p><strong>Let them play first.</strong> A few seconds of free waving teaches "closer is
+      lower" better than telling them.</p>
+  </aside>
+
+  <section class="extra">
+    <h2>If there's time</h2>
+    <div class="extra-grid">
+      <div>
+        <h3>Copy my shape (great with a line of students)</h3>
+        <ol class="steps compact">
+          <li>One student draws a shape. The next student tries to copy it.</li>
+          <li><span class="ask">Ask</span> "Can you make the line hold perfectly still?" (It's
+            harder than it looks!)</li>
+        </ol>
+      </div>
+      <div>
+        <h3>Older students: the speed of light</h3>
+        <ol class="steps compact">
+          <li><span class="say">Say</span> "Light travels about 30 cm, one foot, in a billionth
+            of a second. A flash to your hand and back takes about that long, and the sensor
+            times it!"</li>
+          <li><span class="ask">Ask</span> "How far does light go in one second?" (About
+            300,000 km: seven times around the Earth.)</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="bottom">
+    <div>
+      <h2>Words to use</h2>
+      <dl class="words">
+        <dt>Sensor:</dt> <dd>a part that lets a robot measure something about the world.</dd>
+        <dt>Time of flight:</dt> <dd>how long light takes to fly to an object and back.</dd>
+        <dt>Infrared:</dt> <dd>light just past red, which our eyes can't see.</dd>
+        <dt>Laser:</dt> <dd>a narrow beam of light. This one is so weak it's safe for eyes
+          (Class 1).</dd>
+      </dl>
+    </div>
+    <div>
+      <h2>If something goes wrong</h2>
+      <dl class="trouble">
+        <dt>The chart stops moving</dt>
+        <dd>Nothing is in front of the sensor. Hold a hand there.</dd>
+        <dt>The line stays at the top</dt>
+        <dd>The hand is too far. Come closer than 30 cm (1 ft).</dd>
+        <dt>Nothing on the display</dt>
+        <dd>Check the power switch, or turn it off and back on.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <footer>
+    Kit details: dmccreary.github.io/robot-day/kits/time-of-flight/ ·
+    Station guide: dmccreary.github.io/robot-day/stations/ (Station 6)
+  </footer>
+
+</main>
+</body>
+</html>

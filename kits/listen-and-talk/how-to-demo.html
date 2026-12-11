@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Demo Listen and Talk</title>
+  <link rel="stylesheet" href="how-to-demo.css">
+</head>
+<body>
+
+<div class="toolbar no-print">
+  <button type="button" onclick="window.print()">Print this page</button>
+  <span>Prints on one 8.5 × 11 in sheet.</span>
+</div>
+
+<main class="page">
+
+  <header class="title">
+    <h1>How to Demo Listen and Talk</h1>
+    <p class="subtitle">Table 4, Station 8. Students use their voices to move bars on a screen, then
+      hear a robot talk back.</p>
+  </header>
+
+  <section class="intro">
+    <div class="intro-text">
+      <div class="what">
+        <figure class="kit-photo">
+          <img src="sound-kit.jpg"
+               alt="A microphone kit: a Raspberry Pi Pico on a breadboard with yellow and blue buttons, a small round microphone board, and a green-on-black display showing a spectrum of bars with one tall peak in the middle.">
+          <span class="tag" style="left: 58%; top: 20%;">Microphone</span>
+          <span class="tag" style="left: 45%; top: 67%;">Low notes</span>
+          <span class="tag" style="left: 74%; top: 57%;">High notes</span>
+        </figure>
+        <div>
+          <h2>What it is</h2>
+          <p>Two microphone kits and a speaker box. Each microphone kit has an
+            <strong>INMP441 microphone</strong>, a Pico and a display. One shows a
+            <strong>sound level meter</strong>, the other a <strong>spectrum
+            analyzer</strong>. The speaker box plays robot sounds.</p>
+        </div>
+      </div>
+
+      <h2>Before the students arrive</h2>
+      <ol class="checklist">
+        <li>Plug in both microphone kits and talk to them. The bars should jump.</li>
+        <li>Turn on the speaker box and press its button. A robot sound should play.</li>
+        <li>Put the spectrum kit where a student can lean in close to it.</li>
+      </ol>
+    </div>
+
+    <figure class="diagram">
+      <svg viewBox="0 0 300 196" role="img"
+           aria-label="Top: the sound level meter. A whisper makes a short bar; a normal voice makes a long bar. Bottom: the spectrum analyzer. Humming a low note makes the tallest bar on the left. Whistling a high note makes the tallest bar on the right.">
+        <!-- sound level meter -->
+        <text class="sec" x="6" y="10">Sound level meter: how loud?</text>
+        <rect class="screen" x="8" y="16" width="134" height="44" rx="2"/>
+        <text class="scr-text" x="13" y="25">Sound Level</text>
+        <line class="scr-line" x1="13" y1="28" x2="137" y2="28"/>
+        <rect class="bar" x="13" y="34" width="22" height="12"/>
+        <rect class="bar" x="40" y="34" width="2" height="12"/>
+        <rect class="screen" x="158" y="16" width="134" height="44" rx="2"/>
+        <text class="scr-text" x="163" y="25">Sound Level</text>
+        <line class="scr-line" x1="163" y1="28" x2="287" y2="28"/>
+        <rect class="bar" x="163" y="34" width="96" height="12"/>
+        <rect class="bar" x="266" y="34" width="2" height="12"/>
+        <text class="note" x="75" y="72" text-anchor="middle">whisper</text>
+        <text class="note" x="225" y="72" text-anchor="middle">normal voice</text>
+
+        <!-- spectrum analyzer -->
+        <text class="sec" x="6" y="94">Spectrum: which notes?</text>
+        <rect class="screen" x="8" y="100" width="134" height="66" rx="2"/>
+        <rect class="screen" x="158" y="100" width="134" height="66" rx="2"/>
+        <rect class="bar" x="13" y="157" width="4" height="5"/>
+        <rect class="bar" x="18" y="155" width="4" height="7"/>
+        <rect class="bar" x="23" y="144" width="4" height="18"/>
+        <rect class="bar" x="28" y="116" width="4" height="46"/>
+        <rect class="bar" x="33" y="146" width="4" height="16"/>
+        <rect class="bar" x="38" y="154" width="4" height="8"/>
+        <rect class="bar" x="43" y="156" width="4" height="6"/>
+        <rect class="bar" x="48" y="148" width="4" height="14"/>
+        <rect class="bar" x="53" y="155" width="4" height="7"/>
+        <rect class="bar" x="58" y="158" width="4" height="4"/>
+        <rect class="bar" x="63" y="156" width="4" height="6"/>
+        <rect class="bar" x="68" y="157" width="4" height="5"/>
+        <rect class="bar" x="73" y="155" width="4" height="7"/>
+        <rect class="bar" x="78" y="156" width="4" height="6"/>
+        <rect class="bar" x="83" y="158" width="4" height="4"/>
+        <rect class="bar" x="88" y="157" width="4" height="5"/>
+        <rect class="bar" x="93" y="156" width="4" height="6"/>
+        <rect class="bar" x="98" y="158" width="4" height="4"/>
+        <rect class="bar" x="103" y="157" width="4" height="5"/>
+        <rect class="bar" x="108" y="155" width="4" height="7"/>
+        <rect class="bar" x="113" y="157" width="4" height="5"/>
+        <rect class="bar" x="118" y="158" width="4" height="4"/>
+        <rect class="bar" x="123" y="156" width="4" height="6"/>
+        <rect class="bar" x="128" y="157" width="4" height="5"/>
+
+        <rect class="bar" x="163" y="157" width="4" height="5"/>
+        <rect class="bar" x="168" y="155" width="4" height="7"/>
+        <rect class="bar" x="173" y="158" width="4" height="4"/>
+        <rect class="bar" x="178" y="156" width="4" height="6"/>
+        <rect class="bar" x="183" y="157" width="4" height="5"/>
+        <rect class="bar" x="188" y="154" width="4" height="8"/>
+        <rect class="bar" x="193" y="156" width="4" height="6"/>
+        <rect class="bar" x="198" y="157" width="4" height="5"/>
+        <rect class="bar" x="203" y="155" width="4" height="7"/>
+        <rect class="bar" x="208" y="158" width="4" height="4"/>
+        <rect class="bar" x="213" y="156" width="4" height="6"/>
+        <rect class="bar" x="218" y="157" width="4" height="5"/>
+        <rect class="bar" x="223" y="155" width="4" height="7"/>
+        <rect class="bar" x="228" y="156" width="4" height="6"/>
+        <rect class="bar" x="233" y="158" width="4" height="4"/>
+        <rect class="bar" x="238" y="157" width="4" height="5"/>
+        <rect class="bar" x="243" y="146" width="4" height="16"/>
+        <rect class="bar" x="248" y="116" width="4" height="46"/>
+        <rect class="bar" x="253" y="150" width="4" height="12"/>
+        <rect class="bar" x="258" y="155" width="4" height="7"/>
+        <rect class="bar" x="263" y="157" width="4" height="5"/>
+        <rect class="bar" x="268" y="158" width="4" height="4"/>
+        <rect class="bar" x="273" y="156" width="4" height="6"/>
+        <rect class="bar" x="278" y="157" width="4" height="5"/>
+
+        <text class="note" x="10" y="176">low</text>
+        <text class="note" x="140" y="176" text-anchor="end">high</text>
+        <text class="note" x="160" y="176">low</text>
+        <text class="note" x="290" y="176" text-anchor="end">high</text>
+        <text class="callout" x="75" y="190" text-anchor="middle">hum</text>
+        <text class="callout" x="225" y="190" text-anchor="middle">whistle</text>
+      </svg>
+      <figcaption>The louder the sound, the longer the bar. On the spectrum, low notes are on
+        the left and high notes on the right. The tallest bar is the loudest note.</figcaption>
+    </figure>
+  </section>
+
+  <section class="demo">
+    <h2>Run the demo</h2>
+    <ol class="steps">
+      <li><strong>Loud and soft.</strong> At the sound level meter, <span class="ask">Ask</span>
+        "Say 'robot' in a whisper, then in your normal voice." Watch the bar jump.
+        <span class="say">Say</span> "The microphone measures the sound thousands of times every
+        second."</li>
+      <li><strong>Low and high.</strong> At the spectrum analyzer, <span class="say">Say</span>
+        "This screen splits a sound into low notes and high notes, like a piano keyboard."
+        <span class="ask">Ask</span> "Hum a low note. Where is the tallest bar?" (On the
+        left.)</li>
+      <li><strong>Challenge: slide it.</strong> "Whistle or hum, starting low and sliding up
+        high. Can you move the tallest bar from the left side to the right side?"</li>
+      <li><strong>Which side is high?</strong> <span class="ask">Ask</span> "Which side shows the
+        high notes?" (The right.)</li>
+      <li><strong>Talk back.</strong> Have the student press the button on the speaker box.
+        <span class="say">Say</span> "A speaker is like a microphone working backwards. It turns
+        numbers back into sound. That's how robots beep and talk."</li>
+      <li><strong>Checkmark and hand-off.</strong> Check off Station 8 when the student moves the
+        spectrum's peak from low to high with their voice and says which side shows the high
+        notes. <span class="say">Say</span> "Next, see a gadget that puts a screen, a microphone
+        and a speaker together."</li>
+    </ol>
+  </section>
+
+  <aside class="rule">
+    <p><strong>Get close.</strong> A busy room is loud, so have the student whistle a hand's
+      width from the microphone. The tallest bar follows the loudest note.</p>
+  </aside>
+
+  <section class="extra">
+    <h2>If there's time</h2>
+    <div class="extra-grid">
+      <div>
+        <h3>Many notes at once</h3>
+        <ol class="steps compact">
+          <li>Clap once in front of the spectrum. <span class="ask">Ask</span> "Why did almost
+            every bar jump?" (A clap is lots of notes at once.)</li>
+          <li>Jingle a set of keys. <span class="ask">Ask</span> "Which side lights up?" (The high
+            side.)</li>
+        </ol>
+      </div>
+      <div>
+        <h3>Older students: hertz</h3>
+        <ol class="steps compact">
+          <li><span class="say">Say</span> "The number at the top is the pitch of the tallest
+            bar, in hertz: how many times the air wiggles each second."</li>
+          <li><span class="ask">Ask</span> "What's the highest number you can whistle? The lowest
+            you can hum?"</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="bottom">
+    <div>
+      <h2>Words to use</h2>
+      <dl class="words">
+        <dt>Microphone:</dt> <dd>a sensor that turns sound into numbers.</dd>
+        <dt>Pitch:</dt> <dd>how high or low a sound is.</dd>
+        <dt>Hertz (Hz):</dt> <dd>how many times a sound wiggles each second. More wiggles, higher
+          pitch.</dd>
+        <dt>Spectrum:</dt> <dd>a picture of which notes are in a sound, from low to high.</dd>
+        <dt>Speaker:</dt> <dd>turns numbers back into sound.</dd>
+      </dl>
+    </div>
+    <div>
+      <h2>If something goes wrong</h2>
+      <dl class="trouble">
+        <dt>The bars jump all the time</dt>
+        <dd>The room is loud. Have the student get closer to the microphone.</dd>
+        <dt>Nothing on a display</dt>
+        <dd>Unplug the kit's USB power and plug it back in.</dd>
+        <dt>No sound from the speaker box</dt>
+        <dd>Check its power switch and turn up the volume knob.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <footer>
+    Kit details: dmccreary.github.io/robot-day/kits/listen-and-talk/ ·
+    Station guide: dmccreary.github.io/robot-day/stations/ (Station 8)
+  </footer>
+
+</main>
+</body>
+</html>

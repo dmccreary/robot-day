@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Demo Robot Rules</title>
+  <link rel="stylesheet" href="how-to-demo.css">
+</head>
+<body>
+
+<div class="toolbar no-print">
+  <button type="button" onclick="window.print()">Print this page</button>
+  <span>Prints on one 8.5 × 11 in sheet.</span>
+</div>
+
+<main class="page">
+
+  <header class="title">
+    <h1>How to Demo Robot Rules</h1>
+    <p class="subtitle">Table 5, Station 10. Students make a self-driving robot turn with their
+      hand, then say the one rule it follows.</p>
+  </header>
+
+  <section class="intro">
+    <div class="intro-text">
+      <div class="what">
+        <figure class="kit-photo">
+          <img src="tof-robot.jpg"
+               alt="A two-wheeled robot on a clear chassis: a purple Maker Pi RP2040 board, two yellow gear motors with black wheels, a black power switch, and a distance sensor on a bracket at the front end.">
+          <span class="tag" style="left: 18%; top: 55%;">Distance sensor</span>
+          <span class="tag" style="left: 71%; top: 30%;">Brain</span>
+          <span class="tag" style="left: 53%; top: 37%;">Power switch</span>
+          <span class="tag" style="left: 45%; top: 61%;">Motor</span>
+        </figure>
+        <div>
+          <h2>What it is</h2>
+          <p>A <strong>collision avoidance robot</strong>: a Cytron robot board (the brain), two
+            motors and a <strong>time-of-flight distance sensor</strong> at the front. It drives
+            by itself by following one rule.</p>
+        </div>
+      </div>
+
+      <h2>Before the students arrive</h2>
+      <ol class="checklist">
+        <li>Set the robot on its stand so the wheels spin in the air.</li>
+        <li>Turn it on. The wheels should spin forward, then back up and turn when your hand
+          comes close.</li>
+        <li>Stand the rule card up next to the robot.</li>
+        <li>If you have the optional Distance Threshold project, set it off to one side. The
+          robot comes first.</li>
+      </ol>
+    </div>
+
+    <figure class="diagram">
+      <svg viewBox="0 0 300 182" role="img"
+           aria-label="The robot's rule as a flowchart. Sense: the sensor measures the distance. Think: the brain asks, is something closer than 20 cm? If yes, act: the motors back up, then turn left or right. If no, act: go forward. Then repeat forever.">
+        <defs>
+          <marker id="path-tip" viewBox="0 0 10 10" refX="9" refY="5"
+                  markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+            <path class="path-tip" d="M0,0 L10,5 L0,10 z"/>
+          </marker>
+        </defs>
+
+        <!-- sense -->
+        <text class="sat sense" x="8" y="17">SENSE</text>
+        <text class="sat-note" x="8" y="28">the sensor</text>
+        <rect class="step-box" x="82" y="6" width="136" height="26" rx="4"/>
+        <text class="box-text" x="150" y="23" text-anchor="middle">Measure the distance</text>
+        <line class="path" x1="150" y1="32" x2="150" y2="42" marker-end="url(#path-tip)"/>
+
+        <!-- think -->
+        <text class="sat think" x="8" y="66">THINK</text>
+        <text class="sat-note" x="8" y="77">the brain</text>
+        <path class="decide" d="M150,44 L214,70 L150,96 L86,70 z"/>
+        <text class="box-text" x="150" y="67" text-anchor="middle">Closer than</text>
+        <text class="box-text" x="150" y="80" text-anchor="middle">20 cm?</text>
+
+        <path class="path" d="M86,70 H60 V107" marker-end="url(#path-tip)"/>
+        <text class="branch" x="72" y="64" text-anchor="middle">yes</text>
+        <path class="path" d="M214,70 H234 V107" marker-end="url(#path-tip)"/>
+        <text class="branch" x="224" y="64" text-anchor="middle">no</text>
+
+        <!-- act -->
+        <rect class="act-box" x="8" y="110" width="104" height="34" rx="4"/>
+        <text class="box-text" x="60" y="124" text-anchor="middle">Back up, then</text>
+        <text class="box-text" x="60" y="137" text-anchor="middle">turn left or right</text>
+        <rect class="act-box" x="186" y="110" width="96" height="34" rx="4"/>
+        <text class="box-text" x="234" y="131" text-anchor="middle">Go forward</text>
+        <text class="sat act" x="149" y="125" text-anchor="middle">ACT</text>
+        <text class="sat-note" x="149" y="137" text-anchor="middle">the motors</text>
+
+        <!-- repeat forever -->
+        <path class="path" d="M60,144 V160 H292 V19 H221" marker-end="url(#path-tip)"/>
+        <path class="path" d="M234,144 V160"/>
+        <text class="branch" x="150" y="174" text-anchor="middle">repeat forever</text>
+      </svg>
+      <figcaption>The robot's whole program. The sensor senses, the brain thinks and the motors
+        act, over and over, many times a second.</figcaption>
+    </figure>
+  </section>
+
+  <section class="demo">
+    <h2>Run the demo</h2>
+    <ol class="steps">
+      <li><strong>Read the rule.</strong> <span class="say">Say</span> "Here is the robot's whole
+        program, in plain words." Read the rule card together.</li>
+      <li><strong>Find the parts.</strong> <span class="ask">Ask</span> "Which parts of the robot
+        follow this rule?" (The sensor sees, the brain decides and the motors move.) Point to
+        each one. The student has seen all of them today.</li>
+      <li><strong>Test it.</strong> Have the student hold a hand far from the sensor: the wheels
+        spin forward. <span class="ask">Ask</span> "What will happen when your hand gets close?"
+        Then move it in. The wheels back up, then turn.</li>
+      <li><strong>Challenge: say the rule.</strong> "Tell me the robot's rule in your own
+        words."</li>
+      <li><strong>Too close, too far.</strong> <span class="ask">Ask</span> "What if it waited
+        until it was really close to turn?" (It would crash.) "What if it turned when things
+        were still far away?" (It would turn all the time and never get anywhere.)</li>
+      <li><strong>Checkmark and hand-off.</strong> Check off Station 10 when the student makes
+        the robot turn with their hand and says the rule in their own words.
+        <span class="say">Say</span> "Now go watch the robots in the corral follow this rule all
+        by themselves!"</li>
+    </ol>
+  </section>
+
+  <aside class="rule">
+    <p><strong>Keep it on its stand.</strong> A robot set down on the table will drive right off
+      the edge.</p>
+  </aside>
+
+  <section class="extra">
+    <h2>If there's time</h2>
+    <div class="extra-grid">
+      <div>
+        <h3>Why turn at random?</h3>
+        <ol class="steps compact">
+          <li><span class="ask">Ask</span> "Our robot picks left or right at random. Why not
+            always turn right?" (It could get stuck going around and around in a corner.)</li>
+          <li><span class="ask">Ask</span> "What rule would you add?" (Slow down when something
+            is near. Beep before backing up.)</li>
+        </ol>
+      </div>
+      <div>
+        <h3>Optional: the Distance Threshold project</h3>
+        <ol class="steps compact">
+          <li>A motor spins until your hand comes inside a set distance, then reverses. A knob
+            sets that distance. It's more complex, so save it for students who finish early.</li>
+          <li><span class="ask">Ask</span> "Turn the knob. Now where does the motor reverse?"
+            (The knob sets how close is too close, like the 20 cm in our rule.)</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="bottom">
+    <div>
+      <h2>Words to use</h2>
+      <dl class="words">
+        <dt>Rule:</dt> <dd>an IF-THEN instruction the robot follows.</dd>
+        <dt>Loop:</dt> <dd>doing the same steps over and over.</dd>
+        <dt>Sense, think, act:</dt> <dd>what every robot does: measure, decide, move.</dd>
+        <dt>Collision avoidance:</dt> <dd>steering so you don't bump into things.</dd>
+      </dl>
+    </div>
+    <div>
+      <h2>If something goes wrong</h2>
+      <dl class="trouble">
+        <dt>The wheels never back up</dt>
+        <dd>Hold a flat hand closer than 20 cm (8 in), right in front of the sensor.</dd>
+        <dt>The wheels keep backing up</dt>
+        <dd>Something is in front of the sensor. Clear the space.</dd>
+        <dt>Nothing moves</dt>
+        <dd>Check the power switch and the battery.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <footer>
+    Kit details: dmccreary.github.io/robot-day/kits/robot-rules/ ·
+    Station guide: dmccreary.github.io/robot-day/stations/ (Station 10)
+  </footer>
+
+</main>
+</body>
+</html>
