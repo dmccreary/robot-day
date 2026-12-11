@@ -4,7 +4,8 @@ This is the social media preview image for the one-page **How to Demo**
 sheets. The style matches the cartoon look of `docs/img/cover.png`.
 
 - **Size:** 1200 × 630 pixels (1.91:1 landscape, the standard social card size)
-- **Suggested file:** `docs/img/how-to-demo-social.png`
+- **File:** `docs/img/how-to-demo-social.jpg`, saved as a quality-92 JPEG so it
+  stays under 1 MB (the PNG from the image tool was 1.1 MB)
 
 ## Prompt
 

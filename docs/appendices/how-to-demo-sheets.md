@@ -1,7 +1,7 @@
 ---
 title: List of How to Demo Sheets
 description: One-page guides that show volunteers how to demo each Robot Day station, sorted by station.
-image: img/how-to-demo-social.png
+image: img/how-to-demo-social.jpg
 social:
   cards: false
 ---
