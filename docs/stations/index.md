@@ -8,6 +8,10 @@ challenge gets a checkmark on their checklist. The path ends at the
 [Robot Corral](../glossary.md#robot-corral), where robots drive themselves
 using everything the students just learned.
 
+We will be in the classroom space on the first floor.  Our space will be the West Classroom space next to the makerspace.  The suggestion was about 30 feet by 10 feet but there might be some flexibility based on how many other groups there are.
+
+![Bakken First Floor Map](./bakken-first-floor-map.png)
+
 The stations tell one story, in order:
 
 1. **Power.** A battery makes a motor spin.
