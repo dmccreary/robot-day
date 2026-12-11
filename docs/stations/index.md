@@ -99,7 +99,9 @@ the corral.
 
 ### Station 1: Welcome and Check-In
 
-**Kit:** Student checklists, pencils, the badge box and a tally sheet.
+**Kit:** Student checklists, pencils, Robot Expert stickers and a tally
+sheet. Print the one-page
+[How to Run the Welcome Station](../kits/welcome/how-to-demo.html) guide.
 
 **Big idea:** Every robot needs power, motors, sensors, a brain, a way to
 talk to you, and rules to follow. Today you'll try each one.
@@ -108,12 +110,12 @@ talk to you, and rules to follow. Today you'll try each one.
 
 1. The greeter brings the student over. See the
    [greeting dialog](../process.md#sample-greeting-dialog).
-2. **Say:** "Write your name at the top. Each station has a challenge. When
-   you finish it, the helper there gives you a checkmark."
+2. **Say:** "Write your name at the top. Take this to every table. At each
+   station, try the challenge and check its box."
 3. Check off Station 1 right away. **Say:** "Look, you already have one!"
    A student who starts with one box checked feels like they're on their way.
-4. Show the badge box. **Say:** "Finish all ten and come back here to pick
-   your badge."
+4. Show a Robot Expert sticker. **Say:** "When every box is checked, come
+   back to this table for your Robot Expert sticker."
 5. Point to the corral. **Say:** "At the end you'll see robots that drive
    themselves. By then, you'll know how they work!"
 6. **Hand-off:** Send the student to Station 2, the other half of this table.
@@ -598,7 +600,7 @@ Students bring their checklists back to Table 1.
 
 1. **Say:** "Can I see your checklist? Wow, you finished every station!
    Congratulations!"
-2. Let the student pick any badge color from the badge box.
+2. Give the student a Robot Expert sticker.
 3. **Ask the student:** "What was your favorite station?" Make a tally mark
    under that station's number on the tally sheet. At the end of the day
    you'll know which stations students liked best.
@@ -648,8 +650,8 @@ land in the middle of the page.
   pack spares.
 - Print the [student checklists](checklist.html), the
   [station signs](signs.html) (with the rule cards and the tally sheet), and
-  the ten How to Demo guides for Stations 2 through 10 (Station 6 has two).
-- Pack pencils, the badge box, sticky notes, markers, the "My Study Buddy
+  the eleven one-page guides for Stations 1 through 10 (Station 6 has two).
+- Pack pencils, the Robot Expert stickers, sticky notes, markers, the "My Study Buddy
   would…" poster and painter's tape.
 - Load the PWM MicroSim on a tablet for Station 5.
 - Fold up the cardboard corral fence and pack a few cardboard blocks for

@@ -69,6 +69,7 @@ nav:
   
   - Kits:
     - Overview of Robot Day Kits: kits/index.md
+    - Welcome Station: kits/welcome/index.md
     - H-Bridge Simulator:
       - kits/h-bridge-sim/index.md
       - Move a Pixel: kits/h-bridge-sim/03-move-pixel.md

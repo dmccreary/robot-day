@@ -8,6 +8,7 @@ These sheets will be printed and placed in plastic sleeves at each station.
 
 | Station | Table | How to Demo sheet |
 |---|---|---|
+| 1 | 1 | [Welcome Station](../kits/welcome/how-to-demo.html) |
 | 2 | 1 | [Make It Spin](../kits/make-it-spin/how-to-demo.html) |
 | 3 | 2 | [H-Bridge Simulator](../kits/h-bridge-sim/how-to-demo.html) |
 | 4 | 2 | [Spinner Spiral](../kits/spinner-spiral/how-to-demo.html) |
@@ -26,6 +27,15 @@ Short description
 <br/>
 [Link to How to Demo Sheet](../kits/filename.html)
 -->
+
+## Welcome Station
+
+The first and last stop. Students write their name at the top of a
+checklist, check each station's box as they go, and come back to Table 1
+for a Robot Expert sticker. The sheet also covers the tally sheet and what
+to say when students come back.
+<br/>
+[Welcome Station One-Page Sheet](../kits/welcome/how-to-demo.html)
 
 ## Make It Spin
 
@@ -128,5 +138,4 @@ single 8.5 × 11 inch sheet.
 These stations don't have a How to Demo sheet yet. Use the
 [station guide](../stations/index.md) for each one.
 
-- Station 1: Welcome and Check-In
 - Station 6: the Tilt-a-Rainbow (the third sensor kit at Table 3)

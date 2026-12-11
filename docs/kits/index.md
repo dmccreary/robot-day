@@ -10,6 +10,15 @@ complete circuit, the H-Bridge Simulator shows *why* reversing the current
 reverses a motor, the Spinner Spiral shows the same idea on a real robot
 motor board, and the PWM Box shows how a robot sets a motor's speed.
 
+## Welcome Station
+
+Students write their name on a checklist, check each station's box as they
+go, and come back to Table 1 for a Robot Expert sticker.
+
+- [Welcome Station](welcome/index.md)
+- [How to Run the Welcome Station](welcome/how-to-demo.html)
+  (printable one-page guide)
+
 ## Make It Spin
 
 The simplest robot circuit: students clip a battery pack to a motor with two
