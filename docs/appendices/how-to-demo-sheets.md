@@ -13,6 +13,7 @@ These sheets will be printed and placed in plastic sleeves at each station.
 | 4 | 2 | [Spinner Spiral](../kits/spinner-spiral/how-to-demo.html) |
 | 5 | 3 | [PWM Box](../kits/pwm-box/how-to-demo.html) |
 | 6 | 3 | [Time-of-Flight Lab](../kits/time-of-flight/how-to-demo.html) |
+| 6 | 3 | [Compass Kits](../kits/compass/how-to-demo.html) |
 | 7 | 4 | [Displays and Robot Faces](../kits/displays-and-faces/how-to-demo.html) |
 | 8 | 4 | [Listen and Talk](../kits/listen-and-talk/how-to-demo.html) |
 | 9 | 5 | [Study Buddy](../kits/study-buddy/how-to-demo.html) |
@@ -65,6 +66,15 @@ distance with flashes of invisible laser light. They draw a shape they
 planned on a scrolling chart: a closer hand draws lower.
 <br/>
 [Time-of-Flight Lab One-Page Demo Sheet](../kits/time-of-flight/how-to-demo.html)
+
+## Compass Kits
+
+Students turn a digital compass in a full circle and watch the needle keep
+pointing north, then fool it with a magnet. One sheet covers both kits: the
+Compass Lab with an OLED dial and the Smartwatch Compass with a round
+screen, including how to calibrate each one.
+<br/>
+[Compass Kits One-Page Demo Sheet](../kits/compass/how-to-demo.html)
 
 ## Displays and Robot Faces
 
@@ -119,5 +129,4 @@ These stations don't have a How to Demo sheet yet. Use the
 [station guide](../stations/index.md) for each one.
 
 - Station 1: Welcome and Check-In
-- Station 6: the compass kit and the Tilt-a-Rainbow (the other two sensor
-  kits at Table 3)
+- Station 6: the Tilt-a-Rainbow (the third sensor kit at Table 3)

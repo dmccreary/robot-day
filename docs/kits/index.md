@@ -60,6 +60,16 @@ a scrolling chart.
 - [How to Demo the Time-of-Flight Lab](time-of-flight/how-to-demo.html)
   (printable one-page guide)
 
+## Compass Kits
+
+Students turn a digital compass in a full circle and watch its needle keep
+pointing north. Station 6 has two: the Compass Lab with an OLED dial, and the
+Smartwatch Compass with a round color screen.
+
+- [Compass Kits](compass/index.md)
+- [How to Demo the Compass Kits](compass/how-to-demo.html)
+  (printable one-page guide)
+
 ## Displays and Robot Faces
 
 Students meet three kinds of screens (an OLED, a color TFT and a round

@@ -294,8 +294,10 @@ knob changes the width of the pulses, not their height.
   [time-of-flight](../activities/time-of-flight.md) distance sensor that
   charts how far away your hand is. Print its one-page
   [How to Demo](../kits/time-of-flight/how-to-demo.html) guide.
-- A compass kit: an HMC5883L magnetometer with a display that shows which
-  way is north.
+- Two [compass kits](../kits/compass/index.md), the Compass Lab and the
+  Smartwatch Compass: an HMC5883L magnetometer with a display that shows
+  which way is north. Print their one-page
+  [How to Demo](../kits/compass/how-to-demo.html) guide.
 - The
   [Tilt-a-Rainbow](https://dmccreary.github.io/moving-rainbow/kits/8x8-matrix-accel/):
   an accelerometer that rolls colored lights around an 8×8 LED grid.
@@ -646,7 +648,7 @@ land in the middle of the page.
   pack spares.
 - Print the [student checklists](checklist.html), the
   [station signs](signs.html) (with the rule cards and the tally sheet), and
-  the nine How to Demo guides for Stations 2 through 10.
+  the ten How to Demo guides for Stations 2 through 10 (Station 6 has two).
 - Pack pencils, the badge box, sticky notes, markers, the "My Study Buddy
   would…" poster and painter's tape.
 - Load the PWM MicroSim on a tablet for Station 5.
