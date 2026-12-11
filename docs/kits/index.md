@@ -50,6 +50,57 @@ the same trick a robot's microcontroller uses to set a motor's speed.
   (printable one-page guide)
 - [PWM MicroSim](../sims/pwm/index.md)
 
+## Time-of-Flight Lab
+
+Students move a hand in front of a VL53L0X time-of-flight sensor, which
+measures distance with flashes of invisible laser light, and draw shapes on
+a scrolling chart.
+
+- [Time-of-Flight Lab kit](time-of-flight/index.md)
+- [How to Demo the Time-of-Flight Lab](time-of-flight/how-to-demo.html)
+  (printable one-page guide)
+
+## Displays and Robot Faces
+
+Students meet three kinds of screens (an OLED, a color TFT and a round
+smartwatch display) and press a button until the robot face matches a mood.
+All three connect to a Raspberry Pi Pico with the same seven-wire SPI
+display cable.
+
+- [Displays and Robot Faces kit](displays-and-faces/index.md)
+- [How to Demo Displays and Robot Faces](displays-and-faces/how-to-demo.html)
+  (printable one-page guide)
+
+## Listen and Talk
+
+Students whisper and talk to a sound level meter, then whistle from low to
+high to move the tallest bar across a spectrum analyzer. A speaker box plays
+robot sounds to show that a speaker is a microphone working backwards.
+
+- [Listen and Talk kit](listen-and-talk/index.md)
+- [How to Demo Listen and Talk](listen-and-talk/how-to-demo.html)
+  (printable one-page guide)
+
+## Study Buddy
+
+Students find the Study Buddy's face, ears, mouth and brain, then record
+their voice and hear it played back. It puts a round screen, a microphone
+and a speaker together into one gadget: a robot without wheels.
+
+- [Study Buddy kit](study-buddy/index.md)
+- [How to Demo the Study Buddy](study-buddy/how-to-demo.html)
+  (printable one-page guide)
+
+## Robot Rules
+
+Students read a self-driving robot's one rule, then make it back up and turn
+by moving a hand toward its distance sensor. The robot sits on a stand so
+its wheels spin in the air.
+
+- [Robot Rules kit](robot-rules/index.md)
+- [How to Demo Robot Rules](robot-rules/how-to-demo.html)
+  (printable one-page guide)
+
 ## Buying Parts
 
 For tips on finding low-cost parts and kits, see

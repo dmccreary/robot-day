@@ -85,12 +85,18 @@ nav:
       - Switches Control the LEDs: kits/h-bridge-sim/25-switch-leds.md
       - Full Demo: kits/h-bridge-sim/30-full-demo.md
     - Spinner Spiral: kits/spinner-spiral/index.md
+    - Time-of-Flight Lab: kits/time-of-flight/index.md
+    - Displays and Robot Faces: kits/displays-and-faces/index.md
+    - Listen and Talk: kits/listen-and-talk/index.md
+    - Study Buddy: kits/study-buddy/index.md
+    - Robot Rules: kits/robot-rules/index.md
   - Promoting Robot Day: promoting.md
   - Topic Lists: topic-list.md
   - Parts and Kits: parts.md
   - Scaling: scaling.md
   - Glossary of Terms: glossary.md
   - Appendices:
+    - How to Demo Sheets: appendices/how-to-demo-sheets.md
     - Maintaining Battery Packs: appendices/maintaining-battery-packs.md
   - License: license.md
   - Contact: contact.md

@@ -37,7 +37,7 @@ The stations tell one story, in order:
 | 3 | [Motor Direction](#station-3-motor-direction-h-bridge-simulator) | 2 | Use the H-bridge switches to spin the motor both ways |
 | 4 | [Motor Driver](#station-4-motor-driver-spinner-spiral) | 2 | Spin each motor both ways with the test buttons |
 | 5 | [Motor Speed](#station-5-motor-speed-pwm) | 3 | Turn the knob and find which part of the wave changes |
-| 6 | [Sensors](#station-6-sensors) | 3 | Hold your hand 10 cm from the distance sensor |
+| 6 | [Sensors](#station-6-sensors) | 3 | Draw a shape you planned on the distance chart |
 | 7 | [Displays and Robot Faces](#station-7-displays-and-robot-faces) | 4 | Pick the right face for a robot's mood |
 | 8 | [Listen and Talk](#station-8-listen-and-talk-microphones-and-sound) | 4 | Whistle or hum to move the sound peak from low to high |
 | 9 | [Study Buddy](#station-9-study-buddy) | 5 | Record your voice and hear it played back |
@@ -288,91 +288,119 @@ knob changes the width of the pulses, not their height.
 
 ### Station 6: Sensors
 
-**Kit:** Three distance sensors, each showing its reading: an IR sensor, an
-HC-SR04 ultrasonic sensor and a VL53L0X
-[time-of-flight](../activities/time-of-flight.md) sensor. For play while
-waiting: the
-[Tilt-a-Rainbow](https://dmccreary.github.io/moving-rainbow/kits/8x8-matrix-accel/)
-and the gyroscope board from the
-[Motion Detection Explorer kit](https://dmccreary.github.io/stem-robots/kits/imu-mpu6050/).
+**Kit:** Three sensor kits:
+
+- The [Time-of-Flight Lab](../kits/time-of-flight/index.md): a VL53L0X
+  [time-of-flight](../activities/time-of-flight.md) distance sensor that
+  charts how far away your hand is. Print its one-page
+  [How to Demo](../kits/time-of-flight/how-to-demo.html) guide.
+- A compass kit: an HMC5883L magnetometer with a display that shows which
+  way is north.
+- The
+  [Tilt-a-Rainbow](https://dmccreary.github.io/moving-rainbow/kits/8x8-matrix-accel/):
+  an accelerometer that rolls colored lights around an 8×8 LED grid.
+
 See [Sensors](../activities/sensors.md).
 
-**Big idea:** Sensors let a robot measure the world. Distance sensors tell
-it how far away the wall is. Motion sensors tell it which way is down and
-whether it is spinning.
+**Big idea:** Sensors let a robot measure the world. A distance sensor tells
+it how far away the wall is. A compass tells it which way it is heading. An
+accelerometer tells it which way is down.
 
 **The engagement:**
 
-1. **Ask:** "If your eyes were closed, how could you find the wall?" (Reach
-   out and touch it, or listen for an echo.) **Say:** "Robots have the same
-   choices."
-2. **IR sensor:** Have the student move their hand toward it. A light turns
-   on when the hand gets close. **Say:** "This one only knows 'something is
-   close' or 'nothing is close.'"
-3. **Ultrasonic sensor:** **Say:** "This one works like a bat. It sends out a
-   sound too high for you to hear and listens for the echo." Have them move
-   their hand in and out and watch the number change.
-4. **Time-of-flight sensor:** **Say:** "This one times how long a tiny flash
+1. **Ask:** "If your eyes were closed, how could you tell where the wall is,
+   which way you're facing, or if you're tipping over?" **Say:** "Robots use
+   sensors for all three. Let's try them."
+2. **Time-of-flight sensor:** **Say:** "This one times how long a tiny flash
    of invisible laser light takes to bounce back. The robots in the corral
-   use this one."
-5. **Challenge:** "Hold your hand exactly 10 centimeters from the
-   time-of-flight sensor." The student moves their hand until the display
-   reads 10 cm.
-6. **Hand-off:** "Now the robot knows something about the world. Next, see
+   use this one." Let them wave a hand in front of it. **Ask:** "What
+   happens to the line when your hand comes closer?" (It goes down.)
+3. **Challenge:** "Tell me what shape you'll draw: a staircase, a wave or a
+   mountain? Now draw it on the chart." The student moves their hand closer
+   (lower) and farther (higher) to draw the shape they picked.
+4. **Compass:** Have the student turn the compass kit slowly in a full
+   circle. **Ask:** "Which way is north?" **Say:** "This chip feels Earth's
+   magnetic field, like a compass needle. A robot uses it to know which way
+   it's heading."
+5. **Tilt-a-Rainbow:** Have them tilt it. **Ask:** "Which way do the lights
+   roll?" (Downhill.) **Say:** "This sensor feels gravity, so it knows which
+   way is down. A robot can use it to tell if it's tipping over or climbing a
+   ramp."
+6. **Ask:** "Which sensor would help a robot stop before the wall? Drive
+   north? Know it fell over?" (Time of flight, compass, accelerometer.)
+7. **Hand-off:** "Now the robot knows something about the world. Next, see
    how a robot tells *you* what it knows."
 
-**Checkmark when** the student makes the time-of-flight sensor read 10 cm
-and says which sensor works like a bat.
+**Checkmark when** the student draws the shape they planned on the
+time-of-flight chart and explains that a closer hand draws lower.
 
-**If there's time:** Tilt the Tilt-a-Rainbow to roll its lights around.
-**Say:** "This sensor feels gravity. A robot can use it to know it tipped
-over." Or try to fool a sensor: hold a black sleeve in front of the IR
-sensor, or a fuzzy sweater in front of the ultrasonic sensor. Older students
-and parents can compare all three sensors on the
+**If there's time:** Try to fool a sensor. Bring a small magnet near the
+compass kit and watch the heading swing away from north. **Ask:** "Why would
+a robot's compass need to stay away from its motors?" (Motors have magnets
+inside.) Older students and parents can compare distance sensors on the
 [Distance Sensor Comparison](https://dmccreary.github.io/stem-robots/posters/distance-sensors/)
 poster.
 
 **Setup tip:** This station has the most to see. Let students waiting in
-line play with the Tilt-a-Rainbow and the gyroscope board.
+line play with the Tilt-a-Rainbow. Keep the compass kit away from magnets,
+laptops and metal table legs, which pull its reading off north.
 
 ## Table 4: Faces and Voices
 
 ### Station 7: Displays and Robot Faces
 
-**Kit:** A row of displays, from simplest to fanciest, each with its price on
-a folded card: a single LED, a NeoPixel strip, an 8 × 8 LED matrix, a
-128 × 64 OLED and a round color smartwatch display. An OLED showing
+**Kit:** Three kinds of displays, each drawing
 [robot faces](https://dmccreary.github.io/robot-faces/), with a button that
-changes the face. See [Displays](../activities/displays.md).
+changes the face:
 
-**Big idea:** A display lets a robot show what it's thinking, from a
-one-penny light to a full-color face.
+- A 128 × 64 **OLED**: a small rectangular screen of white dots on black.
+- A rectangular color **TFT** display.
+- A round color **smartwatch** display.
+
+A display cable wires each one to a Raspberry Pi Pico. All three use the
+same seven main SPI wires. See the
+[Displays and Robot Faces](../kits/displays-and-faces/index.md) kit and
+[Displays](../activities/displays.md). Print the one-page
+[How to Demo](../kits/displays-and-faces/how-to-demo.html) guide.
+
+**Big idea:** A display lets a robot show what it's thinking. Every picture
+is made of tiny dots called pixels, and the picture travels to the screen
+bit by bit down a display cable.
 
 **The engagement:**
 
-1. Point to the single LED. **Ask:** "What can a robot tell you with just one
-   light?" (I'm on. My battery is low. I'm busy.)
-2. **Ask:** "Which display do you think costs the most? Which costs the
-   least?" Then have the student flip the price cards.
-3. Show the robot faces. **Say:** "This screen is made of 8,192 tiny dots
-   called pixels. The robot turns them on and off to draw a face."
-4. **Challenge, mood match:** Describe a situation, and have the student
-   press the button until the robot shows the right face:
+1. **Ask:** "How are these three screens different?" (Shape, size, color.)
+   **Say:** "A robot can use a screen to show you what it's thinking."
+2. **Say:** "Every picture here is made of tiny dots called pixels. This
+   little OLED has 128 across and 64 down: 8,192 dots." **Ask:** "Look at
+   the edge of a smile. Can you see the dots make little steps?"
+3. **Ask:** "What do all three have in common?" (A rainbow cable to a little
+   computer.) **Say:** "That's the display cable. The Pico sends the picture
+   down it bit by bit, millions of bits every second."
+4. **Challenge, mood match:** Describe a situation, hand over the button, and
+   have the student press it until the robot shows the right face:
     - "The robot just found its charger." (happy)
     - "The robot's battery is almost empty." (sleepy)
     - "The robot is about to crash into a wall!" (surprised or afraid)
-5. **Hand-off:** "A face is one way a robot can talk to you. Next, see how a
+5. **Ask:** "How can you tell? Point to the part of the face that shows it."
+   (The eyes, the eyebrows, the mouth.)
+6. **Hand-off:** "A face is one way a robot can talk to you. Next, see how a
    robot listens and talks with sound."
 
 **Checkmark when** the student matches a face to at least one robot mood and
 explains their choice.
 
-**If there's time:** Flip through the watch faces on the round smartwatch
-display. **Ask:** "Which part of a face shows feelings best?" Many students
-say the mouth. Robot face designers say it's the eyebrows!
+**If there's time:** **Ask:** "Which part of a face shows feelings best?"
+Many students say the mouth. Have them cover the eyebrows with a finger on
+two faces. Robot face designers say the eyebrows matter most! Older students
+can do the memory math: the OLED uses one bit per dot, so a picture takes
+1 KB. A 240 × 240 color screen uses 16 bits per dot, so a picture takes about
+115 KB, almost half the Pico's 264 KB of memory.
 
-**Setup tip:** If your face demo cycles on its own instead of using a
-button, have the student say "Stop!" when the right face appears.
+**Setup tip:** Some face demos change faces on their own every few seconds.
+Pressing a button pauses them, or have the student say "Stop!" when the
+right face appears. Unplug a kit's power before you touch its display cable:
+a cable plugged in backwards can ruin a screen.
 
 ### Station 8: Listen and Talk (Microphones and Sound)
 
@@ -382,6 +410,8 @@ and one running the
 [spectrum analyzer](https://dmccreary.github.io/fft-benchmarking/labs/21-real-spectrum/).
 A small speaker that plays robot sounds, such as the
 [MAX98357A amplifier kit](https://dmccreary.github.io/stem-robots/kits/max98357a-amp/).
+See the [Listen and Talk](../kits/listen-and-talk/index.md) kit, and print
+its one-page [How to Demo](../kits/listen-and-talk/how-to-demo.html) guide.
 
 **Big idea:** A microphone turns sound into numbers. A robot uses those
 numbers to tell how loud a sound is, and whether it is high or low.
@@ -422,7 +452,8 @@ from the [Open Study Buddy](https://dmccreary.github.io/open-study-buddy/)
 book: a Pico 2 W with a 2.1-inch round color display, a microphone, a speaker
 and three buttons (MODE, UP and DOWN). It runs the kit's finished demo as
 `main.py`. Optional: sticky notes, markers and a poster titled "My Study
-Buddy would…"
+Buddy would…" Print the one-page
+[How to Demo](../kits/study-buddy/how-to-demo.html) guide.
 
 **Big idea:** The parts you just saw, a screen, a microphone, a speaker and a
 tiny computer, can make a helpful gadget too. A Study Buddy is like a robot
@@ -439,7 +470,7 @@ show. The recorder is demo 8, and the Spanish quiz is demo 10.
 1. **Ask:** "This gadget uses parts from the last two stations. Can you find
    its face, its ears and its mouth?" (Display, microphone, speaker.) Then:
    "Where is its brain?" (The Pico.)
-2. Open the **Record and Play Back** demo. **Challenge:** "Press UP, then say
+2. Open the **Record & Play** demo. **Challenge:** "Press UP, then say
    something for three seconds." The Study Buddy plays it right back. Press
    DOWN to hear it again.
 3. **Ask:** "Which part heard you? Which part talked back?" **Say:** "The
@@ -463,7 +494,7 @@ speaker).
 - Have the student write or draw what they'd want a Study Buddy to do on a
   sticky note, and add it to the poster.
 - The round screen has 360 × 360 = 129,600 pixels. That's almost 16 times as
-  many as the robot-face screen at Station 7.
+  many as the OLED at Station 7.
 
 **Setup tips:**
 
@@ -483,9 +514,15 @@ speaker).
 the [Base Bot](https://dmccreary.github.io/stem-robots/kits/base-bot/20-collision-avoidance-robot/),
 set on a stand so its wheels spin in the air. Optional: an
 [Adjusta Bot](https://dmccreary.github.io/stem-robots/kits/adjusta-bot/),
-whose knobs change its speed, turn distance and turn time. The rule card
+whose knobs change its speed, turn distance and turn time. Optional: the
+Distance Threshold project, a motor that reverses when your hand comes within
+a set distance, with a knob that sets that distance (see the
+[Collision Avoidance Threshold Demo](https://www.youtube.com/watch?v=ho6Ti_M0Ucs)
+video). It's more complex, so keep it for students who finish early. The
+robot is the main event. The rule card
 below, printed large. It's on the second-to-last page of the
-[station signs](signs.html).
+[station signs](signs.html). Print the one-page
+[How to Demo](../kits/robot-rules/how-to-demo.html) guide.
 
 ```text linenums="0"
 REPEAT FOREVER:
@@ -609,7 +646,7 @@ land in the middle of the page.
   pack spares.
 - Print the [student checklists](checklist.html), the
   [station signs](signs.html) (with the rule cards and the tally sheet), and
-  the four How to Demo guides for Stations 2, 3, 4 and 5.
+  the nine How to Demo guides for Stations 2 through 10.
 - Pack pencils, the badge box, sticky notes, markers, the "My Study Buddy
   would…" poster and painter's tape.
 - Load the PWM MicroSim on a tablet for Station 5.
