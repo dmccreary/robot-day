@@ -103,9 +103,11 @@ body {
   gap: 8pt;
 }
 
+/* the site logo (docs/img/logo.png), wider than tall. Any taller and the
+   card loses the gap above the "All done?" note. */
 .robot-icon {
   flex: none;
-  width: 0.42in;
+  width: auto;
   height: 0.42in;
 }
 

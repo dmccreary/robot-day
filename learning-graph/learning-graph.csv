@@ -1,0 +1,401 @@
+ConceptID,ConceptLabel,Dependencies,TaxonomyID
+1,Robot,,FOUND
+2,STEM,,FOUND
+3,Energy,,FOUND
+4,Force,,FOUND
+5,Light,,FOUND
+6,Human Senses,,FOUND
+7,Computer,,FOUND
+8,Measurement,,FOUND
+9,Data,8,FOUND
+10,Frequency,8,FOUND
+11,Electricity,3,FOUND
+12,Robot Parts,1,FOUND
+13,Sense Think Act Cycle,12|6,FOUND
+14,Inputs and Outputs,12,FOUND
+15,Power Source,3|12,FOUND
+16,Actuator,12|4,FOUND
+17,Robot Brain,12|7,FOUND
+18,Engineering Design Process,2,FOUND
+19,Design Tradeoffs,18,FOUND
+20,Computational Thinking,2,FOUND
+21,Algorithm,20,FOUND
+22,Scientific Method,2|8,FOUND
+23,Electric Charge,11,ELEC
+24,Electric Current,23,ELEC
+25,Voltage,23|3,ELEC
+26,Resistance,24,ELEC
+27,Conductor,24,ELEC
+28,Electric Circuit,24|27,ELEC
+29,Complete Circuit,28,ELEC
+30,Open and Closed Circuits,29,ELEC
+31,Switch,30,ELEC
+32,Polarity,25,ELEC
+33,Positive and Negative Terminals,32,ELEC
+34,Ground,33,ELEC
+35,Direction of Current Flow,24|32,ELEC
+36,Short Circuit,29|26,ELEC
+37,Ohm's Law,25|24|26,ELEC
+38,Electrical Power,25|24,ELEC
+39,Series Circuit,28,ELEC
+40,Resistor,26,ELEC
+41,Current Limiting Resistor,40|37|245,ELEC
+42,Voltage Divider,40|39,ELEC
+43,Variable Resistor,40,ELEC
+44,Diode,32|35,ELEC
+45,Transistor,31|24,ELEC
+46,Capacitor,23|25,ELEC
+47,Electrical Safety,36|38,ELEC
+48,Multimeter,25|24|26,ELEC
+49,Circuit Diagram,28,ELEC
+50,Analog Signal,25,ELEC
+51,Digital Signal,25,ELEC
+52,Magnet,,ELEC
+53,Magnetic Field,52,ELEC
+54,Electromagnet,53|24,ELEC
+55,Battery,15|25,BATT
+56,Battery Types,55,BATT
+57,AA and AAA Batteries,56,BATT
+58,9-Volt Battery,56,BATT
+59,Coin Cell Battery,56,BATT
+60,Battery Chemistry,56,BATT
+61,Alkaline Battery,60|57,BATT
+62,Rechargeable Battery,60,BATT
+63,LiPo Battery,62,BATT
+64,18650 Battery,62,BATT
+65,NiMH Battery,62,BATT
+66,Battery Polarity,55|33,BATT
+67,Battery Voltage Rating,55|25,BATT
+68,Battery Capacity,55|24,BATT
+69,Milliamp Hours,68,BATT
+70,Batteries in Series,39|67,BATT
+71,Battery Pack,70|66,BATT
+72,Current Draw,24,BATT
+73,Dead Battery,68|72,BATT
+74,Battery Life Estimation,69|72,BATT
+75,Battery Recharging,62,BATT
+76,TP4056 Charging Board,75|63|77,BATT
+77,USB Power,15|25,BATT
+78,Power Cords Versus Batteries,15|55,BATT
+79,Battery Testing,73|67|48,BATT
+80,Battery Load Test,79|71,BATT
+81,Battery Leakage,61,BATT
+82,Battery Contact Corrosion,81|71,BATT
+83,Battery Safety,55|47,BATT
+84,Battery Recycling,60,BATT
+85,Solderless Breadboard,28,PROTO
+86,Breadboard Tie Points,85,PROTO
+87,Breadboard Power Rails,85|34,PROTO
+88,Jumper Wire,27,PROTO
+89,Alligator Clip Leads,88,PROTO
+90,Hookup Wire,27,PROTO
+91,Wire Color Conventions,88|32,PROTO
+92,Dupont Connector,88,PROTO
+93,Soldering,27,PROTO
+94,Grove Connector,92|93,PROTO
+95,Display Cable,92|158,PROTO
+96,Electronics Starter Kit,85|40|245|210,PROTO
+97,Pico on a Breadboard,136|86|87,PROTO
+98,DC Motor,54|16,MOTOR
+99,DC Hobby Motor,98,MOTOR
+100,Motor Circuit,99|29|71,MOTOR
+101,Motor Direction,100|35,MOTOR
+102,Reversing Motor Polarity,101|66|91,MOTOR
+103,Clockwise and Counterclockwise,101,MOTOR
+104,Torque,4|98,MOTOR
+105,Gear Reduction,104,MOTOR
+106,Gear Motor,105|99,MOTOR
+107,Robot Wheels,12,MOTOR
+108,Two-Wheel Drive,107|106,MOTOR
+109,Differential Steering,108|101,MOTOR
+110,Robot Chassis,12,MOTOR
+111,Smart Car Chassis,110|108|71,MOTOR
+112,Chassis Design Tradeoffs,111|19,MOTOR
+113,H-Bridge,31|102,MOTOR
+114,H-Bridge Forward Path,113,MOTOR
+115,H-Bridge Reverse Path,113,MOTOR
+116,H-Bridge Short Circuit,113|36,MOTOR
+117,Motor Driver Chip,113|45,MOTOR
+118,Dual H-Bridge Driver,117,MOTOR
+119,MX1508 Motor Driver,118,MOTOR
+120,Motor Driver Inputs,117|148,MOTOR
+121,Motor Truth Table,120|182,MOTOR
+122,Motor Brake and Coast,121,MOTOR
+123,Motor Test Buttons,118|139,MOTOR
+124,Motor Speed,98|25,MOTOR
+125,Pulse,51,MOTOR
+126,Duty Cycle,125,MOTOR
+127,Pulse Width Modulation,126|124,MOTOR
+128,PWM Frequency,127|10,MOTOR
+129,PWM LED Brightness,127|245,MOTOR
+130,PWM Motor Speed Control,127|117,MOTOR
+131,Knob Speed Control,213|130,MOTOR
+132,Microcontroller,7|17,MCU
+133,Microcontroller Versus Computer,132,MCU
+134,Arduino Uno,132,MCU
+135,RP2040 Chip,132,MCU
+136,Raspberry Pi Pico,135,MCU
+137,Raspberry Pi Pico W,136|161,MCU
+138,Raspberry Pi Pico 2 W,137,MCU
+139,Cytron Maker Pi RP2040,135|118,MCU
+140,Cytron Onboard Features,139|256|290|210,MCU
+141,RAM,7|144,MCU
+142,Flash Memory,7|144,MCU
+143,Binary Numbers,51,MCU
+144,Bits and Bytes,143,MCU
+145,Clock Speed,132|10,MCU
+146,Arduino Versus Pico,134|136|141|145,MCU
+147,GPIO Pin,132|51,MCU
+148,Digital Output,147,MCU
+149,Digital Input,147,MCU
+150,Pull-Up Resistor,149|40,MCU
+151,Active-Low Switch Reading,150|31|34,MCU
+152,Analog Input,147|50,MCU
+153,Analog-to-Digital Converter,152|143,MCU
+154,ADC Reference Voltage,153|34,MCU
+155,Serial Communication,51|144,MCU
+156,I2C Bus,155,MCU
+157,I2C Scanner,156|162,MCU
+158,SPI Bus,155,MCU
+159,I2S Audio Bus,155,MCU
+160,USB Connection,77|155,MCU
+161,Wireless Communication,155,MCU
+162,Computer Program,21|7,PROG
+163,Programming Language,162,PROG
+164,Python,163,PROG
+165,MicroPython,164|132,PROG
+166,Interpreted Versus Compiled,163,PROG
+167,Thonny IDE,165|160,PROG
+168,File System,142,PROG
+169,Saving Files to the Pico,167|168,PROG
+170,Main.py Startup File,169,PROG
+171,Config.py Settings File,169|179|172,PROG
+172,Import Statement,163,PROG
+173,Modules and Libraries,172,PROG
+174,Pin Class,173|147,PROG
+175,PWM Class,174|127,PROG
+176,ADC Class,174|153,PROG
+177,NeoPixel Library,173|256,PROG
+178,Sleep Function,172,PROG
+179,Variable,162,PROG
+180,Integer,179,PROG
+181,String,179,PROG
+182,Boolean Values,179,PROG
+183,Comparison Operators,182|180,PROG
+184,Modulo Operator,180,PROG
+185,If Statement,183,PROG
+186,Elif and Else,185,PROG
+187,Order of Condition Tests,186,PROG
+188,Loop,162,PROG
+189,For Loop,188,PROG
+190,While Loop,188|182,PROG
+191,Nested Loops,189,PROG
+192,List,179,PROG
+193,Zero-Based Indexing,192|180,PROG
+194,Tuple,192,PROG
+195,Function,162,PROG
+196,Function Parameters,195|179,PROG
+197,Return Value,195,PROG
+198,Print Statement,167|181,PROG
+199,Error Message,162,PROG
+200,Try and Finally,199,PROG
+201,Debugging,199|198,PROG
+202,Change Detection,179|185,PROG
+203,Switch Bounce,149|210,PROG
+204,Debouncing,203|178|202,PROG
+205,Random Numbers,180|173,PROG
+206,Frame Animation,188|178,PROG
+207,Git and GitHub,162,PROG
+208,Data Logging,168|9,PROG
+209,Sensor,13|14|6,SENS
+210,Push Button,31|209,SENS
+211,Microswitch,31|209,SENS
+212,Bump Sensor,211,SENS
+213,Potentiometer,43|42|209,SENS
+214,Rotary Encoder,209|51,SENS
+215,Photoresistor,43|209,SENS
+216,Thermistor,43|209,SENS
+217,Distance Sensor,209|8,SENS
+218,Infrared Light,5,SENS
+219,Infrared Distance Sensor,217|218,SENS
+220,Ultrasonic Sound,280|10,SENS
+221,Ultrasonic Distance Sensor,217|220,SENS
+222,Time-of-Flight Principle,217|5,SENS
+223,Time-of-Flight Sensor,222|218,SENS
+224,VL53L0X Sensor,223|156,SENS
+225,LIDAR,223,SENS
+226,Sensor Response Time,217,SENS
+227,Sensor Range,217,SENS
+228,Sensor Field of View,217,SENS
+229,Distance Sensor Comparison,219|221|223|225|227|226|19,SENS
+230,Raw Sensor Data,209|9,SENS
+231,Sensor Calibration,230,SENS
+232,Earth's Magnetic Field,53,SENS
+233,Compass,232,SENS
+234,Magnetometer,233|209,SENS
+235,HMC5883L Magnetometer,234|156,SENS
+236,Atan2 Function,195|8,SENS
+237,Compass Heading,234|236,SENS
+238,Magnetic Interference,234|52,SENS
+239,Compass Calibration,238|231,SENS
+240,Gravity,4,SENS
+241,Accelerometer,240|209,SENS
+242,Tilt Sensing,241,SENS
+243,Camera,209|265,SENS
+244,Robot Display,14|5,DISP
+245,LED,44|5,DISP
+246,LED Anode and Cathode,245|33,DISP
+247,LED Circuit,246|41|29,DISP
+248,Status Indicator LED,245|244,DISP
+249,Blinking an LED,248|148|178,DISP
+250,Primary Colors of Light,5,DISP
+251,Additive Color Mixing,250,DISP
+252,RGB LED,245|250,DISP
+253,RGB Color Values,251|180,DISP
+254,Color Wheel Function,253|197|186,DISP
+255,The Orange Problem,253|373,DISP
+256,NeoPixel,252|155,DISP
+257,NeoPixel Strip,256,DISP
+258,LED Matrix,256,DISP
+259,Pixel Index,257|193,DISP
+260,Strip Write Method,177|259,DISP
+261,Moving Dot Animation,260|189|206,DISP
+262,Rainbow Cycle,254|184|261,DISP
+263,Theater Chase Pattern,184|261,DISP
+264,LCD Character Display,244,DISP
+265,Pixel,244,DISP
+266,Screen Resolution,265,DISP
+267,Graphic Display,265,DISP
+268,OLED Display,267|245,DISP
+269,Color Depth,253|144,DISP
+270,TFT Color Display,267|269,DISP
+271,Round Smartwatch Display,270,DISP
+272,Frame Buffer,265|141,DISP
+273,Display Memory Size,272|269|266,DISP
+274,Display Tradeoffs,266|269|19,DISP
+275,Drawing Shapes and Text,267|181,DISP
+276,Robot Faces,275,DISP
+277,Displaying Robot State,244|308,DISP
+278,Data Visualization,9|267,DISP
+279,Sound,3,AUDIO
+280,Sound Waves,279,AUDIO
+281,Pitch,280|10,AUDIO
+282,Microphone,209|280,AUDIO
+283,Audio Sampling,282|153,AUDIO
+284,Sound Level Meter,283|280,AUDIO
+285,Spectrum Analyzer,281|283,AUDIO
+286,Fast Fourier Transform,285,AUDIO
+287,Speaker,280|54,AUDIO
+288,Speaker as Reverse Microphone,287|282,AUDIO
+289,Audio Amplifier,287|159,AUDIO
+290,Buzzer,279|148,AUDIO
+291,Tone Generation,290|127|281,AUDIO
+292,Record and Playback,283|287|141,AUDIO
+293,Voice Privacy,292,AUDIO
+294,Autonomous Robot,1|13,ROBOT
+295,Feedback Loop,13,ROBOT
+296,Robot Rule,21|185,ROBOT
+297,Decision Making,296|209,ROBOT
+298,Collision Avoidance,294|217,ROBOT
+299,Collision Avoidance Robot,298|139|224|111|165,ROBOT
+300,Obstacle Detection,217|297,ROBOT
+301,Distance Threshold,300|183,ROBOT
+302,Adjustable Threshold Knob,301|213,ROBOT
+303,Back Up and Turn,301|109,ROBOT
+304,Corner Trap Problem,303,ROBOT
+305,Random Turn Direction,304|205,ROBOT
+306,Robot Parameters,301|124|303,ROBOT
+307,Parameter Tuning,306|22,ROBOT
+308,Robot State,179,ROBOT
+309,State Machine,308|185,ROBOT
+310,Acting on State Changes,309|202,ROBOT
+311,Main Control Loop,190|295,ROBOT
+312,Robot Navigation,300|237,ROBOT
+313,Robot Corral,299,ROBOT
+314,Corral Fence,313,ROBOT
+315,Robot Assembly,111|94,ROBOT
+316,Motor Connection Testing,123|315,ROBOT
+317,Robot Debugging,201|299,ROBOT
+318,Adjusta Bot,307|302,ROBOT
+319,Collision Avoidance MicroSim,395|306,ROBOT
+320,Artificial Intelligence,162|9,AIML
+321,Machine Learning,320,AIML
+322,Training Data,321|9,AIML
+323,Neural Network,321,AIML
+324,Computer Vision,243|320,AIML
+325,Object Recognition,324,AIML
+326,Raspberry Pi Model 4,133,AIML
+327,Donkey Car,326|323|322|324|294,AIML
+328,Self-Driving Vehicle,294|321,AIML
+329,AI Racing League,327,AIML
+330,Generative AI,320,AIML
+331,Prompt Engineering,330,AIML
+332,Robot Day,2|1,EVENT
+333,Fun While Learning STEM,332,EVENT
+334,Robot Challenge,332,EVENT
+335,Greeter Role,334,EVENT
+336,Student Checklist,334,EVENT
+337,Check-In Process,335|336,EVENT
+338,Robot Expert Badge,336,EVENT
+339,Tally Sheet,337|338,EVENT
+340,Activity Tables,332,EVENT
+341,Activity Stations,340,EVENT
+342,Activity Poster Board,340,EVENT
+343,Station Checkmark Challenge,341|336,EVENT
+344,Station Story Sequence,341|13,EVENT
+345,Predict Then Try,22|341,EVENT
+346,Station Timing,341,EVENT
+347,Volunteer Facilitator,341,EVENT
+348,Corral Keeper,347|313,EVENT
+349,How to Demo Sheet,347|341,EVENT
+350,Station Signs,341,EVENT
+351,Robot Rule Card,296|350,EVENT
+352,Room Layout,340|314,EVENT
+353,Event Scaling,340|355,EVENT
+354,Night Before Preparation,75|349|350,EVENT
+355,Event Budget,332|19,EVENT
+356,Low-Cost Parts Sourcing,355,EVENT
+357,Low-Cost $19 Robot,299|356,EVENT
+358,Promoting Robot Day,332,EVENT
+359,Recurring STEM Clubs,332|358,EVENT
+360,Battery Display Board,56|342,KIT
+361,Make It Spin Station,100|102|89,KIT
+362,H-Bridge Simulator Kit,114|115|116|263|139,KIT
+363,Spinner Spiral Kit,123|103,KIT
+364,PWM Box,127|213|268,KIT
+365,PWM MicroSim,395|126,KIT
+366,Time-of-Flight Lab Kit,224|278|268,KIT
+367,Compass Kits,235|239|271,KIT
+368,Tilt-a-Rainbow Kit,242|258,KIT
+369,Displays and Robot Faces Kit,276|95|271,KIT
+370,Listen and Talk Kit,284|285|288,KIT
+371,Study Buddy,138|271|292|289,KIT
+372,Robot Rules Station,299|351,KIT
+373,RGB Box,213|257|251|176,KIT
+374,Moving Rainbow Kit,257|97,KIT
+375,Potentiometer Lab Box,213|268|152,KIT
+376,Distance Threshold Project,302|223|98,KIT
+377,Hands-On Learning,2,PEDA
+378,Learning Through Play,377,PEDA
+379,Froebel Gifts,378,PEDA
+380,Competitive STEM Drawbacks,2,PEDA
+381,Exploration Over Competition,380|377,PEDA
+382,Diversity Equity and Inclusion,2,PEDA
+383,Growth Mindset,380,PEDA
+384,Collaborative Learning,381,PEDA
+385,Sparing Use of Competition,384|382,PEDA
+386,Learning From Mistakes,383|201,PEDA
+387,Age-Appropriate Activities,377,PEDA
+388,Lesson Plan,387,PEDA
+389,Five-Minute Discussion Dialog,388,PEDA
+390,Affordable Robotics,382|355,PEDA
+391,User Personas,332,PEDA
+392,Hyper-Personalization,391|330,PEDA
+393,AI Lesson Plan Generation,331|388,PEDA
+394,P5.js Library,163,PEDA
+395,MicroSim,330|394,PEDA
+396,Learning Graph,388|331,PEDA
+397,Intelligent Textbook,330|396,PEDA
+398,Pedagogical Mascot,397|299,PEDA
+399,Creative Commons License,332,PEDA
+400,STEM Careers,2,PEDA

@@ -1,0 +1,17 @@
+{
+  "FOUND": "Foundation Concepts",
+  "ELEC": "Electricity and Circuits",
+  "BATT": "Batteries and Power",
+  "PROTO": "Prototyping and Wiring",
+  "MOTOR": "Motors and Motion Control",
+  "MCU": "Microcontrollers and Interfaces",
+  "PROG": "Programming and MicroPython",
+  "SENS": "Sensors and Measurement",
+  "DISP": "Lights and Displays",
+  "AUDIO": "Sound and Audio",
+  "ROBOT": "Robot Behavior and Autonomy",
+  "AIML": "AI and Machine Learning",
+  "EVENT": "Robot Day Event Design",
+  "KIT": "Robot Day Kits and Stations",
+  "PEDA": "Pedagogy and Inclusive STEM"
+}

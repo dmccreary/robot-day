@@ -1,0 +1,5240 @@
+{
+  "metadata": {
+    "title": "Robot Day",
+    "description": "Concepts for hosting a hands-on Robot Day, a single-day event where students in grades 4 to 9 explore batteries, motors, sensors, displays, microcontrollers and MicroPython at stations that build up to a $19 collision avoidance robot in the Robot Corral.",
+    "creator": "Dan McCreary",
+    "date": "2026-12-12",
+    "version": "1.0",
+    "format": "Learning Graph JSON v1.0",
+    "schema": "https://raw.githubusercontent.com/dmccreary/learning-graphs/refs/heads/main/src/schema/learning-graph-schema.json",
+    "license": "CC BY-NC-SA 4.0 DEED"
+  },
+  "groups": {
+    "FOUND": {
+      "classifierName": "Foundation Concepts",
+      "color": "SteelBlue",
+      "font": {
+        "color": "white"
+      }
+    },
+    "ELEC": {
+      "classifierName": "Electricity and Circuits",
+      "color": "DodgerBlue",
+      "font": {
+        "color": "white"
+      }
+    },
+    "BATT": {
+      "classifierName": "Batteries and Power",
+      "color": "Gold",
+      "font": {
+        "color": "black"
+      }
+    },
+    "PROTO": {
+      "classifierName": "Prototyping and Wiring",
+      "color": "Khaki",
+      "font": {
+        "color": "black"
+      }
+    },
+    "MOTOR": {
+      "classifierName": "Motors and Motion Control",
+      "color": "DarkGreen",
+      "font": {
+        "color": "white"
+      }
+    },
+    "MCU": {
+      "classifierName": "Microcontrollers and Interfaces",
+      "color": "Teal",
+      "font": {
+        "color": "white"
+      }
+    },
+    "PROG": {
+      "classifierName": "Programming and MicroPython",
+      "color": "MediumPurple",
+      "font": {
+        "color": "white"
+      }
+    },
+    "SENS": {
+      "classifierName": "Sensors and Measurement",
+      "color": "LimeGreen",
+      "font": {
+        "color": "black"
+      }
+    },
+    "DISP": {
+      "classifierName": "Lights and Displays",
+      "color": "Orange",
+      "font": {
+        "color": "black"
+      }
+    },
+    "AUDIO": {
+      "classifierName": "Sound and Audio",
+      "color": "HotPink",
+      "font": {
+        "color": "black"
+      }
+    },
+    "ROBOT": {
+      "classifierName": "Robot Behavior and Autonomy",
+      "color": "Crimson",
+      "font": {
+        "color": "white"
+      }
+    },
+    "AIML": {
+      "classifierName": "AI and Machine Learning",
+      "color": "SaddleBrown",
+      "font": {
+        "color": "white"
+      }
+    },
+    "EVENT": {
+      "classifierName": "Robot Day Event Design",
+      "color": "DarkSlateBlue",
+      "font": {
+        "color": "white"
+      }
+    },
+    "KIT": {
+      "classifierName": "Robot Day Kits and Stations",
+      "color": "DarkOrchid",
+      "font": {
+        "color": "white"
+      }
+    },
+    "PEDA": {
+      "classifierName": "Pedagogy and Inclusive STEM",
+      "color": "OliveDrab",
+      "font": {
+        "color": "white"
+      }
+    }
+  },
+  "nodes": [
+    {
+      "id": 1,
+      "label": "Robot",
+      "group": "FOUND",
+      "shape": "box",
+      "cis": 804
+    },
+    {
+      "id": 2,
+      "label": "STEM",
+      "group": "FOUND",
+      "shape": "box",
+      "cis": 360
+    },
+    {
+      "id": 3,
+      "label": "Energy",
+      "group": "FOUND",
+      "shape": "box",
+      "cis": 2566
+    },
+    {
+      "id": 4,
+      "label": "Force",
+      "group": "FOUND",
+      "shape": "box",
+      "cis": 143
+    },
+    {
+      "id": 5,
+      "label": "Light",
+      "group": "FOUND",
+      "shape": "box",
+      "cis": 139
+    },
+    {
+      "id": 6,
+      "label": "Human Senses",
+      "group": "FOUND",
+      "shape": "box",
+      "cis": 267
+    },
+    {
+      "id": 7,
+      "label": "Computer",
+      "group": "FOUND",
+      "shape": "box",
+      "cis": 441
+    },
+    {
+      "id": 8,
+      "label": "Measurement",
+      "group": "FOUND",
+      "shape": "box",
+      "cis": 110
+    },
+    {
+      "id": 9,
+      "label": "Data",
+      "group": "FOUND",
+      "cis": 36
+    },
+    {
+      "id": 10,
+      "label": "Frequency",
+      "group": "FOUND",
+      "cis": 12
+    },
+    {
+      "id": 11,
+      "label": "Electricity",
+      "group": "FOUND",
+      "cis": 1543
+    },
+    {
+      "id": 12,
+      "label": "Robot Parts",
+      "group": "FOUND",
+      "cis": 746
+    },
+    {
+      "id": 13,
+      "label": "Sense Think Act Cycle",
+      "group": "FOUND",
+      "cis": 142
+    },
+    {
+      "id": 14,
+      "label": "Inputs and Outputs",
+      "group": "FOUND",
+      "cis": 156
+    },
+    {
+      "id": 15,
+      "label": "Power Source",
+      "group": "FOUND",
+      "cis": 211
+    },
+    {
+      "id": 16,
+      "label": "Actuator",
+      "group": "FOUND",
+      "cis": 113
+    },
+    {
+      "id": 17,
+      "label": "Robot Brain",
+      "group": "FOUND",
+      "cis": 86
+    },
+    {
+      "id": 18,
+      "label": "Engineering Design Process",
+      "group": "FOUND",
+      "cis": 10
+    },
+    {
+      "id": 19,
+      "label": "Design Tradeoffs",
+      "group": "FOUND",
+      "cis": 9
+    },
+    {
+      "id": 20,
+      "label": "Computational Thinking",
+      "group": "FOUND",
+      "cis": 279
+    },
+    {
+      "id": 21,
+      "label": "Algorithm",
+      "group": "FOUND",
+      "cis": 278
+    },
+    {
+      "id": 22,
+      "label": "Scientific Method",
+      "group": "FOUND",
+      "cis": 4
+    },
+    {
+      "id": 23,
+      "label": "Electric Charge",
+      "group": "ELEC",
+      "cis": 1542
+    },
+    {
+      "id": 24,
+      "label": "Electric Current",
+      "group": "ELEC",
+      "cis": 764
+    },
+    {
+      "id": 25,
+      "label": "Voltage",
+      "group": "ELEC",
+      "cis": 776
+    },
+    {
+      "id": 26,
+      "label": "Resistance",
+      "group": "ELEC",
+      "cis": 40
+    },
+    {
+      "id": 27,
+      "label": "Conductor",
+      "group": "ELEC",
+      "cis": 262
+    },
+    {
+      "id": 28,
+      "label": "Electric Circuit",
+      "group": "ELEC",
+      "cis": 211
+    },
+    {
+      "id": 29,
+      "label": "Complete Circuit",
+      "group": "ELEC",
+      "cis": 125
+    },
+    {
+      "id": 30,
+      "label": "Open and Closed Circuits",
+      "group": "ELEC",
+      "cis": 70
+    },
+    {
+      "id": 31,
+      "label": "Switch",
+      "group": "ELEC",
+      "cis": 69
+    },
+    {
+      "id": 32,
+      "label": "Polarity",
+      "group": "ELEC",
+      "cis": 263
+    },
+    {
+      "id": 33,
+      "label": "Positive and Negative Terminals",
+      "group": "ELEC",
+      "cis": 109
+    },
+    {
+      "id": 34,
+      "label": "Ground",
+      "group": "ELEC",
+      "cis": 6
+    },
+    {
+      "id": 35,
+      "label": "Direction of Current Flow",
+      "group": "ELEC",
+      "cis": 82
+    },
+    {
+      "id": 36,
+      "label": "Short Circuit",
+      "group": "ELEC",
+      "cis": 5
+    },
+    {
+      "id": 37,
+      "label": "Ohm's Law",
+      "group": "ELEC",
+      "cis": 3
+    },
+    {
+      "id": 38,
+      "label": "Electrical Power",
+      "group": "ELEC",
+      "cis": 3
+    },
+    {
+      "id": 39,
+      "label": "Series Circuit",
+      "group": "ELEC",
+      "cis": 76
+    },
+    {
+      "id": 40,
+      "label": "Resistor",
+      "group": "ELEC",
+      "cis": 28
+    },
+    {
+      "id": 41,
+      "label": "Current Limiting Resistor",
+      "group": "ELEC",
+      "cis": 2
+    },
+    {
+      "id": 42,
+      "label": "Voltage Divider",
+      "group": "ELEC",
+      "cis": 10
+    },
+    {
+      "id": 43,
+      "label": "Variable Resistor",
+      "group": "ELEC",
+      "cis": 12
+    },
+    {
+      "id": 44,
+      "label": "Diode",
+      "group": "ELEC",
+      "cis": 35
+    },
+    {
+      "id": 45,
+      "label": "Transistor",
+      "group": "ELEC",
+      "cis": 27
+    },
+    {
+      "id": 46,
+      "label": "Capacitor",
+      "group": "ELEC",
+      "cis": 1
+    },
+    {
+      "id": 47,
+      "label": "Electrical Safety",
+      "group": "ELEC",
+      "cis": 2
+    },
+    {
+      "id": 48,
+      "label": "Multimeter",
+      "group": "ELEC",
+      "cis": 3
+    },
+    {
+      "id": 49,
+      "label": "Circuit Diagram",
+      "group": "ELEC",
+      "cis": 1
+    },
+    {
+      "id": 50,
+      "label": "Analog Signal",
+      "group": "ELEC",
+      "cis": 17
+    },
+    {
+      "id": 51,
+      "label": "Digital Signal",
+      "group": "ELEC",
+      "cis": 195
+    },
+    {
+      "id": 52,
+      "label": "Magnet",
+      "group": "ELEC",
+      "shape": "box",
+      "cis": 136
+    },
+    {
+      "id": 53,
+      "label": "Magnetic Field",
+      "group": "ELEC",
+      "cis": 132
+    },
+    {
+      "id": 54,
+      "label": "Electromagnet",
+      "group": "ELEC",
+      "cis": 121
+    },
+    {
+      "id": 55,
+      "label": "Battery",
+      "group": "BATT",
+      "cis": 198
+    },
+    {
+      "id": 56,
+      "label": "Battery Types",
+      "group": "BATT",
+      "cis": 21
+    },
+    {
+      "id": 57,
+      "label": "AA and AAA Batteries",
+      "group": "BATT",
+      "cis": 4
+    },
+    {
+      "id": 58,
+      "label": "9-Volt Battery",
+      "group": "BATT",
+      "cis": 1
+    },
+    {
+      "id": 59,
+      "label": "Coin Cell Battery",
+      "group": "BATT",
+      "cis": 1
+    },
+    {
+      "id": 60,
+      "label": "Battery Chemistry",
+      "group": "BATT",
+      "cis": 13
+    },
+    {
+      "id": 61,
+      "label": "Alkaline Battery",
+      "group": "BATT",
+      "cis": 3
+    },
+    {
+      "id": 62,
+      "label": "Rechargeable Battery",
+      "group": "BATT",
+      "cis": 8
+    },
+    {
+      "id": 63,
+      "label": "LiPo Battery",
+      "group": "BATT",
+      "cis": 2
+    },
+    {
+      "id": 64,
+      "label": "18650 Battery",
+      "group": "BATT",
+      "cis": 1
+    },
+    {
+      "id": 65,
+      "label": "NiMH Battery",
+      "group": "BATT",
+      "cis": 1
+    },
+    {
+      "id": 66,
+      "label": "Battery Polarity",
+      "group": "BATT",
+      "cis": 100
+    },
+    {
+      "id": 67,
+      "label": "Battery Voltage Rating",
+      "group": "BATT",
+      "cis": 68
+    },
+    {
+      "id": 68,
+      "label": "Battery Capacity",
+      "group": "BATT",
+      "cis": 6
+    },
+    {
+      "id": 69,
+      "label": "Milliamp Hours",
+      "group": "BATT",
+      "cis": 2
+    },
+    {
+      "id": 70,
+      "label": "Batteries in Series",
+      "group": "BATT",
+      "cis": 65
+    },
+    {
+      "id": 71,
+      "label": "Battery Pack",
+      "group": "BATT",
+      "cis": 64
+    },
+    {
+      "id": 72,
+      "label": "Current Draw",
+      "group": "BATT",
+      "cis": 5
+    },
+    {
+      "id": 73,
+      "label": "Dead Battery",
+      "group": "BATT",
+      "cis": 3
+    },
+    {
+      "id": 74,
+      "label": "Battery Life Estimation",
+      "group": "BATT",
+      "cis": 1
+    },
+    {
+      "id": 75,
+      "label": "Battery Recharging",
+      "group": "BATT",
+      "cis": 3
+    },
+    {
+      "id": 76,
+      "label": "TP4056 Charging Board",
+      "group": "BATT",
+      "cis": 1
+    },
+    {
+      "id": 77,
+      "label": "USB Power",
+      "group": "BATT",
+      "cis": 11
+    },
+    {
+      "id": 78,
+      "label": "Power Cords Versus Batteries",
+      "group": "BATT",
+      "cis": 1
+    },
+    {
+      "id": 79,
+      "label": "Battery Testing",
+      "group": "BATT",
+      "cis": 2
+    },
+    {
+      "id": 80,
+      "label": "Battery Load Test",
+      "group": "BATT",
+      "cis": 1
+    },
+    {
+      "id": 81,
+      "label": "Battery Leakage",
+      "group": "BATT",
+      "cis": 2
+    },
+    {
+      "id": 82,
+      "label": "Battery Contact Corrosion",
+      "group": "BATT",
+      "cis": 1
+    },
+    {
+      "id": 83,
+      "label": "Battery Safety",
+      "group": "BATT",
+      "cis": 1
+    },
+    {
+      "id": 84,
+      "label": "Battery Recycling",
+      "group": "BATT",
+      "cis": 1
+    },
+    {
+      "id": 85,
+      "label": "Solderless Breadboard",
+      "group": "PROTO",
+      "cis": 8
+    },
+    {
+      "id": 86,
+      "label": "Breadboard Tie Points",
+      "group": "PROTO",
+      "cis": 3
+    },
+    {
+      "id": 87,
+      "label": "Breadboard Power Rails",
+      "group": "PROTO",
+      "cis": 3
+    },
+    {
+      "id": 88,
+      "label": "Jumper Wire",
+      "group": "PROTO",
+      "cis": 45
+    },
+    {
+      "id": 89,
+      "label": "Alligator Clip Leads",
+      "group": "PROTO",
+      "cis": 2
+    },
+    {
+      "id": 90,
+      "label": "Hookup Wire",
+      "group": "PROTO",
+      "cis": 1
+    },
+    {
+      "id": 91,
+      "label": "Wire Color Conventions",
+      "group": "PROTO",
+      "cis": 36
+    },
+    {
+      "id": 92,
+      "label": "Dupont Connector",
+      "group": "PROTO",
+      "cis": 6
+    },
+    {
+      "id": 93,
+      "label": "Soldering",
+      "group": "PROTO",
+      "cis": 4
+    },
+    {
+      "id": 94,
+      "label": "Grove Connector",
+      "group": "PROTO",
+      "cis": 3
+    },
+    {
+      "id": 95,
+      "label": "Display Cable",
+      "group": "PROTO",
+      "cis": 2
+    },
+    {
+      "id": 96,
+      "label": "Electronics Starter Kit",
+      "group": "PROTO",
+      "cis": 1
+    },
+    {
+      "id": 97,
+      "label": "Pico on a Breadboard",
+      "group": "PROTO",
+      "cis": 2
+    },
+    {
+      "id": 98,
+      "label": "DC Motor",
+      "group": "MOTOR",
+      "cis": 112
+    },
+    {
+      "id": 99,
+      "label": "DC Hobby Motor",
+      "group": "MOTOR",
+      "cis": 72
+    },
+    {
+      "id": 100,
+      "label": "Motor Circuit",
+      "group": "MOTOR",
+      "cis": 48
+    },
+    {
+      "id": 101,
+      "label": "Motor Direction",
+      "group": "MOTOR",
+      "cis": 46
+    },
+    {
+      "id": 102,
+      "label": "Reversing Motor Polarity",
+      "group": "MOTOR",
+      "cis": 35
+    },
+    {
+      "id": 103,
+      "label": "Clockwise and Counterclockwise",
+      "group": "MOTOR",
+      "cis": 2
+    },
+    {
+      "id": 104,
+      "label": "Torque",
+      "group": "MOTOR",
+      "cis": 25
+    },
+    {
+      "id": 105,
+      "label": "Gear Reduction",
+      "group": "MOTOR",
+      "cis": 24
+    },
+    {
+      "id": 106,
+      "label": "Gear Motor",
+      "group": "MOTOR",
+      "cis": 23
+    },
+    {
+      "id": 107,
+      "label": "Robot Wheels",
+      "group": "MOTOR",
+      "cis": 23
+    },
+    {
+      "id": 108,
+      "label": "Two-Wheel Drive",
+      "group": "MOTOR",
+      "cis": 22
+    },
+    {
+      "id": 109,
+      "label": "Differential Steering",
+      "group": "MOTOR",
+      "cis": 8
+    },
+    {
+      "id": 110,
+      "label": "Robot Chassis",
+      "group": "MOTOR",
+      "cis": 14
+    },
+    {
+      "id": 111,
+      "label": "Smart Car Chassis",
+      "group": "MOTOR",
+      "cis": 13
+    },
+    {
+      "id": 112,
+      "label": "Chassis Design Tradeoffs",
+      "group": "MOTOR",
+      "cis": 1
+    },
+    {
+      "id": 113,
+      "label": "H-Bridge",
+      "group": "MOTOR",
+      "cis": 33
+    },
+    {
+      "id": 114,
+      "label": "H-Bridge Forward Path",
+      "group": "MOTOR",
+      "cis": 2
+    },
+    {
+      "id": 115,
+      "label": "H-Bridge Reverse Path",
+      "group": "MOTOR",
+      "cis": 2
+    },
+    {
+      "id": 116,
+      "label": "H-Bridge Short Circuit",
+      "group": "MOTOR",
+      "cis": 2
+    },
+    {
+      "id": 117,
+      "label": "Motor Driver Chip",
+      "group": "MOTOR",
+      "cis": 26
+    },
+    {
+      "id": 118,
+      "label": "Dual H-Bridge Driver",
+      "group": "MOTOR",
+      "cis": 20
+    },
+    {
+      "id": 119,
+      "label": "MX1508 Motor Driver",
+      "group": "MOTOR",
+      "cis": 1
+    },
+    {
+      "id": 120,
+      "label": "Motor Driver Inputs",
+      "group": "MOTOR",
+      "cis": 3
+    },
+    {
+      "id": 121,
+      "label": "Motor Truth Table",
+      "group": "MOTOR",
+      "cis": 2
+    },
+    {
+      "id": 122,
+      "label": "Motor Brake and Coast",
+      "group": "MOTOR",
+      "cis": 1
+    },
+    {
+      "id": 123,
+      "label": "Motor Test Buttons",
+      "group": "MOTOR",
+      "cis": 3
+    },
+    {
+      "id": 124,
+      "label": "Motor Speed",
+      "group": "MOTOR",
+      "cis": 13
+    },
+    {
+      "id": 125,
+      "label": "Pulse",
+      "group": "MOTOR",
+      "cis": 11
+    },
+    {
+      "id": 126,
+      "label": "Duty Cycle",
+      "group": "MOTOR",
+      "cis": 10
+    },
+    {
+      "id": 127,
+      "label": "Pulse Width Modulation",
+      "group": "MOTOR",
+      "cis": 8
+    },
+    {
+      "id": 128,
+      "label": "PWM Frequency",
+      "group": "MOTOR",
+      "cis": 1
+    },
+    {
+      "id": 129,
+      "label": "PWM LED Brightness",
+      "group": "MOTOR",
+      "cis": 1
+    },
+    {
+      "id": 130,
+      "label": "PWM Motor Speed Control",
+      "group": "MOTOR",
+      "cis": 2
+    },
+    {
+      "id": 131,
+      "label": "Knob Speed Control",
+      "group": "MOTOR",
+      "cis": 1
+    },
+    {
+      "id": 132,
+      "label": "Microcontroller",
+      "group": "MCU",
+      "cis": 85
+    },
+    {
+      "id": 133,
+      "label": "Microcontroller Versus Computer",
+      "group": "MCU",
+      "cis": 4
+    },
+    {
+      "id": 134,
+      "label": "Arduino Uno",
+      "group": "MCU",
+      "cis": 2
+    },
+    {
+      "id": 135,
+      "label": "RP2040 Chip",
+      "group": "MCU",
+      "cis": 23
+    },
+    {
+      "id": 136,
+      "label": "Raspberry Pi Pico",
+      "group": "MCU",
+      "cis": 7
+    },
+    {
+      "id": 137,
+      "label": "Raspberry Pi Pico W",
+      "group": "MCU",
+      "cis": 3
+    },
+    {
+      "id": 138,
+      "label": "Raspberry Pi Pico 2 W",
+      "group": "MCU",
+      "cis": 2
+    },
+    {
+      "id": 139,
+      "label": "Cytron Maker Pi RP2040",
+      "group": "MCU",
+      "cis": 15
+    },
+    {
+      "id": 140,
+      "label": "Cytron Onboard Features",
+      "group": "MCU",
+      "cis": 1
+    },
+    {
+      "id": 141,
+      "label": "RAM",
+      "group": "MCU",
+      "cis": 7
+    },
+    {
+      "id": 142,
+      "label": "Flash Memory",
+      "group": "MCU",
+      "cis": 6
+    },
+    {
+      "id": 143,
+      "label": "Binary Numbers",
+      "group": "MCU",
+      "cis": 92
+    },
+    {
+      "id": 144,
+      "label": "Bits and Bytes",
+      "group": "MCU",
+      "cis": 77
+    },
+    {
+      "id": 145,
+      "label": "Clock Speed",
+      "group": "MCU",
+      "cis": 2
+    },
+    {
+      "id": 146,
+      "label": "Arduino Versus Pico",
+      "group": "MCU",
+      "cis": 1
+    },
+    {
+      "id": 147,
+      "label": "GPIO Pin",
+      "group": "MCU",
+      "cis": 35
+    },
+    {
+      "id": 148,
+      "label": "Digital Output",
+      "group": "MCU",
+      "cis": 8
+    },
+    {
+      "id": 149,
+      "label": "Digital Input",
+      "group": "MCU",
+      "cis": 5
+    },
+    {
+      "id": 150,
+      "label": "Pull-Up Resistor",
+      "group": "MCU",
+      "cis": 2
+    },
+    {
+      "id": 151,
+      "label": "Active-Low Switch Reading",
+      "group": "MCU",
+      "cis": 1
+    },
+    {
+      "id": 152,
+      "label": "Analog Input",
+      "group": "MCU",
+      "cis": 16
+    },
+    {
+      "id": 153,
+      "label": "Analog-to-Digital Converter",
+      "group": "MCU",
+      "cis": 14
+    },
+    {
+      "id": 154,
+      "label": "ADC Reference Voltage",
+      "group": "MCU",
+      "cis": 1
+    },
+    {
+      "id": 155,
+      "label": "Serial Communication",
+      "group": "MCU",
+      "cis": 55
+    },
+    {
+      "id": 156,
+      "label": "I2C Bus",
+      "group": "MCU",
+      "cis": 15
+    },
+    {
+      "id": 157,
+      "label": "I2C Scanner",
+      "group": "MCU",
+      "cis": 1
+    },
+    {
+      "id": 158,
+      "label": "SPI Bus",
+      "group": "MCU",
+      "cis": 3
+    },
+    {
+      "id": 159,
+      "label": "I2S Audio Bus",
+      "group": "MCU",
+      "cis": 3
+    },
+    {
+      "id": 160,
+      "label": "USB Connection",
+      "group": "MCU",
+      "cis": 9
+    },
+    {
+      "id": 161,
+      "label": "Wireless Communication",
+      "group": "MCU",
+      "cis": 4
+    },
+    {
+      "id": 162,
+      "label": "Computer Program",
+      "group": "PROG",
+      "cis": 256
+    },
+    {
+      "id": 163,
+      "label": "Programming Language",
+      "group": "PROG",
+      "cis": 49
+    },
+    {
+      "id": 164,
+      "label": "Python",
+      "group": "PROG",
+      "cis": 19
+    },
+    {
+      "id": 165,
+      "label": "MicroPython",
+      "group": "PROG",
+      "cis": 18
+    },
+    {
+      "id": 166,
+      "label": "Interpreted Versus Compiled",
+      "group": "PROG",
+      "cis": 1
+    },
+    {
+      "id": 167,
+      "label": "Thonny IDE",
+      "group": "PROG",
+      "cis": 8
+    },
+    {
+      "id": 168,
+      "label": "File System",
+      "group": "PROG",
+      "cis": 5
+    },
+    {
+      "id": 169,
+      "label": "Saving Files to the Pico",
+      "group": "PROG",
+      "cis": 3
+    },
+    {
+      "id": 170,
+      "label": "Main.py Startup File",
+      "group": "PROG",
+      "cis": 1
+    },
+    {
+      "id": 171,
+      "label": "Config.py Settings File",
+      "group": "PROG",
+      "cis": 1
+    },
+    {
+      "id": 172,
+      "label": "Import Statement",
+      "group": "PROG",
+      "cis": 24
+    },
+    {
+      "id": 173,
+      "label": "Modules and Libraries",
+      "group": "PROG",
+      "cis": 14
+    },
+    {
+      "id": 174,
+      "label": "Pin Class",
+      "group": "PROG",
+      "cis": 5
+    },
+    {
+      "id": 175,
+      "label": "PWM Class",
+      "group": "PROG",
+      "cis": 1
+    },
+    {
+      "id": 176,
+      "label": "ADC Class",
+      "group": "PROG",
+      "cis": 3
+    },
+    {
+      "id": 177,
+      "label": "NeoPixel Library",
+      "group": "PROG",
+      "cis": 6
+    },
+    {
+      "id": 178,
+      "label": "Sleep Function",
+      "group": "PROG",
+      "cis": 8
+    },
+    {
+      "id": 179,
+      "label": "Variable",
+      "group": "PROG",
+      "cis": 152
+    },
+    {
+      "id": 180,
+      "label": "Integer",
+      "group": "PROG",
+      "cis": 73
+    },
+    {
+      "id": 181,
+      "label": "String",
+      "group": "PROG",
+      "cis": 8
+    },
+    {
+      "id": 182,
+      "label": "Boolean Values",
+      "group": "PROG",
+      "cis": 52
+    },
+    {
+      "id": 183,
+      "label": "Comparison Operators",
+      "group": "PROG",
+      "cis": 47
+    },
+    {
+      "id": 184,
+      "label": "Modulo Operator",
+      "group": "PROG",
+      "cis": 4
+    },
+    {
+      "id": 185,
+      "label": "If Statement",
+      "group": "PROG",
+      "cis": 31
+    },
+    {
+      "id": 186,
+      "label": "Elif and Else",
+      "group": "PROG",
+      "cis": 4
+    },
+    {
+      "id": 187,
+      "label": "Order of Condition Tests",
+      "group": "PROG",
+      "cis": 1
+    },
+    {
+      "id": 188,
+      "label": "Loop",
+      "group": "PROG",
+      "cis": 14
+    },
+    {
+      "id": 189,
+      "label": "For Loop",
+      "group": "PROG",
+      "cis": 6
+    },
+    {
+      "id": 190,
+      "label": "While Loop",
+      "group": "PROG",
+      "cis": 2
+    },
+    {
+      "id": 191,
+      "label": "Nested Loops",
+      "group": "PROG",
+      "cis": 1
+    },
+    {
+      "id": 192,
+      "label": "List",
+      "group": "PROG",
+      "cis": 9
+    },
+    {
+      "id": 193,
+      "label": "Zero-Based Indexing",
+      "group": "PROG",
+      "cis": 7
+    },
+    {
+      "id": 194,
+      "label": "Tuple",
+      "group": "PROG",
+      "cis": 1
+    },
+    {
+      "id": 195,
+      "label": "Function",
+      "group": "PROG",
+      "cis": 8
+    },
+    {
+      "id": 196,
+      "label": "Function Parameters",
+      "group": "PROG",
+      "cis": 1
+    },
+    {
+      "id": 197,
+      "label": "Return Value",
+      "group": "PROG",
+      "cis": 3
+    },
+    {
+      "id": 198,
+      "label": "Print Statement",
+      "group": "PROG",
+      "cis": 4
+    },
+    {
+      "id": 199,
+      "label": "Error Message",
+      "group": "PROG",
+      "cis": 5
+    },
+    {
+      "id": 200,
+      "label": "Try and Finally",
+      "group": "PROG",
+      "cis": 1
+    },
+    {
+      "id": 201,
+      "label": "Debugging",
+      "group": "PROG",
+      "cis": 3
+    },
+    {
+      "id": 202,
+      "label": "Change Detection",
+      "group": "PROG",
+      "cis": 3
+    },
+    {
+      "id": 203,
+      "label": "Switch Bounce",
+      "group": "PROG",
+      "cis": 2
+    },
+    {
+      "id": 204,
+      "label": "Debouncing",
+      "group": "PROG",
+      "cis": 1
+    },
+    {
+      "id": 205,
+      "label": "Random Numbers",
+      "group": "PROG",
+      "cis": 2
+    },
+    {
+      "id": 206,
+      "label": "Frame Animation",
+      "group": "PROG",
+      "cis": 5
+    },
+    {
+      "id": 207,
+      "label": "Git and GitHub",
+      "group": "PROG",
+      "cis": 1
+    },
+    {
+      "id": 208,
+      "label": "Data Logging",
+      "group": "PROG",
+      "cis": 1
+    },
+    {
+      "id": 209,
+      "label": "Sensor",
+      "group": "SENS",
+      "cis": 124
+    },
+    {
+      "id": 210,
+      "label": "Push Button",
+      "group": "SENS",
+      "cis": 5
+    },
+    {
+      "id": 211,
+      "label": "Microswitch",
+      "group": "SENS",
+      "cis": 2
+    },
+    {
+      "id": 212,
+      "label": "Bump Sensor",
+      "group": "SENS",
+      "cis": 1
+    },
+    {
+      "id": 213,
+      "label": "Potentiometer",
+      "group": "SENS",
+      "cis": 9
+    },
+    {
+      "id": 214,
+      "label": "Rotary Encoder",
+      "group": "SENS",
+      "cis": 1
+    },
+    {
+      "id": 215,
+      "label": "Photoresistor",
+      "group": "SENS",
+      "cis": 1
+    },
+    {
+      "id": 216,
+      "label": "Thermistor",
+      "group": "SENS",
+      "cis": 1
+    },
+    {
+      "id": 217,
+      "label": "Distance Sensor",
+      "group": "SENS",
+      "cis": 54
+    },
+    {
+      "id": 218,
+      "label": "Infrared Light",
+      "group": "SENS",
+      "cis": 19
+    },
+    {
+      "id": 219,
+      "label": "Infrared Distance Sensor",
+      "group": "SENS",
+      "cis": 2
+    },
+    {
+      "id": 220,
+      "label": "Ultrasonic Sound",
+      "group": "SENS",
+      "cis": 3
+    },
+    {
+      "id": 221,
+      "label": "Ultrasonic Distance Sensor",
+      "group": "SENS",
+      "cis": 2
+    },
+    {
+      "id": 222,
+      "label": "Time-of-Flight Principle",
+      "group": "SENS",
+      "cis": 17
+    },
+    {
+      "id": 223,
+      "label": "Time-of-Flight Sensor",
+      "group": "SENS",
+      "cis": 16
+    },
+    {
+      "id": 224,
+      "label": "VL53L0X Sensor",
+      "group": "SENS",
+      "cis": 11
+    },
+    {
+      "id": 225,
+      "label": "LIDAR",
+      "group": "SENS",
+      "cis": 2
+    },
+    {
+      "id": 226,
+      "label": "Sensor Response Time",
+      "group": "SENS",
+      "cis": 2
+    },
+    {
+      "id": 227,
+      "label": "Sensor Range",
+      "group": "SENS",
+      "cis": 2
+    },
+    {
+      "id": 228,
+      "label": "Sensor Field of View",
+      "group": "SENS",
+      "cis": 1
+    },
+    {
+      "id": 229,
+      "label": "Distance Sensor Comparison",
+      "group": "SENS",
+      "cis": 1
+    },
+    {
+      "id": 230,
+      "label": "Raw Sensor Data",
+      "group": "SENS",
+      "cis": 4
+    },
+    {
+      "id": 231,
+      "label": "Sensor Calibration",
+      "group": "SENS",
+      "cis": 3
+    },
+    {
+      "id": 232,
+      "label": "Earth's Magnetic Field",
+      "group": "SENS",
+      "cis": 10
+    },
+    {
+      "id": 233,
+      "label": "Compass",
+      "group": "SENS",
+      "cis": 9
+    },
+    {
+      "id": 234,
+      "label": "Magnetometer",
+      "group": "SENS",
+      "cis": 8
+    },
+    {
+      "id": 235,
+      "label": "HMC5883L Magnetometer",
+      "group": "SENS",
+      "cis": 2
+    },
+    {
+      "id": 236,
+      "label": "Atan2 Function",
+      "group": "SENS",
+      "cis": 3
+    },
+    {
+      "id": 237,
+      "label": "Compass Heading",
+      "group": "SENS",
+      "cis": 2
+    },
+    {
+      "id": 238,
+      "label": "Magnetic Interference",
+      "group": "SENS",
+      "cis": 3
+    },
+    {
+      "id": 239,
+      "label": "Compass Calibration",
+      "group": "SENS",
+      "cis": 2
+    },
+    {
+      "id": 240,
+      "label": "Gravity",
+      "group": "SENS",
+      "cis": 4
+    },
+    {
+      "id": 241,
+      "label": "Accelerometer",
+      "group": "SENS",
+      "cis": 3
+    },
+    {
+      "id": 242,
+      "label": "Tilt Sensing",
+      "group": "SENS",
+      "cis": 2
+    },
+    {
+      "id": 243,
+      "label": "Camera",
+      "group": "SENS",
+      "cis": 5
+    },
+    {
+      "id": 244,
+      "label": "Robot Display",
+      "group": "DISP",
+      "cis": 31
+    },
+    {
+      "id": 245,
+      "label": "LED",
+      "group": "DISP",
+      "cis": 34
+    },
+    {
+      "id": 246,
+      "label": "LED Anode and Cathode",
+      "group": "DISP",
+      "cis": 2
+    },
+    {
+      "id": 247,
+      "label": "LED Circuit",
+      "group": "DISP",
+      "cis": 1
+    },
+    {
+      "id": 248,
+      "label": "Status Indicator LED",
+      "group": "DISP",
+      "cis": 2
+    },
+    {
+      "id": 249,
+      "label": "Blinking an LED",
+      "group": "DISP",
+      "cis": 1
+    },
+    {
+      "id": 250,
+      "label": "Primary Colors of Light",
+      "group": "DISP",
+      "cis": 37
+    },
+    {
+      "id": 251,
+      "label": "Additive Color Mixing",
+      "group": "DISP",
+      "cis": 15
+    },
+    {
+      "id": 252,
+      "label": "RGB LED",
+      "group": "DISP",
+      "cis": 21
+    },
+    {
+      "id": 253,
+      "label": "RGB Color Values",
+      "group": "DISP",
+      "cis": 12
+    },
+    {
+      "id": 254,
+      "label": "Color Wheel Function",
+      "group": "DISP",
+      "cis": 2
+    },
+    {
+      "id": 255,
+      "label": "The Orange Problem",
+      "group": "DISP",
+      "cis": 1
+    },
+    {
+      "id": 256,
+      "label": "NeoPixel",
+      "group": "DISP",
+      "cis": 20
+    },
+    {
+      "id": 257,
+      "label": "NeoPixel Strip",
+      "group": "DISP",
+      "cis": 10
+    },
+    {
+      "id": 258,
+      "label": "LED Matrix",
+      "group": "DISP",
+      "cis": 2
+    },
+    {
+      "id": 259,
+      "label": "Pixel Index",
+      "group": "DISP",
+      "cis": 6
+    },
+    {
+      "id": 260,
+      "label": "Strip Write Method",
+      "group": "DISP",
+      "cis": 5
+    },
+    {
+      "id": 261,
+      "label": "Moving Dot Animation",
+      "group": "DISP",
+      "cis": 4
+    },
+    {
+      "id": 262,
+      "label": "Rainbow Cycle",
+      "group": "DISP",
+      "cis": 1
+    },
+    {
+      "id": 263,
+      "label": "Theater Chase Pattern",
+      "group": "DISP",
+      "cis": 2
+    },
+    {
+      "id": 264,
+      "label": "LCD Character Display",
+      "group": "DISP",
+      "cis": 1
+    },
+    {
+      "id": 265,
+      "label": "Pixel",
+      "group": "DISP",
+      "cis": 26
+    },
+    {
+      "id": 266,
+      "label": "Screen Resolution",
+      "group": "DISP",
+      "cis": 3
+    },
+    {
+      "id": 267,
+      "label": "Graphic Display",
+      "group": "DISP",
+      "cis": 15
+    },
+    {
+      "id": 268,
+      "label": "OLED Display",
+      "group": "DISP",
+      "cis": 4
+    },
+    {
+      "id": 269,
+      "label": "Color Depth",
+      "group": "DISP",
+      "cis": 8
+    },
+    {
+      "id": 270,
+      "label": "TFT Color Display",
+      "group": "DISP",
+      "cis": 5
+    },
+    {
+      "id": 271,
+      "label": "Round Smartwatch Display",
+      "group": "DISP",
+      "cis": 4
+    },
+    {
+      "id": 272,
+      "label": "Frame Buffer",
+      "group": "DISP",
+      "cis": 2
+    },
+    {
+      "id": 273,
+      "label": "Display Memory Size",
+      "group": "DISP",
+      "cis": 1
+    },
+    {
+      "id": 274,
+      "label": "Display Tradeoffs",
+      "group": "DISP",
+      "cis": 1
+    },
+    {
+      "id": 275,
+      "label": "Drawing Shapes and Text",
+      "group": "DISP",
+      "cis": 3
+    },
+    {
+      "id": 276,
+      "label": "Robot Faces",
+      "group": "DISP",
+      "cis": 2
+    },
+    {
+      "id": 277,
+      "label": "Displaying Robot State",
+      "group": "DISP",
+      "cis": 1
+    },
+    {
+      "id": 278,
+      "label": "Data Visualization",
+      "group": "DISP",
+      "cis": 2
+    },
+    {
+      "id": 279,
+      "label": "Sound",
+      "group": "AUDIO",
+      "cis": 35
+    },
+    {
+      "id": 280,
+      "label": "Sound Waves",
+      "group": "AUDIO",
+      "cis": 31
+    },
+    {
+      "id": 281,
+      "label": "Pitch",
+      "group": "AUDIO",
+      "cis": 5
+    },
+    {
+      "id": 282,
+      "label": "Microphone",
+      "group": "AUDIO",
+      "cis": 12
+    },
+    {
+      "id": 283,
+      "label": "Audio Sampling",
+      "group": "AUDIO",
+      "cis": 9
+    },
+    {
+      "id": 284,
+      "label": "Sound Level Meter",
+      "group": "AUDIO",
+      "cis": 2
+    },
+    {
+      "id": 285,
+      "label": "Spectrum Analyzer",
+      "group": "AUDIO",
+      "cis": 3
+    },
+    {
+      "id": 286,
+      "label": "Fast Fourier Transform",
+      "group": "AUDIO",
+      "cis": 1
+    },
+    {
+      "id": 287,
+      "label": "Speaker",
+      "group": "AUDIO",
+      "cis": 8
+    },
+    {
+      "id": 288,
+      "label": "Speaker as Reverse Microphone",
+      "group": "AUDIO",
+      "cis": 2
+    },
+    {
+      "id": 289,
+      "label": "Audio Amplifier",
+      "group": "AUDIO",
+      "cis": 2
+    },
+    {
+      "id": 290,
+      "label": "Buzzer",
+      "group": "AUDIO",
+      "cis": 3
+    },
+    {
+      "id": 291,
+      "label": "Tone Generation",
+      "group": "AUDIO",
+      "cis": 1
+    },
+    {
+      "id": 292,
+      "label": "Record and Playback",
+      "group": "AUDIO",
+      "cis": 3
+    },
+    {
+      "id": 293,
+      "label": "Voice Privacy",
+      "group": "AUDIO",
+      "cis": 1
+    },
+    {
+      "id": 294,
+      "label": "Autonomous Robot",
+      "group": "ROBOT",
+      "cis": 14
+    },
+    {
+      "id": 295,
+      "label": "Feedback Loop",
+      "group": "ROBOT",
+      "cis": 2
+    },
+    {
+      "id": 296,
+      "label": "Robot Rule",
+      "group": "ROBOT",
+      "cis": 21
+    },
+    {
+      "id": 297,
+      "label": "Decision Making",
+      "group": "ROBOT",
+      "cis": 18
+    },
+    {
+      "id": 298,
+      "label": "Collision Avoidance",
+      "group": "ROBOT",
+      "cis": 10
+    },
+    {
+      "id": 299,
+      "label": "Collision Avoidance Robot",
+      "group": "ROBOT",
+      "cis": 9
+    },
+    {
+      "id": 300,
+      "label": "Obstacle Detection",
+      "group": "ROBOT",
+      "cis": 17
+    },
+    {
+      "id": 301,
+      "label": "Distance Threshold",
+      "group": "ROBOT",
+      "cis": 15
+    },
+    {
+      "id": 302,
+      "label": "Adjustable Threshold Knob",
+      "group": "ROBOT",
+      "cis": 3
+    },
+    {
+      "id": 303,
+      "label": "Back Up and Turn",
+      "group": "ROBOT",
+      "cis": 7
+    },
+    {
+      "id": 304,
+      "label": "Corner Trap Problem",
+      "group": "ROBOT",
+      "cis": 2
+    },
+    {
+      "id": 305,
+      "label": "Random Turn Direction",
+      "group": "ROBOT",
+      "cis": 1
+    },
+    {
+      "id": 306,
+      "label": "Robot Parameters",
+      "group": "ROBOT",
+      "cis": 4
+    },
+    {
+      "id": 307,
+      "label": "Parameter Tuning",
+      "group": "ROBOT",
+      "cis": 2
+    },
+    {
+      "id": 308,
+      "label": "Robot State",
+      "group": "ROBOT",
+      "cis": 4
+    },
+    {
+      "id": 309,
+      "label": "State Machine",
+      "group": "ROBOT",
+      "cis": 2
+    },
+    {
+      "id": 310,
+      "label": "Acting on State Changes",
+      "group": "ROBOT",
+      "cis": 1
+    },
+    {
+      "id": 311,
+      "label": "Main Control Loop",
+      "group": "ROBOT",
+      "cis": 1
+    },
+    {
+      "id": 312,
+      "label": "Robot Navigation",
+      "group": "ROBOT",
+      "cis": 1
+    },
+    {
+      "id": 313,
+      "label": "Robot Corral",
+      "group": "ROBOT",
+      "cis": 4
+    },
+    {
+      "id": 314,
+      "label": "Corral Fence",
+      "group": "ROBOT",
+      "cis": 2
+    },
+    {
+      "id": 315,
+      "label": "Robot Assembly",
+      "group": "ROBOT",
+      "cis": 2
+    },
+    {
+      "id": 316,
+      "label": "Motor Connection Testing",
+      "group": "ROBOT",
+      "cis": 1
+    },
+    {
+      "id": 317,
+      "label": "Robot Debugging",
+      "group": "ROBOT",
+      "cis": 1
+    },
+    {
+      "id": 318,
+      "label": "Adjusta Bot",
+      "group": "ROBOT",
+      "cis": 1
+    },
+    {
+      "id": 319,
+      "label": "Collision Avoidance MicroSim",
+      "group": "ROBOT",
+      "cis": 1
+    },
+    {
+      "id": 320,
+      "label": "Artificial Intelligence",
+      "group": "AIML",
+      "cis": 25
+    },
+    {
+      "id": 321,
+      "label": "Machine Learning",
+      "group": "AIML",
+      "cis": 8
+    },
+    {
+      "id": 322,
+      "label": "Training Data",
+      "group": "AIML",
+      "cis": 3
+    },
+    {
+      "id": 323,
+      "label": "Neural Network",
+      "group": "AIML",
+      "cis": 3
+    },
+    {
+      "id": 324,
+      "label": "Computer Vision",
+      "group": "AIML",
+      "cis": 4
+    },
+    {
+      "id": 325,
+      "label": "Object Recognition",
+      "group": "AIML",
+      "cis": 1
+    },
+    {
+      "id": 326,
+      "label": "Raspberry Pi Model 4",
+      "group": "AIML",
+      "cis": 3
+    },
+    {
+      "id": 327,
+      "label": "Donkey Car",
+      "group": "AIML",
+      "cis": 2
+    },
+    {
+      "id": 328,
+      "label": "Self-Driving Vehicle",
+      "group": "AIML",
+      "cis": 1
+    },
+    {
+      "id": 329,
+      "label": "AI Racing League",
+      "group": "AIML",
+      "cis": 1
+    },
+    {
+      "id": 330,
+      "label": "Generative AI",
+      "group": "AIML",
+      "cis": 12
+    },
+    {
+      "id": 331,
+      "label": "Prompt Engineering",
+      "group": "AIML",
+      "cis": 5
+    },
+    {
+      "id": 332,
+      "label": "Robot Day",
+      "group": "EVENT",
+      "cis": 43
+    },
+    {
+      "id": 333,
+      "label": "Fun While Learning STEM",
+      "group": "EVENT",
+      "cis": 1
+    },
+    {
+      "id": 334,
+      "label": "Robot Challenge",
+      "group": "EVENT",
+      "cis": 10
+    },
+    {
+      "id": 335,
+      "label": "Greeter Role",
+      "group": "EVENT",
+      "cis": 3
+    },
+    {
+      "id": 336,
+      "label": "Student Checklist",
+      "group": "EVENT",
+      "cis": 6
+    },
+    {
+      "id": 337,
+      "label": "Check-In Process",
+      "group": "EVENT",
+      "cis": 2
+    },
+    {
+      "id": 338,
+      "label": "Robot Expert Badge",
+      "group": "EVENT",
+      "cis": 2
+    },
+    {
+      "id": 339,
+      "label": "Tally Sheet",
+      "group": "EVENT",
+      "cis": 1
+    },
+    {
+      "id": 340,
+      "label": "Activity Tables",
+      "group": "EVENT",
+      "cis": 20
+    },
+    {
+      "id": 341,
+      "label": "Activity Stations",
+      "group": "EVENT",
+      "cis": 15
+    },
+    {
+      "id": 342,
+      "label": "Activity Poster Board",
+      "group": "EVENT",
+      "cis": 2
+    },
+    {
+      "id": 343,
+      "label": "Station Checkmark Challenge",
+      "group": "EVENT",
+      "cis": 1
+    },
+    {
+      "id": 344,
+      "label": "Station Story Sequence",
+      "group": "EVENT",
+      "cis": 1
+    },
+    {
+      "id": 345,
+      "label": "Predict Then Try",
+      "group": "EVENT",
+      "cis": 1
+    },
+    {
+      "id": 346,
+      "label": "Station Timing",
+      "group": "EVENT",
+      "cis": 1
+    },
+    {
+      "id": 347,
+      "label": "Volunteer Facilitator",
+      "group": "EVENT",
+      "cis": 4
+    },
+    {
+      "id": 348,
+      "label": "Corral Keeper",
+      "group": "EVENT",
+      "cis": 1
+    },
+    {
+      "id": 349,
+      "label": "How to Demo Sheet",
+      "group": "EVENT",
+      "cis": 2
+    },
+    {
+      "id": 350,
+      "label": "Station Signs",
+      "group": "EVENT",
+      "cis": 4
+    },
+    {
+      "id": 351,
+      "label": "Robot Rule Card",
+      "group": "EVENT",
+      "cis": 2
+    },
+    {
+      "id": 352,
+      "label": "Room Layout",
+      "group": "EVENT",
+      "cis": 1
+    },
+    {
+      "id": 353,
+      "label": "Event Scaling",
+      "group": "EVENT",
+      "cis": 1
+    },
+    {
+      "id": 354,
+      "label": "Night Before Preparation",
+      "group": "EVENT",
+      "cis": 1
+    },
+    {
+      "id": 355,
+      "label": "Event Budget",
+      "group": "EVENT",
+      "cis": 5
+    },
+    {
+      "id": 356,
+      "label": "Low-Cost Parts Sourcing",
+      "group": "EVENT",
+      "cis": 2
+    },
+    {
+      "id": 357,
+      "label": "Low-Cost $19 Robot",
+      "group": "EVENT",
+      "cis": 1
+    },
+    {
+      "id": 358,
+      "label": "Promoting Robot Day",
+      "group": "EVENT",
+      "cis": 2
+    },
+    {
+      "id": 359,
+      "label": "Recurring STEM Clubs",
+      "group": "EVENT",
+      "cis": 1
+    },
+    {
+      "id": 360,
+      "label": "Battery Display Board",
+      "group": "KIT",
+      "cis": 1
+    },
+    {
+      "id": 361,
+      "label": "Make It Spin Station",
+      "group": "KIT",
+      "cis": 1
+    },
+    {
+      "id": 362,
+      "label": "H-Bridge Simulator Kit",
+      "group": "KIT",
+      "cis": 1
+    },
+    {
+      "id": 363,
+      "label": "Spinner Spiral Kit",
+      "group": "KIT",
+      "cis": 1
+    },
+    {
+      "id": 364,
+      "label": "PWM Box",
+      "group": "KIT",
+      "cis": 1
+    },
+    {
+      "id": 365,
+      "label": "PWM MicroSim",
+      "group": "KIT",
+      "cis": 1
+    },
+    {
+      "id": 366,
+      "label": "Time-of-Flight Lab Kit",
+      "group": "KIT",
+      "cis": 1
+    },
+    {
+      "id": 367,
+      "label": "Compass Kits",
+      "group": "KIT",
+      "cis": 1
+    },
+    {
+      "id": 368,
+      "label": "Tilt-a-Rainbow Kit",
+      "group": "KIT",
+      "cis": 1
+    },
+    {
+      "id": 369,
+      "label": "Displays and Robot Faces Kit",
+      "group": "KIT",
+      "cis": 1
+    },
+    {
+      "id": 370,
+      "label": "Listen and Talk Kit",
+      "group": "KIT",
+      "cis": 1
+    },
+    {
+      "id": 371,
+      "label": "Study Buddy",
+      "group": "KIT",
+      "cis": 1
+    },
+    {
+      "id": 372,
+      "label": "Robot Rules Station",
+      "group": "KIT",
+      "cis": 1
+    },
+    {
+      "id": 373,
+      "label": "RGB Box",
+      "group": "KIT",
+      "cis": 2
+    },
+    {
+      "id": 374,
+      "label": "Moving Rainbow Kit",
+      "group": "KIT",
+      "cis": 1
+    },
+    {
+      "id": 375,
+      "label": "Potentiometer Lab Box",
+      "group": "KIT",
+      "cis": 1
+    },
+    {
+      "id": 376,
+      "label": "Distance Threshold Project",
+      "group": "KIT",
+      "cis": 1
+    },
+    {
+      "id": 377,
+      "label": "Hands-On Learning",
+      "group": "PEDA",
+      "cis": 13
+    },
+    {
+      "id": 378,
+      "label": "Learning Through Play",
+      "group": "PEDA",
+      "cis": 2
+    },
+    {
+      "id": 379,
+      "label": "Froebel Gifts",
+      "group": "PEDA",
+      "cis": 1
+    },
+    {
+      "id": 380,
+      "label": "Competitive STEM Drawbacks",
+      "group": "PEDA",
+      "cis": 6
+    },
+    {
+      "id": 381,
+      "label": "Exploration Over Competition",
+      "group": "PEDA",
+      "cis": 3
+    },
+    {
+      "id": 382,
+      "label": "Diversity Equity and Inclusion",
+      "group": "PEDA",
+      "cis": 3
+    },
+    {
+      "id": 383,
+      "label": "Growth Mindset",
+      "group": "PEDA",
+      "cis": 2
+    },
+    {
+      "id": 384,
+      "label": "Collaborative Learning",
+      "group": "PEDA",
+      "cis": 2
+    },
+    {
+      "id": 385,
+      "label": "Sparing Use of Competition",
+      "group": "PEDA",
+      "cis": 1
+    },
+    {
+      "id": 386,
+      "label": "Learning From Mistakes",
+      "group": "PEDA",
+      "cis": 1
+    },
+    {
+      "id": 387,
+      "label": "Age-Appropriate Activities",
+      "group": "PEDA",
+      "cis": 7
+    },
+    {
+      "id": 388,
+      "label": "Lesson Plan",
+      "group": "PEDA",
+      "cis": 6
+    },
+    {
+      "id": 389,
+      "label": "Five-Minute Discussion Dialog",
+      "group": "PEDA",
+      "cis": 1
+    },
+    {
+      "id": 390,
+      "label": "Affordable Robotics",
+      "group": "PEDA",
+      "cis": 1
+    },
+    {
+      "id": 391,
+      "label": "User Personas",
+      "group": "PEDA",
+      "cis": 2
+    },
+    {
+      "id": 392,
+      "label": "Hyper-Personalization",
+      "group": "PEDA",
+      "cis": 1
+    },
+    {
+      "id": 393,
+      "label": "AI Lesson Plan Generation",
+      "group": "PEDA",
+      "cis": 1
+    },
+    {
+      "id": 394,
+      "label": "P5.js Library",
+      "group": "PEDA",
+      "cis": 4
+    },
+    {
+      "id": 395,
+      "label": "MicroSim",
+      "group": "PEDA",
+      "cis": 3
+    },
+    {
+      "id": 396,
+      "label": "Learning Graph",
+      "group": "PEDA",
+      "cis": 3
+    },
+    {
+      "id": 397,
+      "label": "Intelligent Textbook",
+      "group": "PEDA",
+      "cis": 2
+    },
+    {
+      "id": 398,
+      "label": "Pedagogical Mascot",
+      "group": "PEDA",
+      "cis": 1
+    },
+    {
+      "id": 399,
+      "label": "Creative Commons License",
+      "group": "PEDA",
+      "cis": 1
+    },
+    {
+      "id": 400,
+      "label": "STEM Careers",
+      "group": "PEDA",
+      "cis": 1
+    }
+  ],
+  "edges": [
+    {
+      "from": 9,
+      "to": 8
+    },
+    {
+      "from": 10,
+      "to": 8
+    },
+    {
+      "from": 11,
+      "to": 3
+    },
+    {
+      "from": 12,
+      "to": 1
+    },
+    {
+      "from": 13,
+      "to": 12
+    },
+    {
+      "from": 13,
+      "to": 6
+    },
+    {
+      "from": 14,
+      "to": 12
+    },
+    {
+      "from": 15,
+      "to": 3
+    },
+    {
+      "from": 15,
+      "to": 12
+    },
+    {
+      "from": 16,
+      "to": 12
+    },
+    {
+      "from": 16,
+      "to": 4
+    },
+    {
+      "from": 17,
+      "to": 12
+    },
+    {
+      "from": 17,
+      "to": 7
+    },
+    {
+      "from": 18,
+      "to": 2
+    },
+    {
+      "from": 19,
+      "to": 18
+    },
+    {
+      "from": 20,
+      "to": 2
+    },
+    {
+      "from": 21,
+      "to": 20
+    },
+    {
+      "from": 22,
+      "to": 2
+    },
+    {
+      "from": 22,
+      "to": 8
+    },
+    {
+      "from": 23,
+      "to": 11
+    },
+    {
+      "from": 24,
+      "to": 23
+    },
+    {
+      "from": 25,
+      "to": 23
+    },
+    {
+      "from": 25,
+      "to": 3
+    },
+    {
+      "from": 26,
+      "to": 24
+    },
+    {
+      "from": 27,
+      "to": 24
+    },
+    {
+      "from": 28,
+      "to": 24
+    },
+    {
+      "from": 28,
+      "to": 27
+    },
+    {
+      "from": 29,
+      "to": 28
+    },
+    {
+      "from": 30,
+      "to": 29
+    },
+    {
+      "from": 31,
+      "to": 30
+    },
+    {
+      "from": 32,
+      "to": 25
+    },
+    {
+      "from": 33,
+      "to": 32
+    },
+    {
+      "from": 34,
+      "to": 33
+    },
+    {
+      "from": 35,
+      "to": 24
+    },
+    {
+      "from": 35,
+      "to": 32
+    },
+    {
+      "from": 36,
+      "to": 29
+    },
+    {
+      "from": 36,
+      "to": 26
+    },
+    {
+      "from": 37,
+      "to": 25
+    },
+    {
+      "from": 37,
+      "to": 24
+    },
+    {
+      "from": 37,
+      "to": 26
+    },
+    {
+      "from": 38,
+      "to": 25
+    },
+    {
+      "from": 38,
+      "to": 24
+    },
+    {
+      "from": 39,
+      "to": 28
+    },
+    {
+      "from": 40,
+      "to": 26
+    },
+    {
+      "from": 41,
+      "to": 40
+    },
+    {
+      "from": 41,
+      "to": 37
+    },
+    {
+      "from": 41,
+      "to": 245
+    },
+    {
+      "from": 42,
+      "to": 40
+    },
+    {
+      "from": 42,
+      "to": 39
+    },
+    {
+      "from": 43,
+      "to": 40
+    },
+    {
+      "from": 44,
+      "to": 32
+    },
+    {
+      "from": 44,
+      "to": 35
+    },
+    {
+      "from": 45,
+      "to": 31
+    },
+    {
+      "from": 45,
+      "to": 24
+    },
+    {
+      "from": 46,
+      "to": 23
+    },
+    {
+      "from": 46,
+      "to": 25
+    },
+    {
+      "from": 47,
+      "to": 36
+    },
+    {
+      "from": 47,
+      "to": 38
+    },
+    {
+      "from": 48,
+      "to": 25
+    },
+    {
+      "from": 48,
+      "to": 24
+    },
+    {
+      "from": 48,
+      "to": 26
+    },
+    {
+      "from": 49,
+      "to": 28
+    },
+    {
+      "from": 50,
+      "to": 25
+    },
+    {
+      "from": 51,
+      "to": 25
+    },
+    {
+      "from": 53,
+      "to": 52
+    },
+    {
+      "from": 54,
+      "to": 53
+    },
+    {
+      "from": 54,
+      "to": 24
+    },
+    {
+      "from": 55,
+      "to": 15
+    },
+    {
+      "from": 55,
+      "to": 25
+    },
+    {
+      "from": 56,
+      "to": 55
+    },
+    {
+      "from": 57,
+      "to": 56
+    },
+    {
+      "from": 58,
+      "to": 56
+    },
+    {
+      "from": 59,
+      "to": 56
+    },
+    {
+      "from": 60,
+      "to": 56
+    },
+    {
+      "from": 61,
+      "to": 60
+    },
+    {
+      "from": 61,
+      "to": 57
+    },
+    {
+      "from": 62,
+      "to": 60
+    },
+    {
+      "from": 63,
+      "to": 62
+    },
+    {
+      "from": 64,
+      "to": 62
+    },
+    {
+      "from": 65,
+      "to": 62
+    },
+    {
+      "from": 66,
+      "to": 55
+    },
+    {
+      "from": 66,
+      "to": 33
+    },
+    {
+      "from": 67,
+      "to": 55
+    },
+    {
+      "from": 67,
+      "to": 25
+    },
+    {
+      "from": 68,
+      "to": 55
+    },
+    {
+      "from": 68,
+      "to": 24
+    },
+    {
+      "from": 69,
+      "to": 68
+    },
+    {
+      "from": 70,
+      "to": 39
+    },
+    {
+      "from": 70,
+      "to": 67
+    },
+    {
+      "from": 71,
+      "to": 70
+    },
+    {
+      "from": 71,
+      "to": 66
+    },
+    {
+      "from": 72,
+      "to": 24
+    },
+    {
+      "from": 73,
+      "to": 68
+    },
+    {
+      "from": 73,
+      "to": 72
+    },
+    {
+      "from": 74,
+      "to": 69
+    },
+    {
+      "from": 74,
+      "to": 72
+    },
+    {
+      "from": 75,
+      "to": 62
+    },
+    {
+      "from": 76,
+      "to": 75
+    },
+    {
+      "from": 76,
+      "to": 63
+    },
+    {
+      "from": 76,
+      "to": 77
+    },
+    {
+      "from": 77,
+      "to": 15
+    },
+    {
+      "from": 77,
+      "to": 25
+    },
+    {
+      "from": 78,
+      "to": 15
+    },
+    {
+      "from": 78,
+      "to": 55
+    },
+    {
+      "from": 79,
+      "to": 73
+    },
+    {
+      "from": 79,
+      "to": 67
+    },
+    {
+      "from": 79,
+      "to": 48
+    },
+    {
+      "from": 80,
+      "to": 79
+    },
+    {
+      "from": 80,
+      "to": 71
+    },
+    {
+      "from": 81,
+      "to": 61
+    },
+    {
+      "from": 82,
+      "to": 81
+    },
+    {
+      "from": 82,
+      "to": 71
+    },
+    {
+      "from": 83,
+      "to": 55
+    },
+    {
+      "from": 83,
+      "to": 47
+    },
+    {
+      "from": 84,
+      "to": 60
+    },
+    {
+      "from": 85,
+      "to": 28
+    },
+    {
+      "from": 86,
+      "to": 85
+    },
+    {
+      "from": 87,
+      "to": 85
+    },
+    {
+      "from": 87,
+      "to": 34
+    },
+    {
+      "from": 88,
+      "to": 27
+    },
+    {
+      "from": 89,
+      "to": 88
+    },
+    {
+      "from": 90,
+      "to": 27
+    },
+    {
+      "from": 91,
+      "to": 88
+    },
+    {
+      "from": 91,
+      "to": 32
+    },
+    {
+      "from": 92,
+      "to": 88
+    },
+    {
+      "from": 93,
+      "to": 27
+    },
+    {
+      "from": 94,
+      "to": 92
+    },
+    {
+      "from": 94,
+      "to": 93
+    },
+    {
+      "from": 95,
+      "to": 92
+    },
+    {
+      "from": 95,
+      "to": 158
+    },
+    {
+      "from": 96,
+      "to": 85
+    },
+    {
+      "from": 96,
+      "to": 40
+    },
+    {
+      "from": 96,
+      "to": 245
+    },
+    {
+      "from": 96,
+      "to": 210
+    },
+    {
+      "from": 97,
+      "to": 136
+    },
+    {
+      "from": 97,
+      "to": 86
+    },
+    {
+      "from": 97,
+      "to": 87
+    },
+    {
+      "from": 98,
+      "to": 54
+    },
+    {
+      "from": 98,
+      "to": 16
+    },
+    {
+      "from": 99,
+      "to": 98
+    },
+    {
+      "from": 100,
+      "to": 99
+    },
+    {
+      "from": 100,
+      "to": 29
+    },
+    {
+      "from": 100,
+      "to": 71
+    },
+    {
+      "from": 101,
+      "to": 100
+    },
+    {
+      "from": 101,
+      "to": 35
+    },
+    {
+      "from": 102,
+      "to": 101
+    },
+    {
+      "from": 102,
+      "to": 66
+    },
+    {
+      "from": 102,
+      "to": 91
+    },
+    {
+      "from": 103,
+      "to": 101
+    },
+    {
+      "from": 104,
+      "to": 4
+    },
+    {
+      "from": 104,
+      "to": 98
+    },
+    {
+      "from": 105,
+      "to": 104
+    },
+    {
+      "from": 106,
+      "to": 105
+    },
+    {
+      "from": 106,
+      "to": 99
+    },
+    {
+      "from": 107,
+      "to": 12
+    },
+    {
+      "from": 108,
+      "to": 107
+    },
+    {
+      "from": 108,
+      "to": 106
+    },
+    {
+      "from": 109,
+      "to": 108
+    },
+    {
+      "from": 109,
+      "to": 101
+    },
+    {
+      "from": 110,
+      "to": 12
+    },
+    {
+      "from": 111,
+      "to": 110
+    },
+    {
+      "from": 111,
+      "to": 108
+    },
+    {
+      "from": 111,
+      "to": 71
+    },
+    {
+      "from": 112,
+      "to": 111
+    },
+    {
+      "from": 112,
+      "to": 19
+    },
+    {
+      "from": 113,
+      "to": 31
+    },
+    {
+      "from": 113,
+      "to": 102
+    },
+    {
+      "from": 114,
+      "to": 113
+    },
+    {
+      "from": 115,
+      "to": 113
+    },
+    {
+      "from": 116,
+      "to": 113
+    },
+    {
+      "from": 116,
+      "to": 36
+    },
+    {
+      "from": 117,
+      "to": 113
+    },
+    {
+      "from": 117,
+      "to": 45
+    },
+    {
+      "from": 118,
+      "to": 117
+    },
+    {
+      "from": 119,
+      "to": 118
+    },
+    {
+      "from": 120,
+      "to": 117
+    },
+    {
+      "from": 120,
+      "to": 148
+    },
+    {
+      "from": 121,
+      "to": 120
+    },
+    {
+      "from": 121,
+      "to": 182
+    },
+    {
+      "from": 122,
+      "to": 121
+    },
+    {
+      "from": 123,
+      "to": 118
+    },
+    {
+      "from": 123,
+      "to": 139
+    },
+    {
+      "from": 124,
+      "to": 98
+    },
+    {
+      "from": 124,
+      "to": 25
+    },
+    {
+      "from": 125,
+      "to": 51
+    },
+    {
+      "from": 126,
+      "to": 125
+    },
+    {
+      "from": 127,
+      "to": 126
+    },
+    {
+      "from": 127,
+      "to": 124
+    },
+    {
+      "from": 128,
+      "to": 127
+    },
+    {
+      "from": 128,
+      "to": 10
+    },
+    {
+      "from": 129,
+      "to": 127
+    },
+    {
+      "from": 129,
+      "to": 245
+    },
+    {
+      "from": 130,
+      "to": 127
+    },
+    {
+      "from": 130,
+      "to": 117
+    },
+    {
+      "from": 131,
+      "to": 213
+    },
+    {
+      "from": 131,
+      "to": 130
+    },
+    {
+      "from": 132,
+      "to": 7
+    },
+    {
+      "from": 132,
+      "to": 17
+    },
+    {
+      "from": 133,
+      "to": 132
+    },
+    {
+      "from": 134,
+      "to": 132
+    },
+    {
+      "from": 135,
+      "to": 132
+    },
+    {
+      "from": 136,
+      "to": 135
+    },
+    {
+      "from": 137,
+      "to": 136
+    },
+    {
+      "from": 137,
+      "to": 161
+    },
+    {
+      "from": 138,
+      "to": 137
+    },
+    {
+      "from": 139,
+      "to": 135
+    },
+    {
+      "from": 139,
+      "to": 118
+    },
+    {
+      "from": 140,
+      "to": 139
+    },
+    {
+      "from": 140,
+      "to": 256
+    },
+    {
+      "from": 140,
+      "to": 290
+    },
+    {
+      "from": 140,
+      "to": 210
+    },
+    {
+      "from": 141,
+      "to": 7
+    },
+    {
+      "from": 141,
+      "to": 144
+    },
+    {
+      "from": 142,
+      "to": 7
+    },
+    {
+      "from": 142,
+      "to": 144
+    },
+    {
+      "from": 143,
+      "to": 51
+    },
+    {
+      "from": 144,
+      "to": 143
+    },
+    {
+      "from": 145,
+      "to": 132
+    },
+    {
+      "from": 145,
+      "to": 10
+    },
+    {
+      "from": 146,
+      "to": 134
+    },
+    {
+      "from": 146,
+      "to": 136
+    },
+    {
+      "from": 146,
+      "to": 141
+    },
+    {
+      "from": 146,
+      "to": 145
+    },
+    {
+      "from": 147,
+      "to": 132
+    },
+    {
+      "from": 147,
+      "to": 51
+    },
+    {
+      "from": 148,
+      "to": 147
+    },
+    {
+      "from": 149,
+      "to": 147
+    },
+    {
+      "from": 150,
+      "to": 149
+    },
+    {
+      "from": 150,
+      "to": 40
+    },
+    {
+      "from": 151,
+      "to": 150
+    },
+    {
+      "from": 151,
+      "to": 31
+    },
+    {
+      "from": 151,
+      "to": 34
+    },
+    {
+      "from": 152,
+      "to": 147
+    },
+    {
+      "from": 152,
+      "to": 50
+    },
+    {
+      "from": 153,
+      "to": 152
+    },
+    {
+      "from": 153,
+      "to": 143
+    },
+    {
+      "from": 154,
+      "to": 153
+    },
+    {
+      "from": 154,
+      "to": 34
+    },
+    {
+      "from": 155,
+      "to": 51
+    },
+    {
+      "from": 155,
+      "to": 144
+    },
+    {
+      "from": 156,
+      "to": 155
+    },
+    {
+      "from": 157,
+      "to": 156
+    },
+    {
+      "from": 157,
+      "to": 162
+    },
+    {
+      "from": 158,
+      "to": 155
+    },
+    {
+      "from": 159,
+      "to": 155
+    },
+    {
+      "from": 160,
+      "to": 77
+    },
+    {
+      "from": 160,
+      "to": 155
+    },
+    {
+      "from": 161,
+      "to": 155
+    },
+    {
+      "from": 162,
+      "to": 21
+    },
+    {
+      "from": 162,
+      "to": 7
+    },
+    {
+      "from": 163,
+      "to": 162
+    },
+    {
+      "from": 164,
+      "to": 163
+    },
+    {
+      "from": 165,
+      "to": 164
+    },
+    {
+      "from": 165,
+      "to": 132
+    },
+    {
+      "from": 166,
+      "to": 163
+    },
+    {
+      "from": 167,
+      "to": 165
+    },
+    {
+      "from": 167,
+      "to": 160
+    },
+    {
+      "from": 168,
+      "to": 142
+    },
+    {
+      "from": 169,
+      "to": 167
+    },
+    {
+      "from": 169,
+      "to": 168
+    },
+    {
+      "from": 170,
+      "to": 169
+    },
+    {
+      "from": 171,
+      "to": 169
+    },
+    {
+      "from": 171,
+      "to": 179
+    },
+    {
+      "from": 171,
+      "to": 172
+    },
+    {
+      "from": 172,
+      "to": 163
+    },
+    {
+      "from": 173,
+      "to": 172
+    },
+    {
+      "from": 174,
+      "to": 173
+    },
+    {
+      "from": 174,
+      "to": 147
+    },
+    {
+      "from": 175,
+      "to": 174
+    },
+    {
+      "from": 175,
+      "to": 127
+    },
+    {
+      "from": 176,
+      "to": 174
+    },
+    {
+      "from": 176,
+      "to": 153
+    },
+    {
+      "from": 177,
+      "to": 173
+    },
+    {
+      "from": 177,
+      "to": 256
+    },
+    {
+      "from": 178,
+      "to": 172
+    },
+    {
+      "from": 179,
+      "to": 162
+    },
+    {
+      "from": 180,
+      "to": 179
+    },
+    {
+      "from": 181,
+      "to": 179
+    },
+    {
+      "from": 182,
+      "to": 179
+    },
+    {
+      "from": 183,
+      "to": 182
+    },
+    {
+      "from": 183,
+      "to": 180
+    },
+    {
+      "from": 184,
+      "to": 180
+    },
+    {
+      "from": 185,
+      "to": 183
+    },
+    {
+      "from": 186,
+      "to": 185
+    },
+    {
+      "from": 187,
+      "to": 186
+    },
+    {
+      "from": 188,
+      "to": 162
+    },
+    {
+      "from": 189,
+      "to": 188
+    },
+    {
+      "from": 190,
+      "to": 188
+    },
+    {
+      "from": 190,
+      "to": 182
+    },
+    {
+      "from": 191,
+      "to": 189
+    },
+    {
+      "from": 192,
+      "to": 179
+    },
+    {
+      "from": 193,
+      "to": 192
+    },
+    {
+      "from": 193,
+      "to": 180
+    },
+    {
+      "from": 194,
+      "to": 192
+    },
+    {
+      "from": 195,
+      "to": 162
+    },
+    {
+      "from": 196,
+      "to": 195
+    },
+    {
+      "from": 196,
+      "to": 179
+    },
+    {
+      "from": 197,
+      "to": 195
+    },
+    {
+      "from": 198,
+      "to": 167
+    },
+    {
+      "from": 198,
+      "to": 181
+    },
+    {
+      "from": 199,
+      "to": 162
+    },
+    {
+      "from": 200,
+      "to": 199
+    },
+    {
+      "from": 201,
+      "to": 199
+    },
+    {
+      "from": 201,
+      "to": 198
+    },
+    {
+      "from": 202,
+      "to": 179
+    },
+    {
+      "from": 202,
+      "to": 185
+    },
+    {
+      "from": 203,
+      "to": 149
+    },
+    {
+      "from": 203,
+      "to": 210
+    },
+    {
+      "from": 204,
+      "to": 203
+    },
+    {
+      "from": 204,
+      "to": 178
+    },
+    {
+      "from": 204,
+      "to": 202
+    },
+    {
+      "from": 205,
+      "to": 180
+    },
+    {
+      "from": 205,
+      "to": 173
+    },
+    {
+      "from": 206,
+      "to": 188
+    },
+    {
+      "from": 206,
+      "to": 178
+    },
+    {
+      "from": 207,
+      "to": 162
+    },
+    {
+      "from": 208,
+      "to": 168
+    },
+    {
+      "from": 208,
+      "to": 9
+    },
+    {
+      "from": 209,
+      "to": 13
+    },
+    {
+      "from": 209,
+      "to": 14
+    },
+    {
+      "from": 209,
+      "to": 6
+    },
+    {
+      "from": 210,
+      "to": 31
+    },
+    {
+      "from": 210,
+      "to": 209
+    },
+    {
+      "from": 211,
+      "to": 31
+    },
+    {
+      "from": 211,
+      "to": 209
+    },
+    {
+      "from": 212,
+      "to": 211
+    },
+    {
+      "from": 213,
+      "to": 43
+    },
+    {
+      "from": 213,
+      "to": 42
+    },
+    {
+      "from": 213,
+      "to": 209
+    },
+    {
+      "from": 214,
+      "to": 209
+    },
+    {
+      "from": 214,
+      "to": 51
+    },
+    {
+      "from": 215,
+      "to": 43
+    },
+    {
+      "from": 215,
+      "to": 209
+    },
+    {
+      "from": 216,
+      "to": 43
+    },
+    {
+      "from": 216,
+      "to": 209
+    },
+    {
+      "from": 217,
+      "to": 209
+    },
+    {
+      "from": 217,
+      "to": 8
+    },
+    {
+      "from": 218,
+      "to": 5
+    },
+    {
+      "from": 219,
+      "to": 217
+    },
+    {
+      "from": 219,
+      "to": 218
+    },
+    {
+      "from": 220,
+      "to": 280
+    },
+    {
+      "from": 220,
+      "to": 10
+    },
+    {
+      "from": 221,
+      "to": 217
+    },
+    {
+      "from": 221,
+      "to": 220
+    },
+    {
+      "from": 222,
+      "to": 217
+    },
+    {
+      "from": 222,
+      "to": 5
+    },
+    {
+      "from": 223,
+      "to": 222
+    },
+    {
+      "from": 223,
+      "to": 218
+    },
+    {
+      "from": 224,
+      "to": 223
+    },
+    {
+      "from": 224,
+      "to": 156
+    },
+    {
+      "from": 225,
+      "to": 223
+    },
+    {
+      "from": 226,
+      "to": 217
+    },
+    {
+      "from": 227,
+      "to": 217
+    },
+    {
+      "from": 228,
+      "to": 217
+    },
+    {
+      "from": 229,
+      "to": 219
+    },
+    {
+      "from": 229,
+      "to": 221
+    },
+    {
+      "from": 229,
+      "to": 223
+    },
+    {
+      "from": 229,
+      "to": 225
+    },
+    {
+      "from": 229,
+      "to": 227
+    },
+    {
+      "from": 229,
+      "to": 226
+    },
+    {
+      "from": 229,
+      "to": 19
+    },
+    {
+      "from": 230,
+      "to": 209
+    },
+    {
+      "from": 230,
+      "to": 9
+    },
+    {
+      "from": 231,
+      "to": 230
+    },
+    {
+      "from": 232,
+      "to": 53
+    },
+    {
+      "from": 233,
+      "to": 232
+    },
+    {
+      "from": 234,
+      "to": 233
+    },
+    {
+      "from": 234,
+      "to": 209
+    },
+    {
+      "from": 235,
+      "to": 234
+    },
+    {
+      "from": 235,
+      "to": 156
+    },
+    {
+      "from": 236,
+      "to": 195
+    },
+    {
+      "from": 236,
+      "to": 8
+    },
+    {
+      "from": 237,
+      "to": 234
+    },
+    {
+      "from": 237,
+      "to": 236
+    },
+    {
+      "from": 238,
+      "to": 234
+    },
+    {
+      "from": 238,
+      "to": 52
+    },
+    {
+      "from": 239,
+      "to": 238
+    },
+    {
+      "from": 239,
+      "to": 231
+    },
+    {
+      "from": 240,
+      "to": 4
+    },
+    {
+      "from": 241,
+      "to": 240
+    },
+    {
+      "from": 241,
+      "to": 209
+    },
+    {
+      "from": 242,
+      "to": 241
+    },
+    {
+      "from": 243,
+      "to": 209
+    },
+    {
+      "from": 243,
+      "to": 265
+    },
+    {
+      "from": 244,
+      "to": 14
+    },
+    {
+      "from": 244,
+      "to": 5
+    },
+    {
+      "from": 245,
+      "to": 44
+    },
+    {
+      "from": 245,
+      "to": 5
+    },
+    {
+      "from": 246,
+      "to": 245
+    },
+    {
+      "from": 246,
+      "to": 33
+    },
+    {
+      "from": 247,
+      "to": 246
+    },
+    {
+      "from": 247,
+      "to": 41
+    },
+    {
+      "from": 247,
+      "to": 29
+    },
+    {
+      "from": 248,
+      "to": 245
+    },
+    {
+      "from": 248,
+      "to": 244
+    },
+    {
+      "from": 249,
+      "to": 248
+    },
+    {
+      "from": 249,
+      "to": 148
+    },
+    {
+      "from": 249,
+      "to": 178
+    },
+    {
+      "from": 250,
+      "to": 5
+    },
+    {
+      "from": 251,
+      "to": 250
+    },
+    {
+      "from": 252,
+      "to": 245
+    },
+    {
+      "from": 252,
+      "to": 250
+    },
+    {
+      "from": 253,
+      "to": 251
+    },
+    {
+      "from": 253,
+      "to": 180
+    },
+    {
+      "from": 254,
+      "to": 253
+    },
+    {
+      "from": 254,
+      "to": 197
+    },
+    {
+      "from": 254,
+      "to": 186
+    },
+    {
+      "from": 255,
+      "to": 253
+    },
+    {
+      "from": 255,
+      "to": 373
+    },
+    {
+      "from": 256,
+      "to": 252
+    },
+    {
+      "from": 256,
+      "to": 155
+    },
+    {
+      "from": 257,
+      "to": 256
+    },
+    {
+      "from": 258,
+      "to": 256
+    },
+    {
+      "from": 259,
+      "to": 257
+    },
+    {
+      "from": 259,
+      "to": 193
+    },
+    {
+      "from": 260,
+      "to": 177
+    },
+    {
+      "from": 260,
+      "to": 259
+    },
+    {
+      "from": 261,
+      "to": 260
+    },
+    {
+      "from": 261,
+      "to": 189
+    },
+    {
+      "from": 261,
+      "to": 206
+    },
+    {
+      "from": 262,
+      "to": 254
+    },
+    {
+      "from": 262,
+      "to": 184
+    },
+    {
+      "from": 262,
+      "to": 261
+    },
+    {
+      "from": 263,
+      "to": 184
+    },
+    {
+      "from": 263,
+      "to": 261
+    },
+    {
+      "from": 264,
+      "to": 244
+    },
+    {
+      "from": 265,
+      "to": 244
+    },
+    {
+      "from": 266,
+      "to": 265
+    },
+    {
+      "from": 267,
+      "to": 265
+    },
+    {
+      "from": 268,
+      "to": 267
+    },
+    {
+      "from": 268,
+      "to": 245
+    },
+    {
+      "from": 269,
+      "to": 253
+    },
+    {
+      "from": 269,
+      "to": 144
+    },
+    {
+      "from": 270,
+      "to": 267
+    },
+    {
+      "from": 270,
+      "to": 269
+    },
+    {
+      "from": 271,
+      "to": 270
+    },
+    {
+      "from": 272,
+      "to": 265
+    },
+    {
+      "from": 272,
+      "to": 141
+    },
+    {
+      "from": 273,
+      "to": 272
+    },
+    {
+      "from": 273,
+      "to": 269
+    },
+    {
+      "from": 273,
+      "to": 266
+    },
+    {
+      "from": 274,
+      "to": 266
+    },
+    {
+      "from": 274,
+      "to": 269
+    },
+    {
+      "from": 274,
+      "to": 19
+    },
+    {
+      "from": 275,
+      "to": 267
+    },
+    {
+      "from": 275,
+      "to": 181
+    },
+    {
+      "from": 276,
+      "to": 275
+    },
+    {
+      "from": 277,
+      "to": 244
+    },
+    {
+      "from": 277,
+      "to": 308
+    },
+    {
+      "from": 278,
+      "to": 9
+    },
+    {
+      "from": 278,
+      "to": 267
+    },
+    {
+      "from": 279,
+      "to": 3
+    },
+    {
+      "from": 280,
+      "to": 279
+    },
+    {
+      "from": 281,
+      "to": 280
+    },
+    {
+      "from": 281,
+      "to": 10
+    },
+    {
+      "from": 282,
+      "to": 209
+    },
+    {
+      "from": 282,
+      "to": 280
+    },
+    {
+      "from": 283,
+      "to": 282
+    },
+    {
+      "from": 283,
+      "to": 153
+    },
+    {
+      "from": 284,
+      "to": 283
+    },
+    {
+      "from": 284,
+      "to": 280
+    },
+    {
+      "from": 285,
+      "to": 281
+    },
+    {
+      "from": 285,
+      "to": 283
+    },
+    {
+      "from": 286,
+      "to": 285
+    },
+    {
+      "from": 287,
+      "to": 280
+    },
+    {
+      "from": 287,
+      "to": 54
+    },
+    {
+      "from": 288,
+      "to": 287
+    },
+    {
+      "from": 288,
+      "to": 282
+    },
+    {
+      "from": 289,
+      "to": 287
+    },
+    {
+      "from": 289,
+      "to": 159
+    },
+    {
+      "from": 290,
+      "to": 279
+    },
+    {
+      "from": 290,
+      "to": 148
+    },
+    {
+      "from": 291,
+      "to": 290
+    },
+    {
+      "from": 291,
+      "to": 127
+    },
+    {
+      "from": 291,
+      "to": 281
+    },
+    {
+      "from": 292,
+      "to": 283
+    },
+    {
+      "from": 292,
+      "to": 287
+    },
+    {
+      "from": 292,
+      "to": 141
+    },
+    {
+      "from": 293,
+      "to": 292
+    },
+    {
+      "from": 294,
+      "to": 1
+    },
+    {
+      "from": 294,
+      "to": 13
+    },
+    {
+      "from": 295,
+      "to": 13
+    },
+    {
+      "from": 296,
+      "to": 21
+    },
+    {
+      "from": 296,
+      "to": 185
+    },
+    {
+      "from": 297,
+      "to": 296
+    },
+    {
+      "from": 297,
+      "to": 209
+    },
+    {
+      "from": 298,
+      "to": 294
+    },
+    {
+      "from": 298,
+      "to": 217
+    },
+    {
+      "from": 299,
+      "to": 298
+    },
+    {
+      "from": 299,
+      "to": 139
+    },
+    {
+      "from": 299,
+      "to": 224
+    },
+    {
+      "from": 299,
+      "to": 111
+    },
+    {
+      "from": 299,
+      "to": 165
+    },
+    {
+      "from": 300,
+      "to": 217
+    },
+    {
+      "from": 300,
+      "to": 297
+    },
+    {
+      "from": 301,
+      "to": 300
+    },
+    {
+      "from": 301,
+      "to": 183
+    },
+    {
+      "from": 302,
+      "to": 301
+    },
+    {
+      "from": 302,
+      "to": 213
+    },
+    {
+      "from": 303,
+      "to": 301
+    },
+    {
+      "from": 303,
+      "to": 109
+    },
+    {
+      "from": 304,
+      "to": 303
+    },
+    {
+      "from": 305,
+      "to": 304
+    },
+    {
+      "from": 305,
+      "to": 205
+    },
+    {
+      "from": 306,
+      "to": 301
+    },
+    {
+      "from": 306,
+      "to": 124
+    },
+    {
+      "from": 306,
+      "to": 303
+    },
+    {
+      "from": 307,
+      "to": 306
+    },
+    {
+      "from": 307,
+      "to": 22
+    },
+    {
+      "from": 308,
+      "to": 179
+    },
+    {
+      "from": 309,
+      "to": 308
+    },
+    {
+      "from": 309,
+      "to": 185
+    },
+    {
+      "from": 310,
+      "to": 309
+    },
+    {
+      "from": 310,
+      "to": 202
+    },
+    {
+      "from": 311,
+      "to": 190
+    },
+    {
+      "from": 311,
+      "to": 295
+    },
+    {
+      "from": 312,
+      "to": 300
+    },
+    {
+      "from": 312,
+      "to": 237
+    },
+    {
+      "from": 313,
+      "to": 299
+    },
+    {
+      "from": 314,
+      "to": 313
+    },
+    {
+      "from": 315,
+      "to": 111
+    },
+    {
+      "from": 315,
+      "to": 94
+    },
+    {
+      "from": 316,
+      "to": 123
+    },
+    {
+      "from": 316,
+      "to": 315
+    },
+    {
+      "from": 317,
+      "to": 201
+    },
+    {
+      "from": 317,
+      "to": 299
+    },
+    {
+      "from": 318,
+      "to": 307
+    },
+    {
+      "from": 318,
+      "to": 302
+    },
+    {
+      "from": 319,
+      "to": 395
+    },
+    {
+      "from": 319,
+      "to": 306
+    },
+    {
+      "from": 320,
+      "to": 162
+    },
+    {
+      "from": 320,
+      "to": 9
+    },
+    {
+      "from": 321,
+      "to": 320
+    },
+    {
+      "from": 322,
+      "to": 321
+    },
+    {
+      "from": 322,
+      "to": 9
+    },
+    {
+      "from": 323,
+      "to": 321
+    },
+    {
+      "from": 324,
+      "to": 243
+    },
+    {
+      "from": 324,
+      "to": 320
+    },
+    {
+      "from": 325,
+      "to": 324
+    },
+    {
+      "from": 326,
+      "to": 133
+    },
+    {
+      "from": 327,
+      "to": 326
+    },
+    {
+      "from": 327,
+      "to": 323
+    },
+    {
+      "from": 327,
+      "to": 322
+    },
+    {
+      "from": 327,
+      "to": 324
+    },
+    {
+      "from": 327,
+      "to": 294
+    },
+    {
+      "from": 328,
+      "to": 294
+    },
+    {
+      "from": 328,
+      "to": 321
+    },
+    {
+      "from": 329,
+      "to": 327
+    },
+    {
+      "from": 330,
+      "to": 320
+    },
+    {
+      "from": 331,
+      "to": 330
+    },
+    {
+      "from": 332,
+      "to": 2
+    },
+    {
+      "from": 332,
+      "to": 1
+    },
+    {
+      "from": 333,
+      "to": 332
+    },
+    {
+      "from": 334,
+      "to": 332
+    },
+    {
+      "from": 335,
+      "to": 334
+    },
+    {
+      "from": 336,
+      "to": 334
+    },
+    {
+      "from": 337,
+      "to": 335
+    },
+    {
+      "from": 337,
+      "to": 336
+    },
+    {
+      "from": 338,
+      "to": 336
+    },
+    {
+      "from": 339,
+      "to": 337
+    },
+    {
+      "from": 339,
+      "to": 338
+    },
+    {
+      "from": 340,
+      "to": 332
+    },
+    {
+      "from": 341,
+      "to": 340
+    },
+    {
+      "from": 342,
+      "to": 340
+    },
+    {
+      "from": 343,
+      "to": 341
+    },
+    {
+      "from": 343,
+      "to": 336
+    },
+    {
+      "from": 344,
+      "to": 341
+    },
+    {
+      "from": 344,
+      "to": 13
+    },
+    {
+      "from": 345,
+      "to": 22
+    },
+    {
+      "from": 345,
+      "to": 341
+    },
+    {
+      "from": 346,
+      "to": 341
+    },
+    {
+      "from": 347,
+      "to": 341
+    },
+    {
+      "from": 348,
+      "to": 347
+    },
+    {
+      "from": 348,
+      "to": 313
+    },
+    {
+      "from": 349,
+      "to": 347
+    },
+    {
+      "from": 349,
+      "to": 341
+    },
+    {
+      "from": 350,
+      "to": 341
+    },
+    {
+      "from": 351,
+      "to": 296
+    },
+    {
+      "from": 351,
+      "to": 350
+    },
+    {
+      "from": 352,
+      "to": 340
+    },
+    {
+      "from": 352,
+      "to": 314
+    },
+    {
+      "from": 353,
+      "to": 340
+    },
+    {
+      "from": 353,
+      "to": 355
+    },
+    {
+      "from": 354,
+      "to": 75
+    },
+    {
+      "from": 354,
+      "to": 349
+    },
+    {
+      "from": 354,
+      "to": 350
+    },
+    {
+      "from": 355,
+      "to": 332
+    },
+    {
+      "from": 355,
+      "to": 19
+    },
+    {
+      "from": 356,
+      "to": 355
+    },
+    {
+      "from": 357,
+      "to": 299
+    },
+    {
+      "from": 357,
+      "to": 356
+    },
+    {
+      "from": 358,
+      "to": 332
+    },
+    {
+      "from": 359,
+      "to": 332
+    },
+    {
+      "from": 359,
+      "to": 358
+    },
+    {
+      "from": 360,
+      "to": 56
+    },
+    {
+      "from": 360,
+      "to": 342
+    },
+    {
+      "from": 361,
+      "to": 100
+    },
+    {
+      "from": 361,
+      "to": 102
+    },
+    {
+      "from": 361,
+      "to": 89
+    },
+    {
+      "from": 362,
+      "to": 114
+    },
+    {
+      "from": 362,
+      "to": 115
+    },
+    {
+      "from": 362,
+      "to": 116
+    },
+    {
+      "from": 362,
+      "to": 263
+    },
+    {
+      "from": 362,
+      "to": 139
+    },
+    {
+      "from": 363,
+      "to": 123
+    },
+    {
+      "from": 363,
+      "to": 103
+    },
+    {
+      "from": 364,
+      "to": 127
+    },
+    {
+      "from": 364,
+      "to": 213
+    },
+    {
+      "from": 364,
+      "to": 268
+    },
+    {
+      "from": 365,
+      "to": 395
+    },
+    {
+      "from": 365,
+      "to": 126
+    },
+    {
+      "from": 366,
+      "to": 224
+    },
+    {
+      "from": 366,
+      "to": 278
+    },
+    {
+      "from": 366,
+      "to": 268
+    },
+    {
+      "from": 367,
+      "to": 235
+    },
+    {
+      "from": 367,
+      "to": 239
+    },
+    {
+      "from": 367,
+      "to": 271
+    },
+    {
+      "from": 368,
+      "to": 242
+    },
+    {
+      "from": 368,
+      "to": 258
+    },
+    {
+      "from": 369,
+      "to": 276
+    },
+    {
+      "from": 369,
+      "to": 95
+    },
+    {
+      "from": 369,
+      "to": 271
+    },
+    {
+      "from": 370,
+      "to": 284
+    },
+    {
+      "from": 370,
+      "to": 285
+    },
+    {
+      "from": 370,
+      "to": 288
+    },
+    {
+      "from": 371,
+      "to": 138
+    },
+    {
+      "from": 371,
+      "to": 271
+    },
+    {
+      "from": 371,
+      "to": 292
+    },
+    {
+      "from": 371,
+      "to": 289
+    },
+    {
+      "from": 372,
+      "to": 299
+    },
+    {
+      "from": 372,
+      "to": 351
+    },
+    {
+      "from": 373,
+      "to": 213
+    },
+    {
+      "from": 373,
+      "to": 257
+    },
+    {
+      "from": 373,
+      "to": 251
+    },
+    {
+      "from": 373,
+      "to": 176
+    },
+    {
+      "from": 374,
+      "to": 257
+    },
+    {
+      "from": 374,
+      "to": 97
+    },
+    {
+      "from": 375,
+      "to": 213
+    },
+    {
+      "from": 375,
+      "to": 268
+    },
+    {
+      "from": 375,
+      "to": 152
+    },
+    {
+      "from": 376,
+      "to": 302
+    },
+    {
+      "from": 376,
+      "to": 223
+    },
+    {
+      "from": 376,
+      "to": 98
+    },
+    {
+      "from": 377,
+      "to": 2
+    },
+    {
+      "from": 378,
+      "to": 377
+    },
+    {
+      "from": 379,
+      "to": 378
+    },
+    {
+      "from": 380,
+      "to": 2
+    },
+    {
+      "from": 381,
+      "to": 380
+    },
+    {
+      "from": 381,
+      "to": 377
+    },
+    {
+      "from": 382,
+      "to": 2
+    },
+    {
+      "from": 383,
+      "to": 380
+    },
+    {
+      "from": 384,
+      "to": 381
+    },
+    {
+      "from": 385,
+      "to": 384
+    },
+    {
+      "from": 385,
+      "to": 382
+    },
+    {
+      "from": 386,
+      "to": 383
+    },
+    {
+      "from": 386,
+      "to": 201
+    },
+    {
+      "from": 387,
+      "to": 377
+    },
+    {
+      "from": 388,
+      "to": 387
+    },
+    {
+      "from": 389,
+      "to": 388
+    },
+    {
+      "from": 390,
+      "to": 382
+    },
+    {
+      "from": 390,
+      "to": 355
+    },
+    {
+      "from": 391,
+      "to": 332
+    },
+    {
+      "from": 392,
+      "to": 391
+    },
+    {
+      "from": 392,
+      "to": 330
+    },
+    {
+      "from": 393,
+      "to": 331
+    },
+    {
+      "from": 393,
+      "to": 388
+    },
+    {
+      "from": 394,
+      "to": 163
+    },
+    {
+      "from": 395,
+      "to": 330
+    },
+    {
+      "from": 395,
+      "to": 394
+    },
+    {
+      "from": 396,
+      "to": 388
+    },
+    {
+      "from": 396,
+      "to": 331
+    },
+    {
+      "from": 397,
+      "to": 330
+    },
+    {
+      "from": 397,
+      "to": 396
+    },
+    {
+      "from": 398,
+      "to": 397
+    },
+    {
+      "from": 398,
+      "to": 299
+    },
+    {
+      "from": 399,
+      "to": 332
+    },
+    {
+      "from": 400,
+      "to": 2
+    }
+  ]
+}

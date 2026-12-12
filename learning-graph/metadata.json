@@ -1,0 +1,10 @@
+{
+  "title": "Robot Day",
+  "description": "Concepts for hosting a hands-on Robot Day, a single-day event where students in grades 4 to 9 explore batteries, motors, sensors, displays, microcontrollers and MicroPython at stations that build up to a $19 collision avoidance robot in the Robot Corral.",
+  "creator": "Dan McCreary",
+  "date": "2026-12-12",
+  "version": "1.0",
+  "format": "Learning Graph JSON v1.0",
+  "schema": "https://raw.githubusercontent.com/dmccreary/learning-graphs/refs/heads/main/src/schema/learning-graph-schema.json",
+  "license": "CC BY-NC-SA 4.0 DEED"
+}
