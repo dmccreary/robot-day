@@ -1,0 +1,17 @@
+{
+  "FOUND": "SteelBlue",
+  "ELEC": "DodgerBlue",
+  "BATT": "Gold",
+  "PROTO": "Khaki",
+  "MOTOR": "DarkGreen",
+  "MCU": "Teal",
+  "PROG": "MediumPurple",
+  "SENS": "LimeGreen",
+  "DISP": "Orange",
+  "AUDIO": "HotPink",
+  "ROBOT": "Crimson",
+  "AIML": "SaddleBrown",
+  "EVENT": "DarkSlateBlue",
+  "KIT": "DarkOrchid",
+  "PEDA": "OliveDrab"
+}

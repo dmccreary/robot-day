@@ -64,6 +64,7 @@ nav:
     - prompts/microcontrollers.md
   - MicroSims:
     - sims/index.md
+    - Learning Graph Viewer: sims/graph-viewer/index.md
     - sims/learning-graph/index.md
     - sims/pwm/index.md
   
@@ -96,6 +97,13 @@ nav:
   - Topic Lists: topic-list.md
   - Parts and Kits: parts.md
   - Scaling: scaling.md
+  - Learning Graph:
+    - Introduction: learning-graph/index.md
+    - Course Description Assessment: learning-graph/course-description-assessment.md
+    - Concept List: learning-graph/concept-list.md
+    - Graph Quality Analysis: learning-graph/quality-metrics.md
+    - Concept Taxonomy: learning-graph/concept-taxonomy.md
+    - Taxonomy Distribution Report: learning-graph/taxonomy-distribution.md
   - Glossary of Terms: glossary.md
   - Appendices:
     - How to Demo Sheets: appendices/how-to-demo-sheets.md
